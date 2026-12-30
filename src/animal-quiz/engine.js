@@ -6,7 +6,7 @@
     // =========================================================================
     const SPECIES = window.SPECIES_DATA;
     const SPECIES_IDS = Object.keys(SPECIES);
-    const NOUN = { parrots: 'вид' };
+    const NOUN = { parrots: 'вида' };
     const SEARCH_SUFFIX = {
         cats: 'кошка порода', dogs: 'собака порода', horses: 'лошадь порода',
         rabbits: 'кролик порода', parrots: 'попугай'
@@ -99,7 +99,7 @@
 
     function getSp() { return SPECIES[state.speciesId]; }
     function getIcon() { return getSp().icon; }
-    function getNoun() { return NOUN[state.speciesId] || 'порода'; }
+    function getNoun() { return NOUN[state.speciesId] || 'породы'; }
 
     // =========================================================================
     // 2. УТИЛИТЫ
@@ -316,7 +316,7 @@
         }
 
         if (matchPercent !== null) {
-            resultMatchBadge.innerHTML = `Совпадение <span id="match-num">0</span>%`;
+            resultMatchBadge.innerHTML = `Совпадение <span id="match-num">0</span> %`;
             resultMatchBadge.classList.remove('hidden');
             countUp($('match-num'), matchPercent, '');
             if (!state.openedFromCatalog) launchConfetti();
@@ -370,7 +370,7 @@
                         <p class="text-xs font-bold text-espresso-900 truncate">#${idx + 1} ${escapeHtml(item.breed.ru)}</p>
                         <p class="text-[11px] text-espresso-700 truncate">${escapeHtml(item.breed.archetype)}</p>
                     </div>
-                    <span class="flex-shrink-0 px-2 py-0.5 rounded-lg bg-white text-terracotta-600 text-xs font-bold border border-cream-200">${item.percent}%</span>
+                    <span class="flex-shrink-0 px-2 py-0.5 rounded-lg bg-white text-terracotta-600 text-xs font-bold border border-cream-200">${item.percent} %</span>
                 `;
                 card.addEventListener('click', () => openBreedCard(item.breed, item.percent, true));
                 runnerUpsList.appendChild(card);
@@ -398,9 +398,9 @@
             <div>
                 <div class="flex justify-between text-xs font-semibold text-espresso-800 mb-1">
                     <span>${escapeHtml(sp.traitLabels[k])}</span>
-                    <span id="val-${k}">0%</span>
+                    <span id="val-${k}">0 %</span>
                 </div>
-                ${state.userVec ? `<div class="text-[11px] text-espresso-700/70 mb-1">твой ответ: ${state.userVec[k]}%</div>` : ''}
+                ${state.userVec ? `<div class="text-[11px] text-espresso-700/70 mb-1">твой ответ: ${state.userVec[k]} %</div>` : ''}
                 <div class="w-full h-2.5 bg-cream-200/80 rounded-full overflow-hidden">
                     <div id="bar-${k}" class="trait-fill h-full rounded-full" style="width: 0%; background: ${sp.traitColors[k]}"></div>
                 </div>
@@ -416,7 +416,7 @@
                 const barEl = document.getElementById(`bar-${k}`);
                 if (!valEl || !barEl) return;
                 barEl.style.width = `${val}%`;
-                countUp(valEl, val, '%', i * 70);
+                countUp(valEl, val, ' %', i * 70);
             });
         }, 90);
 
@@ -429,9 +429,9 @@
         const sorted = [...keys].sort((a, b) => breed.traits[keys.indexOf(b)] - breed.traits[keys.indexOf(a)]);
         const top = sorted[0], second = sorted[1], low = sorted[sorted.length - 1];
         const label = (k) => sp.traitLabels[k].toLowerCase();
-        let text = `${breed.archetype}: у ${getNoun()}а особенно выражены ${label(top)} (${breed.traits[keys.indexOf(top)]}%) и ${label(second)} (${breed.traits[keys.indexOf(second)]}%), а ${label(low)} — наименьшая из шкал (${breed.traits[keys.indexOf(low)]}%).`;
+        let text = `${breed.archetype}: у ${getNoun()} особенно выражены ${label(top)} (${breed.traits[keys.indexOf(top)]} %) и ${label(second)} (${breed.traits[keys.indexOf(second)]} %), а ${label(low)} — наименьшая из шкал (${breed.traits[keys.indexOf(low)]} %).`;
         if (userVec) {
-            text += ` По твоим ответам «${label(top)}» — ${userVec[top]}%, «${label(second)}» — ${userVec[second]}%: это точки максимального совпадения. Совпадение считается по всем шести шкалам сразу, поэтому результат не сводится к одной черте.`;
+            text += ` По твоим ответам «${label(top)}» — ${userVec[top]} %, «${label(second)}» — ${userVec[second]} %: это точки максимального совпадения. Совпадение считается по всем шести шкалам сразу, поэтому результат не сводится к одной черте.`;
         } else {
             text += ' Совпадение считается по всем шести шкалам сразу, поэтому результат не сводится к одной черте.';
         }
@@ -448,19 +448,19 @@
         if (state.speciesId === 'cats') {
             add(t.energy >= 70, 'Нужны ежедневные активные игры и пространство для движения: без нагрузки скука быстро переходит в разрушительное поведение.');
             add(t.energy <= 35, 'Достаточно коротких спокойных игр: главное — предсказуемый ритм, мягкая лежанка и отсутствие суеты.');
-            add(t.social >= 70, 'Плохо переносит одиночество: важно, чтобы кто-то бывал дома большую часть дня.');
+            add(t.social >= 70, 'Плохо переносит одиночество: важно, чтобы кто-то был дома большую часть дня.');
             add(t.social <= 40, 'Комфортно при уединении: навязанный контакт и шумные компании скорее вызывают стресс.');
-            add(t.vocal >= 70, 'Будьте готовы к частым и громким «разговорам» — это нормальная часть общения.');
-            add(t.affection >= 70, 'Нужен тактильный контакт: объятия, совместный сон и гладить по настроению.');
+            add(t.vocal >= 70, 'Будь готов к частым и громким «разговорам» — это нормальная часть общения.');
+            add(t.affection >= 70, 'Нужен тактильный контакт: объятия, совместный сон и ласка по настроению.');
             add(t.curiosity >= 70, 'Нужны новые игрушки, головоломки и вертикальные маршруты — иначе энергия уйдёт в интерьер.');
-            add(t.independence >= 70, 'Важно уважать личные границы: не заставлять сидеть на руках и не тисковать.');
+            add(t.independence >= 70, 'Важно уважать личные границы: не заставляй сидеть на руках и не тискай.');
         } else if (state.speciesId === 'dogs') {
             add(t.energy >= 75, 'Нужны долгие прогулки и бег: без нагрузки энергия уходит в лай и разрушение.');
             add(t.energy <= 40, 'Достаточно коротких спокойных прогулок и игр дома.');
             add(t.social >= 75, 'Плохо переносит одиночество: важна компания человека или собака-компаньон.');
             add(t.social <= 45, 'Настороженно к чужим: нужна ранняя социализация и спокойные знакомства.');
-            add(t.train >= 75, 'Нужны регулярные тренировки и задачи: без них энергия обучаемости уходит в разрушительное поведение.');
-            add(t.train <= 50, 'Обучение лучше строить короткими сессиями и только на поощрении.');
+            add(t.train >= 75, 'Нужны регулярные тренировки и задачи: без них обучаемость падает, а избыток энергии уходит в разрушительное поведение.');
+            add(t.train <= 50, 'Обучение лучше строить короткими сессиями и только через поощрение.');
             add(t.affection >= 75, 'Нужен контакт с семьёй: совместный отдых, объятия и внимание.');
             add(t.confidence <= 45, 'Нужны предсказуемая среда и мягкая социализация: стресс усиливает тревожность.');
             add(t.independence >= 70, 'Самостоятельность — не недостаток, но правила и границы должны быть ясными.');
@@ -469,7 +469,7 @@
             add(t.anxiousness >= 70, 'Важна спокойная обстановка и постепенное знакомство с новым.');
             add(t.sociability >= 75, 'Плохо переносит одиночество: нужна компания сородичей или постоянный контакт.');
             add(t.dominance >= 70, 'Нужны ясные правила и последовательное обращение.');
-            add(t.protection >= 70, 'Развитое защитное поведение требует контроля и ранней социализации.');
+            add(t.protection >= 70, 'Выраженная защитная реакция требует контроля и ранней социализации.');
             add(t.inquisitiveness >= 70, 'Нужны новые задачи и обогащение среды: без них скука переходит в нежелательное поведение.');
         } else if (state.speciesId === 'rabbits') {
             add(t.activity >= 65, 'Нужно пространство и ежедневный выгул: без движения слабеет здоровье.');
@@ -477,9 +477,9 @@
             add(t.affection >= 70, 'Любит контакт, но брать на руки нужно аккуратно и низко.');
             add(t.boldness <= 45, 'Нужны укрытия и спокойная обстановка: резкие звуки — источник стресса.');
             add(t.curiosity >= 70, 'Нужны игрушки и периодическая перестановка укрытий.');
-            add(t.independence >= 65, 'Не навязывайте контакт: дайте кролику самому прийти.');
+            add(t.independence >= 65, 'Не навязывай контакт: дай кролику самому прийти.');
         } else if (state.speciesId === 'parrots') {
-            add(t.vocal >= 80, 'Будьте готовы к громким крикам — это нормальная часть общения.');
+            add(t.vocal >= 80, 'Будь готов к громким крикам — это нормальная часть общения.');
             add(t.prosociality >= 80, 'Нужен ежедневный контакт и компания.');
             add(t.train >= 75, 'Нужны регулярные обучающие сессии и головоломки.');
             add(t.playfulness >= 75, 'Нужны игрушки и регулярное обновление среды.');
@@ -497,9 +497,9 @@
         const label = (k) => sp.traitLabels[k].toLowerCase();
         const items = [];
         if (matchPercent !== null) {
-            items.push(`Совпадение ${matchPercent}% — близость твоего профиля к профилю ${getNoun()}а по шести шкалам (евклидово расстояние), а не вероятность и не доля породы.`);
+            items.push(`Совпадение ${matchPercent} % — близость твоего профиля к профилю ${getNoun()} по шести шкалам (евклидово расстояние), а не вероятность и не доля ${getNoun()}.`);
         }
-        items.push(`Профиль ${getNoun()}а: выше всего ${label(sorted[0])} (${breed.traits[keys.indexOf(sorted[0])]}%) и ${label(sorted[1])} (${breed.traits[keys.indexOf(sorted[1])]}%), ниже всего ${label(sorted[sorted.length - 1])} (${breed.traits[keys.indexOf(sorted[sorted.length - 1])]}%).`);
+        items.push(`Профиль ${getNoun()}: выше всего ${label(sorted[0])} (${breed.traits[keys.indexOf(sorted[0])]} %) и ${label(sorted[1])} (${breed.traits[keys.indexOf(sorted[1])]} %), ниже всего ${label(sorted[sorted.length - 1])} (${breed.traits[keys.indexOf(sorted[sorted.length - 1])]} %).`);
         if (sp.scienceIntro) items.push(sp.scienceIntro);
         if (sp.scienceSecond) items.push(sp.scienceSecond);
         (breed.facts || []).forEach(f => items.push(f));
@@ -648,7 +648,7 @@
         photoSkeleton.classList.remove('hidden');
         btnDownload.disabled = true;
         btnNextPhoto.disabled = true;
-        btnNextPhotoText.textContent = 'Загружаем фото...';
+        btnNextPhotoText.textContent = 'Загружаем фото…';
 
         const sp = getSp();
         const staticUrl = sp.photoUrls && sp.photoUrls[breed.id];
@@ -743,8 +743,8 @@
                 ctx.fillStyle = '#D9724B';
                 ctx.font = '700 24px Inter, sans-serif';
                 const topLabel = state.matchPercent !== null
-                    ? `СОВПАДЕНИЕ ${state.matchPercent}%  •  ${state.activeBreed.origin.toUpperCase()}`
-                    : `${(sp.groupLabels[state.activeBreed.group] || '').toUpperCase()}  •  ${state.activeBreed.origin.toUpperCase()}`;
+                    ? `СОВПАДЕНИЕ ${state.matchPercent} % • ${state.activeBreed.origin.toUpperCase()}`
+                    : `${(sp.groupLabels[state.activeBreed.group] || '').toUpperCase()} • ${state.activeBreed.origin.toUpperCase()}`;
                 ctx.fillText(topLabel, cardW / 2, y);
 
                 y += 58;
@@ -774,7 +774,7 @@
 
                     ctx.textAlign = 'right';
                     ctx.fillStyle = '#D9724B';
-                    ctx.fillText(`${val}%`, bx + colW, by);
+                    ctx.fillText(`${val} %`, bx + colW, by);
 
                     ctx.fillStyle = '#F0D4B4';
                     ctx.beginPath(); ctx.roundRect(bx, by + 10, colW, 12, 6); ctx.fill();
@@ -828,8 +828,8 @@
     async function handleShare() {
         if (!state.activeBreed) return;
         const sp = getSp();
-        const matchStr = state.matchPercent !== null ? ` (совпадение ${state.matchPercent}%)` : '';
-        const text = `${sp.icon} Я прошёл(а) тест «${sp.title}» среди ${sp.breeds.length} ${pluralUnit(sp, sp.breeds.length)}!\n\nМой результат: ${state.activeBreed.ru}${matchStr}\n✨ ${state.activeBreed.archetype}\n🌍 ${state.activeBreed.origin}\n\n${state.activeBreed.desc}\n\nА кто ты? ${sp.icon}`;
+        const matchStr = state.matchPercent !== null ? ` (совпадение ${state.matchPercent} %)` : '';
+        const text = `${sp.icon} Я прошёл(а) тест «${sp.title}» среди ${sp.breeds.length} ${sp.unit === 'species' ? 'видов' : 'пород'}!\n\nМой результат: ${state.activeBreed.ru}${matchStr}\n✨ ${state.activeBreed.archetype}\n🌍 ${state.activeBreed.origin}\n\n${state.activeBreed.desc}\n\nА кто ты? ${sp.icon}`;
         if (copyTextFallback(text)) showToast('Результат скопирован! Отправь другу', '📋');
         if (navigator.share) {
             try { await navigator.share({ title: sp.title, text }); } catch (e) { /* отмена */ }
@@ -883,7 +883,7 @@
 
         catalogCountBadge.textContent = `Показано: ${filtered.length}`;
         if (filtered.length === 0) {
-            catalogGrid.innerHTML = `<div class="col-span-full text-center py-10 text-sm text-espresso-700">Ничего не найдено ${sp.icon} Попробуй другой запрос</div>`;
+            catalogGrid.innerHTML = `<div class="col-span-full text-center py-10 text-sm text-espresso-700">Ничего не найдено. Попробуй другой запрос ${sp.icon}</div>`;
             return;
         }
 
