@@ -20,6 +20,20 @@ OUT = ROOT / 'download' / 'animal-personality-quiz.html'
 ORDER = ['cats', 'dogs', 'horses', 'rabbits', 'parrots']
 
 
+def plural(n: int, one: str, few: str, many: str) -> str:
+    m10, m100 = n % 10, n % 100
+    if m10 == 1 and m100 != 11:
+        return one
+    if 2 <= m10 <= 4 and not 12 <= m100 <= 14:
+        return few
+    return many
+
+
+def total_label(total: int) -> str:
+    return (f'{total} {plural(total, "порода", "породы", "пород")} и '
+            f'{plural(total, "вид", "вида", "видов")}')
+
+
 def main() -> int:
     data = {}
     for sid in ORDER:
@@ -43,11 +57,13 @@ def main() -> int:
         print('В шаблоне нет placeholders', file=sys.stderr)
         return 1
 
-    html = template.replace('__SPECIES_DATA__', species_js).replace('__ENGINE__', engine_js)
+    total = sum(len(d['breeds']) for d in data.values())
+    html = (template.replace('__SPECIES_DATA__', species_js)
+                    .replace('__ENGINE__', engine_js)
+                    .replace('__TOTAL_BREEDS__', total_label(total)))
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(html, encoding='utf-8')
 
-    total = sum(len(d['breeds']) for d in data.values())
     print(f'Собрано: {OUT} ({OUT.stat().st_size / 1024:.0f} КБ)')
     print(f'Видов: {len(data)}, пород: {total}')
     for sid in ORDER:

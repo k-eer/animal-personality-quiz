@@ -742,9 +742,10 @@
                 ctx.textAlign = 'center';
                 ctx.fillStyle = '#D9724B';
                 ctx.font = '700 24px Inter, sans-serif';
+                const breedOrigin = (state.activeBreed.origin || '').toUpperCase();
                 const topLabel = state.matchPercent !== null
-                    ? `СОВПАДЕНИЕ ${state.matchPercent} % • ${state.activeBreed.origin.toUpperCase()}`
-                    : `${(sp.groupLabels[state.activeBreed.group] || '').toUpperCase()} • ${state.activeBreed.origin.toUpperCase()}`;
+                    ? `СОВПАДЕНИЕ ${state.matchPercent} %${breedOrigin ? ' • ' + breedOrigin : ''}`
+                    : [((sp.groupLabels[state.activeBreed.group] || '').toUpperCase()), breedOrigin].filter(Boolean).join(' • ');
                 ctx.fillText(topLabel, cardW / 2, y);
 
                 y += 58;
@@ -903,7 +904,7 @@
                 <div class="min-w-0 flex-1">
                     <p class="text-sm font-bold text-espresso-900 truncate">${escapeHtml(b.ru)}</p>
                     <p class="text-[11px] text-espresso-700/80 truncate">${escapeHtml(b.en)}</p>
-                    <p class="text-[11px] text-terracotta-600 font-medium truncate mt-0.5">${escapeHtml(sp.groupLabels[b.group] || '')} • ${escapeHtml(b.origin)}</p>
+                    <p class="text-[11px] text-terracotta-600 font-medium truncate mt-0.5">${escapeHtml([sp.groupLabels[b.group] || '', b.origin].filter(Boolean).join(' • '))}</p>
                     <p class="text-[10px] text-espresso-700/60 truncate mt-0.5">${escapeHtml(traitLine)}</p>
                 </div>
             `;

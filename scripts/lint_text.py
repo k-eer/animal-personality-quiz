@@ -121,6 +121,9 @@ def check_text(where, text, kinds=None):
 
     if 'dup' in kinds:
         for m in re.finditer(r'\b(\w+)\s+\1\b', text, re.IGNORECASE):
+            # латинские биномиалы (Lynx lynx, Felis catus) — не опечатка
+            if not re.search(r'[\u0400-\u04ff]', m.group(0)):
+                continue
             add(where, 'dup', 'повтор слова: ' + m.group(0), text)
         for m in re.finditer(r'([а-яё])', text, re.IGNORECASE):
             if m.group(1) not in 'аеиоуыэюя':

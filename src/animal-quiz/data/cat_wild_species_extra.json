@@ -1,0 +1,19 @@
+{
+  "_note": "Современные (не ископаемые) виды и подвиды диких кошек, не вошедшие в таблицу «List of felids»: подвиды и географические формы, признанные отдельными таксонами.",
+  "species": [
+    {"en": "African cheetah", "ru": "Африканский гепард", "wiki": "African cheetah", "binomial": "A. jubatus", "iucn": "VU"},
+    {"en": "Amur cat", "ru": "Амурский кот", "wiki": "Amur cat", "binomial": "P. bengalensis eupectus", "iucn": "NT"},
+    {"en": "Amur leopard cat", "ru": "Амурская кошка-леопард", "wiki": "Amur leopard cat", "binomial": "P. bengalensis eupectus", "iucn": "NT"},
+    {"en": "Bornean clouded leopard", "ru": "Борнейский облачный леопард", "wiki": "Bornean clouded leopard", "binomial": "N. diardi borneensis", "iucn": "VU"},
+    {"en": "Formosan clouded leopard", "ru": "Тайваньский облачный леопард", "wiki": "Formosan clouded leopard", "binomial": "N. diardi brachyura", "iucn": "VU"},
+    {"en": "Sumatran clouded leopard", "ru": "Суматранский облачный леопард", "wiki": "Sumatran clouded leopard", "binomial": "N. diardi sumatrae", "iucn": "VU"},
+    {"en": "Clouded tiger cat", "ru": "Облачный тигровый кот", "wiki": "Clouded tiger cat", "binomial": "Neofelis nebulosa", "iucn": "VU"},
+    {"en": "Garlepp's pampas cat", "ru": "Кошка Гарлеппа", "wiki": "Garlepp's pampas cat", "binomial": "L. colocola garleppi", "iucn": "NT"},
+    {"en": "Gulf Coast jaguarundi", "ru": "Ягуарунди побережья Мексики", "wiki": "Gulf Coast jaguarundi", "binomial": "H. yagouaroundi tolteca", "iucn": "NT"},
+    {"en": "Iriomote cat", "ru": "Ириомотская кошка", "wiki": "Iriomote cat", "binomial": "P. bengalensis iriomotensis", "iucn": "VU"},
+    {"en": "Mexican bobcat", "ru": "Мексиканский рысь-бобкат", "wiki": "Mexican bobcat", "binomial": "L. rufus mexicanus", "iucn": "LC"},
+    {"en": "Pantanal cat", "ru": "Пантанальская кошка", "wiki": "Pantanal cat", "binomial": "L. colocola brachyurus", "iucn": "NT"},
+    {"en": "Visayan leopard cat", "ru": "Висайская кошка-леопард", "wiki": "Visayan leopard cat", "binomial": "P. bengalensis visayanus", "iucn": "VU"},
+    {"en": "Wildcat", "ru": "Дикий кот", "wiki": "Wildcat", "binomial": "F. silvestris", "iucn": "LC"}
+  ]
+}

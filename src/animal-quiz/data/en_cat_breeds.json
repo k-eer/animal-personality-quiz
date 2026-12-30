@@ -1,0 +1,920 @@
+[
+ {
+  "en": "| Abyssinian",
+  "wiki": "Abyssinian cat",
+  "origin": "Unspecified, but somewhere in Afro-Asia, likely Ethiopia",
+  "type": "Natural",
+  "body": "Semi-foreign",
+  "coat": "Short",
+  "pattern": "Ticked tabby"
+ },
+ {
+  "en": "| Aegean",
+  "wiki": "Aegean cat",
+  "origin": "Greece",
+  "type": "Natural",
+  "body": "Moderate",
+  "coat": "Semi-long",
+  "pattern": "Multi-color"
+ },
+ {
+  "en": "| American Bobtail",
+  "wiki": "American Bobtail",
+  "origin": "United States",
+  "type": "Mutation of shortened tail",
+  "body": "Cobby",
+  "coat": "Semi-long",
+  "pattern": "All"
+ },
+ {
+  "en": "| American Curl",
+  "wiki": "American Curl",
+  "origin": "United States",
+  "type": "Mutation",
+  "body": "Semi-foreign",
+  "coat": "Semi-long",
+  "pattern": "All"
+ },
+ {
+  "en": "| American Shorthair",
+  "wiki": "American Shorthair",
+  "origin": "United States",
+  "type": "Natural",
+  "body": "Cobby",
+  "coat": "Short",
+  "pattern": "All"
+ },
+ {
+  "en": "| American Wirehair",
+  "wiki": "American Wirehair",
+  "origin": "United States",
+  "type": "Mutation",
+  "body": "Normal",
+  "coat": "Rex",
+  "pattern": "All"
+ },
+ {
+  "en": "| Aphrodite's Giant",
+  "wiki": "Aphrodite's Giant",
+  "origin": "Cyprus",
+  "type": "Natural",
+  "body": "Lean and muscular",
+  "coat": "All",
+  "pattern": "All"
+ },
+ {
+  "en": "| Arabian Mau",
+  "wiki": "Arabian Mau",
+  "origin": "Arabian Peninsula",
+  "type": "Natural",
+  "body": "Moderate and muscular",
+  "coat": "Short",
+  "pattern": "All"
+ },
+ {
+  "en": "| Asian",
+  "wiki": "Asian cat",
+  "origin": "United Kingdom",
+  "type": "Crossbreed between the Burmese and Chinchilla Persians",
+  "body": "Moderate",
+  "coat": "Short",
+  "pattern": "All without white and without siamese pointing"
+ },
+ {
+  "en": "| Australian Mist",
+  "wiki": "Australian Mist",
+  "origin": "Australia",
+  "type": "Crossbreed between the Abyssinian, Burmese, and Australian short-haired cats",
+  "body": "Moderate",
+  "coat": "Short",
+  "pattern": "Spotted or marbled"
+ },
+ {
+  "en": "| Balinese",
+  "wiki": "Balinese cat",
+  "origin": "Developed in United States;foundation stock from Thailand",
+  "type": "Mutation of the Siamese",
+  "body": "Semi-foreign",
+  "coat": "Long",
+  "pattern": "Colorpoint"
+ },
+ {
+  "en": "| Bambino",
+  "wiki": "Bambino cat",
+  "origin": "United States",
+  "type": "Crossbreed between the Munchkin and Sphynx",
+  "body": "Dwarf",
+  "coat": "Short",
+  "pattern": "Black + white hairless"
+ },
+ {
+  "en": "| Bengal",
+  "wiki": "Bengal cat",
+  "origin": "Developed in United States,but created in Asia",
+  "type": "|Hybrid of the Abyssinian and Egyptian Mau × leopard cat (Prionailurus bengalensis)",
+  "body": "Large",
+  "coat": "Short",
+  "pattern": "Spotted, marbled, or rosetted"
+ },
+ {
+  "en": "| Birman",
+  "wiki": "Birman",
+  "origin": "Developed in France;foundation stock from Burma (Myanmar)",
+  "type": "The original Birman was crossed with the Siamese and the Persian to create the Birman of today.",
+  "body": "Cobby",
+  "coat": "Semi-long",
+  "pattern": "Mitted colorpoint"
+ },
+ {
+  "en": "| Bombay",
+  "wiki": "Bombay cat",
+  "origin": "United States and Burma (Myanmar)",
+  "type": "Crossbreed between the Black American Shorthair and Sable Burmese",
+  "body": "Cobby",
+  "coat": "Short",
+  "pattern": "Solid black"
+ },
+ {
+  "en": "| Brazilian Shorthair",
+  "wiki": "Brazilian Shorthair",
+  "origin": "Brazil",
+  "type": "Natural",
+  "body": "Normal",
+  "coat": "Short",
+  "pattern": "All"
+ },
+ {
+  "en": "| British Longhair",
+  "wiki": "British Longhair",
+  "origin": "United Kingdom (England)",
+  "type": "Natural",
+  "body": "Cobby",
+  "coat": "Semi-long",
+  "pattern": "All"
+ },
+ {
+  "en": "| British Shorthair",
+  "wiki": "British Shorthair",
+  "origin": "United Kingdom (England)",
+  "type": "Natural",
+  "body": "Cobby",
+  "coat": "Short",
+  "pattern": "All"
+ },
+ {
+  "en": "| Burmese",
+  "wiki": "Burmese cat",
+  "origin": "Burma (Myanmar)",
+  "type": "Natural",
+  "body": "Semi-foreign or semi-cobby",
+  "coat": "Short",
+  "pattern": "Solid and Tortoiseshell"
+ },
+ {
+  "en": "| Burmilla",
+  "wiki": "Burmilla",
+  "origin": "United Kingdom (England)",
+  "type": "Crossbreed between the Burmese and the Chinchilla Persian",
+  "body": "Semi-cobby",
+  "coat": "Short",
+  "pattern": "Solid with Shaded Silver and Silver Tipped patterns"
+ },
+ {
+  "en": "| California Spangled",
+  "wiki": "California Spangled",
+  "origin": "United States",
+  "type": "Crossbreed between the Abyssinian, American Shorthair and British Shorthair",
+  "body": "Moderate",
+  "coat": "Short",
+  "pattern": "Spotted tabby"
+ },
+ {
+  "en": "| Caracat",
+  "wiki": "Caracat",
+  "origin": "Russia",
+  "type": "Hybrid of the Abyssinian and × caracal (Caracal caracal)",
+  "body": "Large",
+  "coat": "Short",
+  "pattern": "Ticked tabby"
+ },
+ {
+  "en": "| Chantilly-Tiffany",
+  "wiki": "Chantilly-Tiffany",
+  "origin": "United States",
+  "type": "Natural",
+  "body": "Cobby",
+  "coat": "Long",
+  "pattern": "Solid, classic tabby, spotted tabby and ticked tabby"
+ },
+ {
+  "en": "| Chartreux",
+  "wiki": "Chartreux",
+  "origin": "France",
+  "type": "Natural",
+  "body": "Muscular; cobby",
+  "coat": "Short",
+  "pattern": "Varying shades of blue"
+ },
+ {
+  "en": "| Chausie",
+  "wiki": "Chausie",
+  "origin": "United States",
+  "type": "Hybrid of the Abyssinian × jungle cat (Felis chaus)",
+  "body": "Normal",
+  "coat": "Short",
+  "pattern": "Solid black, black grizzled tabby and black ticked tabby"
+ },
+ {
+  "en": "| Colorpoint Shorthair",
+  "wiki": "Colorpoint Shorthair",
+  "origin": "United Kingdom (England)",
+  "type": "Crossbreed between the Abyssinian, Siamese and short-haired cats",
+  "body": "Foreign",
+  "coat": "Short",
+  "pattern": "Colorpoint"
+ },
+ {
+  "en": "| Cornish Rex",
+  "wiki": "Cornish Rex",
+  "origin": "Cornwall, England, United Kingdom",
+  "type": "Mutation",
+  "body": "Foreign",
+  "coat": "Rex",
+  "pattern": "All"
+ },
+ {
+  "en": "| Cymric, Manx Longhair or Long-haired Manx",
+  "wiki": "Cymric cat",
+  "origin": "Isle of Man, United States, and Canada",
+  "type": "Mutation of the Manx (shortened tail)",
+  "body": "Semi-cobby",
+  "coat": "Long",
+  "pattern": "All"
+ },
+ {
+  "en": "| Devon Rex",
+  "wiki": "Devon Rex",
+  "origin": "Buckfastleigh, Devon, England, United Kingdom",
+  "type": "Mutation",
+  "body": "Semi-foreign",
+  "coat": "Rex",
+  "pattern": "All"
+ },
+ {
+  "en": "| Donskoy orDon Sphynx",
+  "wiki": "Donskoy cat",
+  "origin": "Russia",
+  "type": "Mutation",
+  "body": "Semi-foreign",
+  "coat": "Hairless",
+  "pattern": "Solid"
+ },
+ {
+  "en": "| Dragon Li orChinese Li Hua",
+  "wiki": "Dragon Li",
+  "origin": "China",
+  "type": "Natural",
+  "body": "Normal",
+  "coat": "Short",
+  "pattern": "Ticked tabby"
+ },
+ {
+  "en": "| Dwelf",
+  "wiki": "List of experimental cat breeds",
+  "origin": "United States",
+  "type": "Crossbreed between the American Curl, Munchkin and Sphynx",
+  "body": "Dwarf",
+  "coat": "Hairless",
+  "pattern": "All"
+ },
+ {
+  "en": "| Egyptian Mau",
+  "wiki": "Egyptian Mau",
+  "origin": "Egypt",
+  "type": "Natural",
+  "body": "Moderate and muscular",
+  "coat": "Short",
+  "pattern": "Spotted tabby"
+ },
+ {
+  "en": "| European Shorthair",
+  "wiki": "European Shorthair",
+  "origin": "Continental Europe",
+  "type": "Natural",
+  "body": "Moderate",
+  "coat": "Short",
+  "pattern": "All"
+ },
+ {
+  "en": "| Exotic Shorthair",
+  "wiki": "Exotic Shorthair",
+  "origin": "United States",
+  "type": "Crossbreed between the American Shorthair and Persian",
+  "body": "Cobby",
+  "coat": "Short",
+  "pattern": "All"
+ },
+ {
+  "en": "| Foldex",
+  "wiki": "Foldex cat",
+  "origin": "Canada",
+  "type": "Crossbreed between the Exotic Shorthair and Scottish Fold",
+  "body": "Cobby",
+  "coat": "Short",
+  "pattern": "All"
+ },
+ {
+  "en": "| Foreign White",
+  "wiki": "Foreign White",
+  "origin": "United Kingdom (England)",
+  "type": "Natural",
+  "body": "Normal",
+  "coat": "Short",
+  "pattern": "White"
+ },
+ {
+  "en": "| German Rex",
+  "wiki": "German Rex",
+  "origin": "Germany",
+  "type": "Mutation",
+  "body": "Semi-foreign",
+  "coat": "Rex",
+  "pattern": "All"
+ },
+ {
+  "en": "| Havana Brown",
+  "wiki": "Havana Brown",
+  "origin": "United Kingdom (England);foundation stock from Thailand",
+  "type": "Crossbreed between the Siamese and black short-haired cats",
+  "body": "Semi-foreign",
+  "coat": "Short",
+  "pattern": "Solid brown"
+ },
+ {
+  "en": "| Highlander",
+  "wiki": "Highlander cat",
+  "origin": "United States",
+  "type": "Crossbreed between the Desert Lynx and Jungle Curl",
+  "body": "Moderate",
+  "coat": "Short/long",
+  "pattern": "All"
+ },
+ {
+  "en": "| Himalayan",
+  "wiki": "Himalayan cat",
+  "origin": "United States and United Kingdom",
+  "type": "Crossbreed between the Persian and Siamese",
+  "body": "Cobby",
+  "coat": "Long",
+  "pattern": "Colorpoint"
+ },
+ {
+  "en": "| Jianzhou cat",
+  "wiki": "Jianzhou cat",
+  "origin": "China",
+  "type": "Natural",
+  "body": "Normal",
+  "coat": "Short",
+  "pattern": "Multi-color"
+ },
+ {
+  "en": "| Japanese Bobtail",
+  "wiki": "Japanese Bobtail",
+  "origin": "Japan",
+  "type": "Mutation of shortened tail",
+  "body": "Moderate",
+  "coat": "Short/long",
+  "pattern": "All"
+ },
+ {
+  "en": "| Javanese orColorpoint Longhair",
+  "wiki": "Javanese cat",
+  "origin": "Developed in United States and Canada;foundation stock from Southeast Asia",
+  "type": "Crossbreed between the Balinese (with some Colorpoint Shorthair), Oriental Longhair and Siamese",
+  "body": "Oriental",
+  "coat": "Long",
+  "pattern": "Colorpoint (excluding solid black, blue, chocolate, and lilac)"
+ },
+ {
+  "en": "| Kanaani",
+  "wiki": "Kanaani cat",
+  "origin": "Israel",
+  "type": "Hybrid of domestic short-haired cats × African wildcat (Felis lybica)",
+  "body": "Semi-foreign",
+  "coat": "Short",
+  "pattern": "Black, chocolate or cinnamon in spotted or blotched tabby"
+ },
+ {
+  "en": "| Karelian Bobtail",
+  "wiki": "Karelian Bobtail",
+  "origin": "Ladoga Karelia, Russia",
+  "type": "Natural, mutation of shortened tail",
+  "body": "Medium",
+  "coat": "Short/long",
+  "pattern": "All Western"
+ },
+ {
+  "en": "| Khao Manee",
+  "wiki": "Khao Manee",
+  "origin": "Thailand",
+  "type": "Natural",
+  "body": "Moderate",
+  "coat": "Short",
+  "pattern": "Solid white"
+ },
+ {
+  "en": "| Kinkalow",
+  "wiki": "Kinkalow",
+  "origin": "United States",
+  "type": "Crossbreed between the Munchkin and American Curl",
+  "body": "Dwarf",
+  "coat": "Short",
+  "pattern": "All"
+ },
+ {
+  "en": "| Korat",
+  "wiki": "Korat",
+  "origin": "Thailand",
+  "type": "Natural",
+  "body": "Semi-foreign or semi-cobby and muscular",
+  "coat": "Short",
+  "pattern": "Solid blue"
+ },
+ {
+  "en": "| Korean Bobtail",
+  "wiki": "Korean Bobtail",
+  "origin": "Korea",
+  "type": "Natural, mutation of shortened tail",
+  "body": "Moderate",
+  "coat": "Short/long",
+  "pattern": "All"
+ },
+ {
+  "en": "| Korn Ja or Konja",
+  "wiki": "Korn Ja",
+  "origin": "Thailand",
+  "type": "Natural",
+  "body": "Small",
+  "coat": "Short",
+  "pattern": "Solid black"
+ },
+ {
+  "en": "| Kurilian Bobtail",
+  "wiki": "Kurilian Bobtail",
+  "origin": "Kuril Islands, Russia",
+  "type": "Natural, mutation of shortened tail",
+  "body": "Medium",
+  "coat": "Short/long",
+  "pattern": "All Western"
+ },
+ {
+  "en": "| Lambkin",
+  "wiki": "Lambkin cat",
+  "origin": "United States",
+  "type": "Crossbreed between the Munchkin and Selkirk Rex",
+  "body": "Dwarf",
+  "coat": "Rex",
+  "pattern": "All"
+ },
+ {
+  "en": "| LaPerm",
+  "wiki": "LaPerm",
+  "origin": "United States",
+  "type": "Mutation",
+  "body": "Moderate",
+  "coat": "Rex",
+  "pattern": "All"
+ },
+ {
+  "en": "| Lykoi",
+  "wiki": "Lykoi",
+  "origin": "United States",
+  "type": "Mutation",
+  "body": "Moderate",
+  "coat": "Sparse haired",
+  "pattern": "Black roan"
+ },
+ {
+  "en": "| Maine Coon",
+  "wiki": "Maine Coon",
+  "origin": "United States",
+  "type": "Natural, crossbreed",
+  "body": "Large",
+  "coat": "Semi-long/long",
+  "pattern": "All Western"
+ },
+ {
+  "en": "| Manx",
+  "wiki": "Manx cat",
+  "origin": "Isle of Man",
+  "type": "Mutation of shortened tail",
+  "body": "Moderate",
+  "coat": "Short/long",
+  "pattern": "All"
+ },
+ {
+  "en": "| Mekong Bobtail",
+  "wiki": "Mekong Bobtail",
+  "origin": "Developed in Russia;foundation stock ultimately from Southeast Asia",
+  "type": "Mutation of shortened tail",
+  "body": "Moderate",
+  "coat": "Short",
+  "pattern": "Colorpoint"
+ },
+ {
+  "en": "| Minskin",
+  "wiki": "Minskin",
+  "origin": "United States",
+  "type": "Crossbreed between the Munchkin, Burmese, Devon Rex, and Sphynx",
+  "body": "Dwarf",
+  "coat": "Hairless",
+  "pattern": "All"
+ },
+ {
+  "en": "| Minuet",
+  "wiki": "Minuet cat",
+  "origin": "United States",
+  "type": "Crossbreed between the Persian and Munchkin",
+  "body": "Dwarf",
+  "coat": "Short/long",
+  "pattern": "All"
+ },
+ {
+  "en": "| Munchkin",
+  "wiki": "Munchkin cat",
+  "origin": "United States",
+  "type": "Mutation of dwarf cat",
+  "body": "Dwarf",
+  "coat": "Short/long",
+  "pattern": "All"
+ },
+ {
+  "en": "| Nebelung",
+  "wiki": "Nebelung",
+  "origin": "United States",
+  "type": "Natural, mutation",
+  "body": "Foreign",
+  "coat": "Semi-long",
+  "pattern": "Solid blue"
+ },
+ {
+  "en": "| Neva Masquerade",
+  "wiki": "Neva Masquerade",
+  "origin": "Russia",
+  "type": "Crossbreed between the Siberian and a colorpoint cat",
+  "body": "Cobby",
+  "coat": "Long",
+  "pattern": "Colorpoint"
+ },
+ {
+  "en": "| Norwegian Forest cat",
+  "wiki": "Norwegian Forest cat",
+  "origin": "Norway",
+  "type": "Natural",
+  "body": "Cobby",
+  "coat": "Long",
+  "pattern": "All Western"
+ },
+ {
+  "en": "| Ocicat",
+  "wiki": "Ocicat",
+  "origin": "United States",
+  "type": "Crossbreed between the Abyssinian, American Shorthair and Siamese",
+  "body": "Large",
+  "coat": "Short",
+  "pattern": "Spotted tabby"
+ },
+ {
+  "en": "| Ojos Azules",
+  "wiki": "Ojos Azules",
+  "origin": "United States",
+  "type": "Crossbreed",
+  "body": "Moderate",
+  "coat": "Short",
+  "pattern": "All"
+ },
+ {
+  "en": "| Oriental Bicolour",
+  "wiki": "Oriental Bicolour",
+  "origin": "Developed in United States and United Kingdom, later in Continental Europe;foundation stock ultimately from Thailand",
+  "type": "Color variety of the Oriental Shorthair",
+  "body": "Oriental",
+  "coat": "Short",
+  "pattern": "Bicolor"
+ },
+ {
+  "en": "| Oriental Longhair",
+  "wiki": "Oriental Longhair",
+  "origin": "Developed in United States and United Kingdom;foundation stock ultimately from Thailand",
+  "type": "Crossbreed between the Oriental Shorthair and long-haired cats",
+  "body": "Oriental",
+  "coat": "Semi-long",
+  "pattern": "All; if colorpoint is considered to be a separate breed, it is called the Javanese"
+ },
+ {
+  "en": "| Oriental Shorthair",
+  "wiki": "Oriental Shorthair",
+  "origin": "Developed in United States and United Kingdom;foundation stock ultimately from Thailand",
+  "type": "Crossbreed between the European Shorthair and Siamese",
+  "body": "Oriental",
+  "coat": "Short",
+  "pattern": "All"
+ },
+ {
+  "en": "| Persian",
+  "wiki": "Persian cat",
+  "origin": "Developed in United States and Europe;foundation stock from Greater Iran",
+  "type": "Mutation of the Traditional Persian",
+  "body": "Cobby",
+  "coat": "Long",
+  "pattern": "All but colorpoint"
+ },
+ {
+  "en": "| Persian",
+  "wiki": "Traditional Persian",
+  "origin": "Greater Iran",
+  "type": "Natural, but some crossbreeding with the Turkish Angora",
+  "body": "Cobby",
+  "coat": "Long",
+  "pattern": "All but colorpoint"
+ },
+ {
+  "en": "| Peterbald",
+  "wiki": "Peterbald",
+  "origin": "Russia",
+  "type": "Crossbreed between the Donskoy, Oriental Shorthair and Siamese;before this, it was between the Balinese and Javanese",
+  "body": "Oriental",
+  "coat": "Hairless, velour, brush, or straight coat",
+  "pattern": "All"
+ },
+ {
+  "en": "| Pixie-bob",
+  "wiki": "Pixie-bob",
+  "origin": "United States",
+  "type": "Mutation (falsely claimed to be a hybrid of the domestic cat and the bobcat (Lynx rufus) early on)",
+  "body": "Medium",
+  "coat": "Short",
+  "pattern": "Black spotted tabby"
+ },
+ {
+  "en": "| Ragamuffin",
+  "wiki": "Ragamuffin cat",
+  "origin": "United States",
+  "type": "Crossbreed between the Ragdoll with limited out-crossing to the Himalayan, the Persian, and other long-haired cats",
+  "body": "Cobby",
+  "coat": "Long",
+  "pattern": "All"
+ },
+ {
+  "en": "| Ragdoll",
+  "wiki": "Ragdoll",
+  "origin": "United States",
+  "type": "Behavioral mutation in a crossbreed, presumed to be between the Persian or Turkish Angora and the Birman or Burmese",
+  "body": "Cobby",
+  "coat": "Long",
+  "pattern": "Colorpoint, mitted, or bicolor"
+ },
+ {
+  "en": "| Raas",
+  "wiki": "Raas cat",
+  "origin": "Raas Island, Indonesia",
+  "type": "Natural",
+  "body": "Moderate",
+  "coat": "Short",
+  "pattern": "Solid black, blue, chocolate, lilac"
+ },
+ {
+  "en": "| Russian Blue",
+  "wiki": "Russian Blue",
+  "origin": "Russia",
+  "type": "Natural",
+  "body": "Moderate, Oriental",
+  "coat": "Short",
+  "pattern": "Solid blue"
+ },
+ {
+  "en": "| Russian White, Russian Black and Russian Tabby",
+  "wiki": "Russian White, Black, and Tabby",
+  "origin": "Developed in Australia;foundation stock from Russia",
+  "type": "Crossbreeds between the Russian Blue and short-haired cats from Siberia, Russia",
+  "body": "Moderate",
+  "coat": "Short",
+  "pattern": "Solid white, solid black and tabby"
+ },
+ {
+  "en": "| Sam Sawet",
+  "wiki": "Thai cat",
+  "origin": "Thailand",
+  "type": "Color variety of the Thai",
+  "body": "Moderate",
+  "coat": "Short",
+  "pattern": "Solid"
+ },
+ {
+  "en": "| Savannah",
+  "wiki": "Savannah cat",
+  "origin": "United States",
+  "type": "Hybrid of the domestic cat x serval (Leptailurus serval)",
+  "body": "Large",
+  "coat": "Short",
+  "pattern": "Spotted"
+ },
+ {
+  "en": "| Scottish Fold",
+  "wiki": "Scottish Fold",
+  "origin": "United Kingdom (Scotland)",
+  "type": "Mutation of the bones and cartilage of the ears",
+  "body": "Cobby",
+  "coat": "Short/long",
+  "pattern": "All"
+ },
+ {
+  "en": "| Selkirk Rex",
+  "wiki": "Selkirk Rex",
+  "origin": "United States in 1988",
+  "type": "Mutation/crossbreed between the American Shorthair, Persian, Himalayan, Exotic Shorthair and British Shorthair",
+  "body": "Large and cobby",
+  "coat": "Short/long (semi-long to long)",
+  "pattern": "All"
+ },
+ {
+  "en": "| Serengeti",
+  "wiki": "Serengeti cat",
+  "origin": "United States",
+  "type": "Crossbreed/hybrid between the Bengal and Oriental Shorthair",
+  "body": "Oriental",
+  "coat": "Short",
+  "pattern": "Spotted"
+ },
+ {
+  "en": "| Siamese",
+  "wiki": "Siamese cat",
+  "origin": "Developed in United States and Europe;foundation stock from Thailand",
+  "type": "Mutation of the Thai",
+  "body": "Oriental",
+  "coat": "Short",
+  "pattern": "Colorpoint"
+ },
+ {
+  "en": "| Siberian orSiberian Forest Cat )",
+  "wiki": "Siberian cat",
+  "origin": "Siberian Tundra, Russia.",
+  "type": "Natural",
+  "body": "Cobby",
+  "coat": "Long",
+  "pattern": "All Western"
+ },
+ {
+  "en": "| Singapura",
+  "wiki": "Singapura cat",
+  "origin": "Developed in United States;foundation stock from Singapore",
+  "type": "Possibly a mutation of a crossbreed (excluding the Munchkin), solving why they are so small",
+  "body": "Small",
+  "coat": "Short",
+  "pattern": "Ticked tabby"
+ },
+ {
+  "en": "| Snowshoe",
+  "wiki": "Snowshoe cat",
+  "origin": "United States",
+  "type": "Crossbreed between the American Shorthair and Siamese",
+  "body": "Moderate",
+  "coat": "|Short",
+  "pattern": "Mitted colorpoint"
+ },
+ {
+  "en": "| Sokoke",
+  "wiki": "Sokoke",
+  "origin": "Kenya",
+  "type": "Natural",
+  "body": "Moderate",
+  "coat": "Short",
+  "pattern": "Ticked tabby"
+ },
+ {
+  "en": "| Somali",
+  "wiki": "Somali cat",
+  "origin": "United States, Canada",
+  "type": "Mutation",
+  "body": "Cobby",
+  "coat": "Long",
+  "pattern": "Ticked tabby"
+ },
+ {
+  "en": "| Sphynx",
+  "wiki": "Sphynx cat",
+  "origin": "Canada, Europe",
+  "type": "Mutation",
+  "body": "Oriental",
+  "coat": "Hairless",
+  "pattern": "All"
+ },
+ {
+  "en": "| Suphalak",
+  "wiki": "Suphalak",
+  "origin": "Thailand",
+  "type": "Natural",
+  "body": "Moderate",
+  "coat": "Short",
+  "pattern": "Solid reddish-brown"
+ },
+ {
+  "en": "| Thai",
+  "wiki": "Thai cat",
+  "origin": "Developed in Europe;foundation stock from Thailand",
+  "type": "Natural",
+  "body": "Moderate",
+  "coat": "Short",
+  "pattern": "Colorpoint"
+ },
+ {
+  "en": "| Thai Lilac, Thai Blue Point and Thai Lilac Point",
+  "wiki": "Korat",
+  "origin": "Thailand",
+  "type": "Color varieties of the Korat",
+  "body": "Moderate",
+  "coat": "Short",
+  "pattern": "Solid lilac and colorpoint (blue point and lilac point only)"
+ },
+ {
+  "en": "| Tiffanie",
+  "wiki": "Tiffanie",
+  "origin": "United Kingdom",
+  "type": "Crossbreed between the Burmese and Chinchilla Persians",
+  "body": "Moderate",
+  "coat": "Semi-long",
+  "pattern": "All without white and without siamese pointing"
+ },
+ {
+  "en": "| Tonkinese",
+  "wiki": "Tonkinese cat",
+  "origin": "Canada, United States",
+  "type": "Crossbreed between the Burmese and Siamese",
+  "body": "Oriental",
+  "coat": "Short",
+  "pattern": "Colorpoint, mink, or solid"
+ },
+ {
+  "en": "| Toybob",
+  "wiki": "Toybob",
+  "origin": "Russia",
+  "type": "Mutation",
+  "body": "Dwarf",
+  "coat": "Short",
+  "pattern": "All"
+ },
+ {
+  "en": "| Toyger",
+  "wiki": "Toyger",
+  "origin": "United States",
+  "type": "Crossbreed/hybrid between the Bengal and short-haired cats",
+  "body": "Moderate",
+  "coat": "Short",
+  "pattern": "Mackerel tabby"
+ },
+ {
+  "en": "| Turkish Angora",
+  "wiki": "Turkish Angora",
+  "origin": "Turkey",
+  "type": "Natural",
+  "body": "Semi-cobby",
+  "coat": "Semi-long",
+  "pattern": "All"
+ },
+ {
+  "en": "| Turkish Van in Turkish), a landrace (not breed) of cats native to the Lake Van region of Turkey. The Turkish Van has no known connection to cats from this region, but they are often confused due to the name similarity and incorrect claims sometimes made by breeders.}}",
+  "wiki": "Turkish Van",
+  "origin": "Developed in United Kingdom;foundation stock from Turkey",
+  "type": "Natural",
+  "body": "Semi-cobby",
+  "coat": "Semi-long",
+  "pattern": "Van pattern"
+ },
+ {
+  "en": "| Van cat",
+  "wiki": "Van cat",
+  "origin": "foundation stock from Lake Van region, Turkey",
+  "type": "Natural",
+  "body": "Svelte",
+  "coat": "Long",
+  "pattern": "Solid white"
+ },
+ {
+  "en": "| Ukrainian Levkoy",
+  "wiki": "Ukrainian Levkoy",
+  "origin": "Ukraine",
+  "type": "Crossbreed between the Donskoy and Scottish Fold",
+  "body": "Moderate",
+  "coat": "Hairless",
+  "pattern": "Solid gray"
+ },
+ {
+  "en": "| York Chocolate",
+  "wiki": "York Chocolate",
+  "origin": "New York, United States",
+  "type": "Natural",
+  "body": "Moderate",
+  "coat": "Long",
+  "pattern": "Solid chocolate and solid lilac or any of these colours with white"
+ }
+]
