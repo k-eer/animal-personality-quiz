@@ -128,6 +128,9 @@
     function showScreen(screen) {
         [screenStart, screenQuiz, screenResult, screenCatalog].forEach(s => s.classList.add('hidden'));
         screen.classList.remove('hidden');
+        screen.classList.remove('animate-fade-in');
+        void screen.offsetWidth;
+        screen.classList.add('animate-fade-in');
         window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
@@ -143,9 +146,10 @@
         SPECIES_IDS.forEach((id, idx) => {
             const sp = SPECIES[id];
             const card = document.createElement('div');
-            card.className = 'species-card p-4 rounded-2xl bg-cream-100/85 border border-cream-200 cursor-pointer' +
+            card.className = 'species-card species-card-in p-4 rounded-2xl bg-cream-100/85 border border-cream-200 cursor-pointer' +
                 (SPECIES_IDS.length % 2 === 1 && idx === SPECIES_IDS.length - 1 ? ' sm:col-span-2' : '');
             card.dataset.start = id;
+            card.style.setProperty('--i', idx);
             card.setAttribute('role', 'button');
             card.setAttribute('tabindex', '0');
             card.innerHTML = `
@@ -241,7 +245,8 @@
             const isSelected = state.answers[state.currentIndex] === idx;
             const btn = document.createElement('button');
             btn.type = 'button';
-            btn.className = `answer-btn w-full text-left p-3.5 sm:p-4 rounded-2xl border border-cream-200 bg-white flex items-start gap-3 cursor-pointer ${isSelected ? 'selected' : ''}`;
+            btn.className = `answer-in answer-btn w-full text-left p-3.5 sm:p-4 rounded-2xl border border-cream-200 bg-white flex items-start gap-3 cursor-pointer ${isSelected ? 'selected' : ''}`;
+            btn.style.animationDelay = `${idx * 55}ms`;
             btn.innerHTML = `
                 <span class="flex-shrink-0 w-7 h-7 rounded-xl bg-cream-100 text-espresso-800 font-bold text-xs flex items-center justify-center mt-0.5 border border-cream-200/80">${letters[idx]}</span>
                 <span class="text-sm sm:text-[15px] text-espresso-900 leading-snug font-medium">${escapeHtml(opt.text)}</span>
@@ -311,8 +316,10 @@
         }
 
         if (matchPercent !== null) {
-            resultMatchBadge.textContent = `Совпадение ${matchPercent}%`;
+            resultMatchBadge.innerHTML = `Совпадение <span id="match-num">0</span>%`;
             resultMatchBadge.classList.remove('hidden');
+            countUp($('match-num'), matchPercent, '');
+            if (!state.openedFromCatalog) launchConfetti();
         } else {
             resultMatchBadge.classList.add('hidden');
         }
@@ -352,7 +359,8 @@
                 if (item.breed.id === breed.id) return;
                 const card = document.createElement('button');
                 card.type = 'button';
-                card.className = 'text-left p-2.5 rounded-2xl bg-cream-100/90 hover:bg-cream-200/80 border border-cream-200 transition-all cursor-pointer flex items-center gap-2.5';
+                card.className = 'card-in text-left p-2.5 rounded-2xl bg-cream-100/90 hover:bg-cream-200/80 border border-cream-200 transition-all cursor-pointer flex items-center gap-2.5';
+                card.style.setProperty('--i', idx);
                 card.innerHTML = `
                     <div class="relative flex-shrink-0 w-12 h-12 rounded-xl overflow-hidden bg-cream-200 border border-cream-300/50 flex items-center justify-center">
                         <div class="runner-ph absolute inset-0 shimmer-bg flex items-center justify-center text-sm">${sp.icon}</div>
@@ -402,11 +410,13 @@
         showScreen(screenResult);
 
         setTimeout(() => {
-            sp.traitKeys.forEach(k => {
+            sp.traitKeys.forEach((k, i) => {
                 const val = breed.traits[sp.traitKeys.indexOf(k)];
                 const valEl = document.getElementById(`val-${k}`);
                 const barEl = document.getElementById(`bar-${k}`);
-                if (valEl && barEl) { valEl.textContent = `${val}%`; barEl.style.width = `${val}%`; }
+                if (!valEl || !barEl) return;
+                barEl.style.width = `${val}%`;
+                countUp(valEl, val, '%', i * 70);
             });
         }, 90);
 
@@ -878,10 +888,11 @@
         }
 
         catalogGrid.innerHTML = '';
-        filtered.forEach(b => {
+        filtered.forEach((b, idx) => {
             const item = document.createElement('button');
             item.type = 'button';
-            item.className = 'text-left p-2.5 rounded-2xl bg-cream-100/75 hover:bg-cream-200/70 border border-cream-200/80 transition-all cursor-pointer flex items-center gap-3';
+            item.className = 'catalog-card-in text-left p-2.5 rounded-2xl bg-cream-100/75 hover:bg-cream-200/70 border border-cream-200/80 transition-all cursor-pointer flex items-center gap-3';
+            item.style.setProperty('--i', Math.min(idx, 24));
             const sorted = [...sp.traitKeys].sort((x, y) => b.traits[sp.traitKeys.indexOf(y)] - b.traits[sp.traitKeys.indexOf(x)]);
             const traitLine = `${sp.traitLabels[sorted[0]]} ${b.traits[sp.traitKeys.indexOf(sorted[0])]}% · ${sp.traitLabels[sorted[1]]} ${b.traits[sp.traitKeys.indexOf(sorted[1])]}%`;
             item.innerHTML = `
@@ -974,8 +985,102 @@
     }
 
     // =========================================================================
+    // 9.5 ДИНАМИКА: частицы, счётчики, конфетти
+    // =========================================================================
+    const reduceMotion = window.matchMedia
+        && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const AMBIENT_GLYPHS = ['🐾', '🐈', '🐕', '🐴', '🐰', '🦜', '✨', '🌱'];
+
+    function initAmbient() {
+        const layer = $('particles');
+        if (!layer || reduceMotion) return;
+        layer.innerHTML = '';
+        for (let i = 0; i < 18; i++) {
+            const p = document.createElement('span');
+            p.className = 'particle';
+            p.textContent = AMBIENT_GLYPHS[i % AMBIENT_GLYPHS.length];
+            p.style.left = (Math.random() * 100).toFixed(2) + '%';
+            p.style.bottom = (-4 - Math.random() * 6).toFixed(1) + '%';
+            p.style.fontSize = (11 + Math.random() * 13).toFixed(1) + 'px';
+            p.style.animationDuration = (9 + Math.random() * 12).toFixed(1) + 's';
+            p.style.animationDelay = (-Math.random() * 22).toFixed(1) + 's';
+            layer.appendChild(p);
+        }
+    }
+
+    // Плавный счётчик числа: совпадение в процентах и шкалы характера
+    function countUp(el, to, suffix = '%', delay = 0) {
+        if (!el) return;
+        if (reduceMotion) { el.textContent = to + suffix; return; }
+        const dur = 820;
+        const start = performance.now() + delay;
+        const step = (now) => {
+            const t = Math.min(1, Math.max(0, (now - start) / dur));
+            const eased = 1 - Math.pow(1 - t, 3);
+            el.textContent = Math.round(to * eased) + suffix;
+            if (t < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+    }
+
+    // Конфетти в честь результата
+    function launchConfetti() {
+        const canvas = $('confetti-canvas');
+        if (!canvas || reduceMotion) return;
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const vw = window.innerWidth;
+        const vh = window.innerHeight;
+        canvas.width = vw * dpr;
+        canvas.height = vh * dpr;
+        canvas.style.width = vw + 'px';
+        canvas.style.height = vh + 'px';
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        const colors = ['#D9724B', '#E58A65', '#F0D4B4', '#5C473D', '#C05B36'];
+        const parts = [];
+        for (let i = 0; i < 90; i++) {
+            parts.push({
+                x: vw * (0.18 + Math.random() * 0.64),
+                y: vh * 0.26 + Math.random() * 30,
+                vx: (Math.random() - 0.5) * 7,
+                vy: -5 - Math.random() * 8,
+                size: 5 + Math.random() * 7,
+                rot: Math.random() * Math.PI,
+                vr: (Math.random() - 0.5) * 0.26,
+                color: colors[i % colors.length],
+                life: 0,
+                max: 55 + Math.random() * 45
+            });
+        }
+        const tick = () => {
+            ctx.clearRect(0, 0, vw, vh);
+            let alive = 0;
+            parts.forEach(p => {
+                p.life++;
+                if (p.life > p.max) return;
+                alive++;
+                p.vy += 0.22;
+                p.vx *= 0.994;
+                p.x += p.vx;
+                p.y += p.vy;
+                p.rot += p.vr;
+                ctx.save();
+                ctx.translate(p.x, p.y);
+                ctx.rotate(p.rot);
+                ctx.fillStyle = p.color;
+                ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.6);
+                ctx.restore();
+            });
+            if (alive > 0) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+    }
+
+    // =========================================================================
     // 10. ЗАПУСК
     // =========================================================================
+    initAmbient();
     renderSpeciesGrid();
     renderScienceBase();
     showScreen(screenStart);

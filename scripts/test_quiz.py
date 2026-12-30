@@ -35,9 +35,9 @@ with sync_playwright() as p:
             if page.locator('#screen-result').is_visible():
                 break
             btn = page.locator('#answers-list .answer-btn').first
-            if btn.count() == 0:
+            if btn.count() == 0 or not btn.is_visible():
                 break
-            btn.click()
+            btn.dispatch_event('click')  # анимированная кнопка: клик без actionability-проверок
             page.wait_for_timeout(260)
 
         page.wait_for_timeout(900)
