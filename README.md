@@ -19,7 +19,7 @@
 [![Сборка не нужна](https://img.shields.io/badge/сборка-не_нужна-success?style=flat-square)](index.html)
 [![Лицензия](https://img.shields.io/badge/лицензия-MIT-D9724B?style=for-the-badge)](LICENSE)
 
-**[Открыть живое демо →](https://k-eer.github.io/animal-personality-quiz/)** &nbsp;·&nbsp; **[Скачать одним файлом](https://github.com/k-eer/animal-personality-quiz/raw/main/download/animal-personality-quiz.html)**
+**[Открыть живое демо →](https://k-eer.github.io/animal-personality-quiz/)** &nbsp;·&nbsp; **[Анимированная презентация →](https://k-eer.github.io/animal-personality-quiz/landing.html)** &nbsp;·&nbsp; **[Скачать одним файлом](https://github.com/k-eer/animal-personality-quiz/raw/main/download/animal-personality-quiz.html)**
 
 </div>
 
