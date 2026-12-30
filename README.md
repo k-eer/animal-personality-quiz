@@ -4,7 +4,7 @@
 
 # Кто ты из животных?
 
-**Пять породных тестов характера в одном HTML-файле: кошки, собаки, лошади, кролики и попугаи — 1321 пород и видов с опорой на научные исследования.**
+**Пять породных тестов характера в одном HTML-файле: кошки, собаки, лошади, кролики и попугаи — 1858 пород и видов с опорой на научные исследования.**
 
 [![Живое демо](https://img.shields.io/badge/демо-▶_k-eer.github.io-D9724B?style=for-the-badge&logo=github&logoColor=white)](https://k-eer.github.io/animal-personality-quiz/)
 [![Звёзды](https://img.shields.io/github/stars/k-eer/animal-personality-quiz?style=for-the-badge&logo=github&color=D9724B)](https://github.com/k-eer/animal-personality-quiz/stargazers)
@@ -14,7 +14,7 @@
 [![Размер](https://img.shields.io/github/repo-size/k-eer/animal-personality-quiz?style=for-the-badge&color=5C473D)](https://github.com/k-eer/animal-personality-quiz)
 
 [![Тестов: 5](https://img.shields.io/badge/тестов-5-E58A65?style=flat-square)](https://k-eer.github.io/animal-personality-quiz/)
-[![Пород и видов: 1321](https://img.shields.io/badge/пород_и_видов-1321-5C473D?style=flat-square)](https://k-eer.github.io/animal-personality-quiz/)
+[![Пород и видов: 1858](https://img.shields.io/badge/пород_и_видов-1858-5C473D?style=flat-square)](https://k-eer.github.io/animal-personality-quiz/)
 [![Один файл](https://img.shields.io/badge/приложение-один_файл-9cf?style=flat-square)](index.html)
 [![Сборка не нужна](https://img.shields.io/badge/сборка-не_нужна-success?style=flat-square)](index.html)
 [![Лицензия](https://img.shields.io/badge/лицензия-MIT-D9724B?style=for-the-badge)](LICENSE)
@@ -51,8 +51,8 @@
 | 🐈 Кошки | 217 | 20 | Feline Five, Fe-BARQ |
 | 🐕 Собаки | 563 | 12 | C-BARQ, генетика поведения |
 | 🐴 Лошади | 481 | 12 | Horse Personality Questionnaire |
-| 🐰 Кролики | 30 | 12 | Ellis 2020, Andersson 2014 |
-| 🦜 Попугаи | 30 | 12 | Grant 2024, четыре измерения |
+| 🐰 Кролики | 193 | 12 | Ellis 2020, Andersson 2014 |
+| 🦜 Попугаи | 404 | 12 | Grant 2024, четыре измерения |
 
 - **Человеческие сценарии** — все вопросы описывают ситуации из жизни человека, а профиль сравнивается с профилями пород
 - **Каталог всех записей** с поиском, фильтрами и мини-профилем характера каждой породы

@@ -1,0 +1,794 @@
+{
+ "Beaver": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Angora rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "American&nbsp;Fuzzy&nbsp;Lop": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Blue of Sint-Niklaas": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "American Sable": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "American rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Beveren rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Argente rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Bauscat rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Baladi White (rabbit)": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Alaska rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Altex rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Blanc de Bouscat": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Beige rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Blanc de Hotot": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Blanc de Termonde": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Blanc de Popielno": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Blue of Ham": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Armenian Marder": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Big Silver Marten rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Blue Imperial rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Chinchilla": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Criollo": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Dwarf rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Californian rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Dutch rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Chinchilla rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Enderby Island rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Checkered Giant rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Cinnamon rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Czech Red rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Bourbonnais Grey rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Deilenaar": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Caldes rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Brown Chestnut of Lorraine": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Chaudry rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "British Giant rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Cashmere Lop": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Continental Giant rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Brazilian domestic rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Carmagnola Grey": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Dwarf Hotot": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "France",
+  "fur": "",
+  "ears": ""
+ },
+ "Czech Checkered rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Dalmatian (rabbit)": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "French Angora": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Flemish Giant rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "French Lop": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "English Spot": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "English Lop": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Havana rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Harlequin rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Fauve de Bourgogne": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Fee de Marbourg": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Hulstlander": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "German Lop": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Golden Glavcot": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Himalayan rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Florida White Rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Gabali rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Gotland rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Gouda rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Netherland Dwarf": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Jersey Wooly": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Mini Rex": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Lop rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Lionhead rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Liptov Baldspotted Rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "New Zealand rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Miniature Lop": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Miniature Lion Lop": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Meissner Lop": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Lilac rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Mellerud rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Japanese White": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Rouennais": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Patagonian": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Sitka": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Petite Brabancon": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Polish rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Rex rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Silver Marten rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Silver Fox rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Rhinelander rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Perlfee": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Palomino rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Norwegian Silver Fox rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Silver rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Sachsengold": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Swan": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Tax-Xiber": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Tri Coloured Dutch": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Thrianta": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Tan rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Zika rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Velveteen Lop": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "United States",
+  "fur": "",
+  "ears": ""
+ },
+ "Thuringer (rabbit)": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "2.5-4.25 kg (for show rabbits)",
+  "origin_text": "Germany",
+  "fur": "",
+  "ears": ""
+ },
+ "St. Nicholas Blue rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Swiss Fox (rabbit)": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ },
+ "Vienna rabbit": {
+  "weight_min": null,
+  "weight_max": null,
+  "weight_text": "",
+  "origin_text": "",
+  "fur": "",
+  "ears": ""
+ }
+}

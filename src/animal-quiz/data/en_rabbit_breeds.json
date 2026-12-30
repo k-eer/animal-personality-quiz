@@ -1,0 +1,3502 @@
+[
+ {
+  "en": "Alaska",
+  "wiki": "Alaska rabbit",
+  "label_key": "Alaska",
+  "weight_min": 7.0,
+  "weight_max": 9.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Германия"
+  ]
+ },
+ {
+  "en": "Altex",
+  "wiki": "Altex rabbit",
+  "label_key": "Altex",
+  "weight_min": 13.0,
+  "weight_max": 13.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "",
+  "origin_all": []
+ },
+ {
+  "en": "American",
+  "wiki": "American rabbit",
+  "label_key": "American",
+  "weight_min": 9.0,
+  "weight_max": 12.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "США",
+  "origin_all": [
+   "США"
+  ]
+ },
+ {
+  "en": "American Chinchilla [US]",
+  "wiki": "American Chinchilla [US]",
+  "label_key": "American Chinchilla",
+  "weight_min": 9.0,
+  "weight_max": 12.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "США",
+  "origin_all": [
+   "США"
+  ]
+ },
+ {
+  "en": "American&nbsp;Fuzzy&nbsp;Lop",
+  "wiki": "American&nbsp;Fuzzy&nbsp;Lop",
+  "label_key": "American&nbsp;Fuzzy&nbsp;Lop",
+  "weight_min": 3.5,
+  "weight_max": 4.0,
+  "fur": "Long",
+  "ears": "Lop",
+  "origin_ru": "США",
+  "origin_all": [
+   "США"
+  ]
+ },
+ {
+  "en": "American Sable",
+  "wiki": "American Sable",
+  "label_key": "American Sable",
+  "weight_min": 7.0,
+  "weight_max": 10.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "США",
+  "origin_all": [
+   "США"
+  ]
+ },
+ {
+  "en": "Angora",
+  "wiki": "Angora rabbit",
+  "label_key": "Angora",
+  "weight_min": 4.4,
+  "weight_max": 12.1,
+  "fur": "Long",
+  "ears": "Erect",
+  "origin_ru": "Турция",
+  "origin_all": [
+   "Турция"
+  ]
+ },
+ {
+  "en": "Argente Bleu",
+  "wiki": "Argente rabbit",
+  "label_key": "Argente Bleu",
+  "weight_min": 6.0,
+  "weight_max": 6.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Argente Brun [UK]",
+  "wiki": "Argente Brun [UK]",
+  "label_key": "Argente Brun",
+  "weight_min": 6.0,
+  "weight_max": 6.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ]
+ },
+ {
+  "en": "Argente Clair",
+  "wiki": "Argente rabbit",
+  "label_key": "Argente Clair",
+  "weight_min": 6.0,
+  "weight_max": 6.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Argente Crème [UK]",
+  "wiki": "Argente Crème [UK]",
+  "label_key": "Argente Crème",
+  "weight_min": 5.0,
+  "weight_max": 5.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Argente de Champagne [UK]",
+  "wiki": "Argente de Champagne [UK]",
+  "label_key": "Argente de Champagne",
+  "weight_min": 9.0,
+  "weight_max": 12.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Argente Noir",
+  "wiki": "Argente rabbit",
+  "label_key": "Argente Noir",
+  "weight_min": 6.0,
+  "weight_max": 6.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Argente St Hubert",
+  "wiki": "Argente rabbit",
+  "label_key": "Argente St Hubert",
+  "weight_min": 6.0,
+  "weight_max": 6.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Armenian Marder",
+  "wiki": "Armenian Marder",
+  "label_key": "Armenian Marder",
+  "weight_min": 1.81,
+  "weight_max": 2.04,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "",
+  "origin_all": []
+ },
+ {
+  "en": "Astrex",
+  "wiki": "Rex rabbit",
+  "label_key": "Astrex",
+  "weight_min": 6.0,
+  "weight_max": 8.0,
+  "fur": "Rex Curly Short",
+  "ears": "Erect",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ]
+ },
+ {
+  "en": "Aurora Negro",
+  "wiki": "Aurora Negro",
+  "label_key": "Aurora Negro",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": []
+ },
+ {
+  "en": "Baladi Black",
+  "wiki": "Baladi Black (rabbit)",
+  "label_key": "Baladi Black",
+  "weight_min": 1.22,
+  "weight_max": 1.22,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Египет",
+  "origin_all": [
+   "Египет"
+  ]
+ },
+ {
+  "en": "Baladi Red",
+  "wiki": "Baladi Red (rabbit)",
+  "label_key": "Baladi Red",
+  "weight_min": 1.27,
+  "weight_max": 1.27,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Египет",
+  "origin_all": [
+   "Египет"
+  ]
+ },
+ {
+  "en": "Baladi White",
+  "wiki": "Baladi White (rabbit)",
+  "label_key": "Baladi White",
+  "weight_min": 0.88,
+  "weight_max": 0.88,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Египет",
+  "origin_all": [
+   "Египет"
+  ]
+ },
+ {
+  "en": "Bauscat",
+  "wiki": "Bauscat rabbit",
+  "label_key": "Bauscat",
+  "weight_min": 8.0,
+  "weight_max": 8.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Египет",
+  "origin_all": [
+   "Египет"
+  ]
+ },
+ {
+  "en": "Beige [UK]",
+  "wiki": "Beige [UK]",
+  "label_key": "Beige",
+  "weight_min": 5.0,
+  "weight_max": 6.5,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "",
+  "origin_all": []
+ },
+ {
+  "en": "Belgian Hare [UK]",
+  "wiki": "Belgian Hare [UK]",
+  "label_key": "Belgian Hare",
+  "weight_min": 8.0,
+  "weight_max": 9.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Бельгия"
+  ]
+ },
+ {
+  "en": "Beveren [UK]",
+  "wiki": "Beveren [UK]",
+  "label_key": "Beveren",
+  "weight_min": 8.0,
+  "weight_max": 8.0,
+  "fur": "Medium",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Бельгия"
+  ]
+ },
+ {
+  "en": "Große Weißgrannen",
+  "wiki": ":de:Weißgrannen",
+  "label_key": "Große Weißgrannen",
+  "weight_min": 8.0,
+  "weight_max": 12.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Хорватия"
+  ]
+ },
+ {
+  "en": "Blanc de Bouscat",
+  "wiki": "Blanc de Bouscat",
+  "label_key": "Blanc de Bouscat",
+  "weight_min": 11.0,
+  "weight_max": 15.5,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Blanc de Hotot",
+  "wiki": "Blanc de Hotot",
+  "label_key": "Blanc de Hotot",
+  "weight_min": 8.0,
+  "weight_max": 11.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Blanc de Popielno",
+  "wiki": "Blanc de Popielno",
+  "label_key": "Blanc de Popielno",
+  "weight_min": 1.81,
+  "weight_max": 2.27,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Польша"
+  ]
+ },
+ {
+  "en": "Blanc de Termonde",
+  "wiki": "Blanc de Termonde",
+  "label_key": "Blanc de Termonde",
+  "weight_min": 9.0,
+  "weight_max": 12.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Бельгия"
+  ]
+ },
+ {
+  "en": "Blue of Ham",
+  "wiki": "Blue of Ham",
+  "label_key": "Blue of Ham",
+  "weight_min": 2.04,
+  "weight_max": 2.72,
+  "fur": "Long",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Бельгия"
+  ]
+ },
+ {
+  "en": "Blue of Sint-Niklaas",
+  "wiki": "Blue of Sint-Niklaas",
+  "label_key": "Blue of Sint-Niklaas",
+  "weight_min": 5.0,
+  "weight_max": 12.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Бельгия"
+  ]
+ },
+ {
+  "en": "Bourbonnais Grey",
+  "wiki": "Bourbonnais Grey rabbit",
+  "label_key": "Bourbonnais Grey",
+  "weight_min": 7.0,
+  "weight_max": 11.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Brazilian",
+  "wiki": "Brazilian domestic rabbit",
+  "label_key": "Brazilian",
+  "weight_min": 7.0,
+  "weight_max": 11.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Бразилия",
+  "origin_all": [
+   "Бразилия"
+  ]
+ },
+ {
+  "en": "Britannia Petite [US]",
+  "wiki": "Britannia Petite [US]",
+  "label_key": "Britannia Petite",
+  "weight_min": 1.5,
+  "weight_max": 2.5,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "",
+  "origin_all": []
+ },
+ {
+  "en": "British Giant",
+  "wiki": "British Giant rabbit",
+  "label_key": "British Giant",
+  "weight_min": 12.5,
+  "weight_max": 25.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ]
+ },
+ {
+  "en": "Brown Chestnut&nbsp;of&nbsp;Lorraine",
+  "wiki": "Brown Chestnut of Lorraine",
+  "label_key": "Brown Chestnut&nbsp;of&nbsp;Lorraine",
+  "weight_min": 0.91,
+  "weight_max": 1.09,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Caldes",
+  "wiki": "Caldes rabbit",
+  "label_key": "Caldes",
+  "weight_min": 1.95,
+  "weight_max": 2.04,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Испания"
+  ]
+ },
+ {
+  "en": "Californian [UK]",
+  "wiki": "Californian [UK]",
+  "label_key": "Californian",
+  "weight_min": 7.5,
+  "weight_max": 9.5,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "США",
+  "origin_all": [
+   "США"
+  ]
+ },
+ {
+  "en": "Canadian Plush Lop",
+  "wiki": "Canadian Plush Lop",
+  "label_key": "Canadian Plush Lop",
+  "weight_min": 3.5,
+  "weight_max": 6.5,
+  "fur": "Rex Curly Medium",
+  "ears": "Lop",
+  "origin_ru": "",
+  "origin_all": []
+ },
+ {
+  "en": "Carmagnola Grey",
+  "wiki": "Carmagnola Grey",
+  "label_key": "Carmagnola Grey",
+  "weight_min": 1.59,
+  "weight_max": 2.04,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Италия"
+  ]
+ },
+ {
+  "en": "Cashmere Lop",
+  "wiki": "Cashmere Lop",
+  "label_key": "Cashmere Lop",
+  "weight_min": 4.25,
+  "weight_max": 5.25,
+  "fur": "Long",
+  "ears": "Lop",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ]
+ },
+ {
+  "en": "Champagne d'Argent [US]",
+  "wiki": "Champagne d'Argent [US]",
+  "label_key": "Champagne d'Argent",
+  "weight_min": 9.0,
+  "weight_max": 12.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Chaudry",
+  "wiki": "Chaudry rabbit",
+  "label_key": "Chaudry",
+  "weight_min": 8.0,
+  "weight_max": 9.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Checkered Giant [US]",
+  "wiki": "Checkered Giant [US]",
+  "label_key": "Checkered Giant",
+  "weight_min": 11.0,
+  "weight_max": 25.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Германия"
+  ]
+ },
+ {
+  "en": "Chinchilla",
+  "wiki": "Chinchilla",
+  "label_key": "Chinchilla",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": []
+ },
+ {
+  "en": "Chinchilla Giganta [UK]",
+  "wiki": "Chinchilla Giganta [UK]",
+  "label_key": "Chinchilla Giganta",
+  "weight_min": 8.5,
+  "weight_max": 12.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Cinnamon",
+  "wiki": "Cinnamon rabbit",
+  "label_key": "Cinnamon",
+  "weight_min": 10.0,
+  "weight_max": 11.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "США",
+  "origin_all": [
+   "США"
+  ]
+ },
+ {
+  "en": "Continental Giant Coloured",
+  "wiki": "Continental Giant rabbit",
+  "label_key": "Continental Giant Coloured",
+  "weight_min": 12.4,
+  "weight_max": 25.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз"
+  ]
+ },
+ {
+  "en": "Continental Giant White",
+  "wiki": "Continental Giant rabbit",
+  "label_key": "Continental Giant White",
+  "weight_min": 11.0,
+  "weight_max": 25.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз"
+  ]
+ },
+ {
+  "en": "Creme d'Argent [US]",
+  "wiki": "Creme d'Argent [US]",
+  "label_key": "Creme d'Argent",
+  "weight_min": 8.0,
+  "weight_max": 11.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Criollo",
+  "wiki": "Criollo",
+  "label_key": "Criollo",
+  "weight_min": 3.0,
+  "weight_max": 4.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Мексика",
+  "origin_all": [
+   "Мексика"
+  ]
+ },
+ {
+  "en": "Cuban Brown",
+  "wiki": "Cuban Brown (rabbit)",
+  "label_key": "Cuban Brown",
+  "weight_min": 2.04,
+  "weight_max": 2.27,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Куба",
+  "origin_all": [
+   "Куба"
+  ]
+ },
+ {
+  "en": "Czech Red",
+  "wiki": "Czech Red rabbit",
+  "label_key": "Czech Red",
+  "weight_min": 4.0,
+  "weight_max": 5.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "",
+  "origin_all": []
+ },
+ {
+  "en": "Czech Solver [CZ]",
+  "wiki": "Czech Solver [CZ]",
+  "label_key": "Czech Solver [CZ]",
+  "weight_min": 1.63,
+  "weight_max": 1.77,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Чехия"
+  ]
+ },
+ {
+  "en": "Czech Spot",
+  "wiki": "Czech Spot (rabbit)",
+  "label_key": "Czech Spot",
+  "weight_min": 6.0,
+  "weight_max": 8.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Чехия"
+  ]
+ },
+ {
+  "en": "Czech White",
+  "wiki": "Czech White rabbit",
+  "label_key": "Czech White",
+  "weight_min": 1.81,
+  "weight_max": 2.27,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Чехия"
+  ]
+ },
+ {
+  "en": "Dalmatian",
+  "wiki": "Dalmatian (rabbit)",
+  "label_key": "Dalmatian",
+  "weight_min": 6.0,
+  "weight_max": 8.0,
+  "fur": "Rex Straight Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Deilenaar",
+  "wiki": "Deilenaar",
+  "label_key": "Deilenaar",
+  "weight_min": 5.0,
+  "weight_max": 8.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Нидерланды"
+  ]
+ },
+ {
+  "en": "Dutch [UK]",
+  "wiki": "Dutch [UK]",
+  "label_key": "Dutch",
+  "weight_min": 4.5,
+  "weight_max": 5.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ]
+ },
+ {
+  "en": "Dwarf Hotot",
+  "wiki": "Dwarf Hotot",
+  "label_key": "Dwarf Hotot",
+  "weight_min": 2.0,
+  "weight_max": 3.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Германия"
+  ]
+ },
+ {
+  "en": "Dwarf Lop [UK]",
+  "wiki": "Dwarf Lop [UK]",
+  "label_key": "Dwarf Lop",
+  "weight_min": 4.25,
+  "weight_max": 5.25,
+  "fur": "Short",
+  "ears": "Lop",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Германия"
+  ]
+ },
+ {
+  "en": "Enderby Island",
+  "wiki": "Enderby Island rabbit",
+  "label_key": "Enderby Island",
+  "weight_min": 3.0,
+  "weight_max": 4.0,
+  "fur": "|Short",
+  "ears": "Erect",
+  "origin_ru": "Австралия",
+  "origin_all": [
+   "Австралия"
+  ]
+ },
+ {
+  "en": "English Angora",
+  "wiki": "Angora rabbit",
+  "label_key": "English Angora",
+  "weight_min": 5.0,
+  "weight_max": 8.0,
+  "fur": "Long",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "English Lop",
+  "wiki": "English Lop",
+  "label_key": "English Lop",
+  "weight_min": 10.0,
+  "weight_max": 11.0,
+  "fur": "Short",
+  "ears": "Lop",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ]
+ },
+ {
+  "en": "English Spot",
+  "wiki": "English Spot",
+  "label_key": "English Spot",
+  "weight_min": 5.0,
+  "weight_max": 8.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ]
+ },
+ {
+  "en": "Fauve de&nbsp;Bourgogne",
+  "wiki": "Fauve de Bourgogne",
+  "label_key": "Fauve de&nbsp;Bourgogne",
+  "weight_min": 7.0,
+  "weight_max": 11.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Flemish Giant [UK]",
+  "wiki": "Flemish Giant [UK]",
+  "label_key": "Flemish Giant",
+  "weight_min": 11.0,
+  "weight_max": 25.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Бельгия"
+  ]
+ },
+ {
+  "en": "Florida White",
+  "wiki": "Florida White Rabbit",
+  "label_key": "Florida White",
+  "weight_min": 4.0,
+  "weight_max": 6.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "США",
+  "origin_all": [
+   "США"
+  ]
+ },
+ {
+  "en": "Fox&ndash;Silver [UK]",
+  "wiki": "Fox&ndash;Silver [UK]",
+  "label_key": "Fox&ndash;Silver",
+  "weight_min": 5.5,
+  "weight_max": 7.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ]
+ },
+ {
+  "en": "French Angora",
+  "wiki": "French Angora",
+  "label_key": "French Angora",
+  "weight_min": 7.5,
+  "weight_max": 10.5,
+  "fur": "Long",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "French Lop",
+  "wiki": "French Lop",
+  "label_key": "French Lop",
+  "weight_min": 10.0,
+  "weight_max": 10.0,
+  "fur": "Short",
+  "ears": "Lop",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Gabali",
+  "wiki": "Gabali rabbit",
+  "label_key": "Gabali",
+  "weight_min": 6.0,
+  "weight_max": 7.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Египет",
+  "origin_all": [
+   "Египет"
+  ]
+ },
+ {
+  "en": "German Angora",
+  "wiki": "Angora rabbit",
+  "label_key": "German Angora",
+  "weight_min": 1.13,
+  "weight_max": 2.49,
+  "fur": "Long",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Германия"
+  ]
+ },
+ {
+  "en": "German Lop",
+  "wiki": "German Lop",
+  "label_key": "German Lop",
+  "weight_min": 6.0,
+  "weight_max": 8.0,
+  "fur": "Short",
+  "ears": "Lop",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Германия"
+  ]
+ },
+ {
+  "en": "Giant Angora",
+  "wiki": "Angora rabbit",
+  "label_key": "Giant Angora",
+  "weight_min": 10.0,
+  "weight_max": 10.0,
+  "fur": "Long",
+  "ears": "Erect",
+  "origin_ru": "США",
+  "origin_all": [
+   "США"
+  ]
+ },
+ {
+  "en": "Giant Chinchilla [US]",
+  "wiki": "Giant Chinchilla [US]",
+  "label_key": "Giant Chinchilla",
+  "weight_min": 10.0,
+  "weight_max": 16.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "США",
+  "origin_all": [
+   "США"
+  ]
+ },
+ {
+  "en": "Giant Havana",
+  "wiki": "Giant Havana (rabbit)",
+  "label_key": "Giant Havana",
+  "weight_min": 2.09,
+  "weight_max": 2.27,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Швеция"
+  ]
+ },
+ {
+  "en": "Giant Marburger",
+  "wiki": "Giant Marburger (rabbit)",
+  "label_key": "Giant Marburger",
+  "weight_min": 2.09,
+  "weight_max": 2.27,
+  "fur": "Medium",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Дания"
+  ]
+ },
+ {
+  "en": "Giant Papillon [UK]",
+  "wiki": "Giant Papillon [UK]",
+  "label_key": "Giant Papillon",
+  "weight_min": 11.0,
+  "weight_max": 25.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Германия"
+  ]
+ },
+ {
+  "en": "Giant Silver",
+  "wiki": "Giant Siver (rabbit)",
+  "label_key": "Giant Silver",
+  "weight_min": 2.09,
+  "weight_max": 2.27,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Giant Smoke Pearl",
+  "wiki": "Giant Smoke Pearl (rabbit)",
+  "label_key": "Giant Smoke Pearl",
+  "weight_min": 1.81,
+  "weight_max": 2.27,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Германия"
+  ]
+ },
+ {
+  "en": "Giza White",
+  "wiki": "Giza White (rabbit)",
+  "label_key": "Giza White",
+  "weight_min": 1.15,
+  "weight_max": 1.56,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Египет",
+  "origin_all": [
+   "Египет"
+  ]
+ },
+ {
+  "en": "Golden Glavcot",
+  "wiki": "Golden Glavcot",
+  "label_key": "Golden Glavcot",
+  "weight_min": 5.0,
+  "weight_max": 6.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ]
+ },
+ {
+  "en": "Gotland",
+  "wiki": "Gotland rabbit",
+  "label_key": "Gotland",
+  "weight_min": 6.6,
+  "weight_max": 9.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Швеция"
+  ]
+ },
+ {
+  "en": "Gouwenaar",
+  "wiki": "Gouwenaar (rabbit)",
+  "label_key": "Gouwenaar",
+  "weight_min": 1.13,
+  "weight_max": 1.45,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Нидерланды"
+  ]
+ },
+ {
+  "en": "Grey Pearl of Halle",
+  "wiki": "Grey Pearl of Halle",
+  "label_key": "Grey Pearl of Halle",
+  "weight_min": 1.13,
+  "weight_max": 1.45,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Бельгия"
+  ]
+ },
+ {
+  "en": "Güzelçamlı",
+  "wiki": "Güzelçamlı (rabbit)",
+  "label_key": "Güzelçamlı",
+  "weight_min": 5.0,
+  "weight_max": 8.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Турция",
+  "origin_all": [
+   "Турция"
+  ]
+ },
+ {
+  "en": "Harlequin [UK]",
+  "wiki": "Harlequin [UK]",
+  "label_key": "Harlequin",
+  "weight_min": 6.0,
+  "weight_max": 8.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Harlequin Rex",
+  "wiki": "Harlequin Rex (rabbit)",
+  "label_key": "Harlequin Rex",
+  "weight_min": 6.0,
+  "weight_max": 8.0,
+  "fur": "Rex Straight Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Havana [UK]",
+  "wiki": "Havana [UK]",
+  "label_key": "Havana",
+  "weight_min": 5.5,
+  "weight_max": 6.5,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Нидерланды"
+  ]
+ },
+ {
+  "en": "Himalayan",
+  "wiki": "Himalayan rabbit",
+  "label_key": "Himalayan",
+  "weight_min": 6.0,
+  "weight_max": 8.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Китай",
+  "origin_all": [
+   "Китай"
+  ]
+ },
+ {
+  "en": "Holland Lop [US]",
+  "wiki": "Holland Lop [US]",
+  "label_key": "Holland Lop",
+  "weight_min": 4.0,
+  "weight_max": 6.5,
+  "fur": "Short",
+  "ears": "Lop",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Нидерланды"
+  ]
+ },
+ {
+  "en": "Hulstlander",
+  "wiki": "Hulstlander",
+  "label_key": "Hulstlander",
+  "weight_min": 4.0,
+  "weight_max": 6.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Нидерланды"
+  ]
+ },
+ {
+  "en": "Hungarian Giant",
+  "wiki": "Hungarian Giant (rabbit)",
+  "label_key": "Hungarian Giant",
+  "weight_min": 2.27,
+  "weight_max": 3.18,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Венгрия"
+  ]
+ },
+ {
+  "en": "Isabella",
+  "wiki": "Isabella (rabbit)",
+  "label_key": "Isabella",
+  "weight_min": 1.36,
+  "weight_max": 1.81,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Швеция"
+  ]
+ },
+ {
+  "en": "日本白色種",
+  "wiki": ":ja:日本白色種",
+  "label_key": "日本白色種",
+  "weight_min": 1.36,
+  "weight_max": 4.54,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Япония",
+  "origin_all": [
+   "Япония"
+  ]
+ },
+ {
+  "en": "Jersey Wooly",
+  "wiki": "Jersey Wooly",
+  "label_key": "Jersey Wooly",
+  "weight_min": 2.5,
+  "weight_max": 3.5,
+  "fur": "Long",
+  "ears": "Erect",
+  "origin_ru": "США",
+  "origin_all": [
+   "США"
+  ]
+ },
+ {
+  "en": "Kabyle",
+  "wiki": "Kabyle (rabbit)",
+  "label_key": "Kabyle",
+  "weight_min": 0.91,
+  "weight_max": 1.36,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Алжир",
+  "origin_all": [
+   "Алжир"
+  ]
+ },
+ {
+  "en": "Lilac [UK]",
+  "wiki": "Lilac [UK]",
+  "label_key": "Lilac",
+  "weight_min": 5.5,
+  "weight_max": 7.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ]
+ },
+ {
+  "en": "Lionhead [UK]",
+  "wiki": "Lionhead [UK]",
+  "label_key": "Lionhead",
+  "weight_min": 0.62,
+  "weight_max": 0.77,
+  "fur": "Long",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция",
+   "Бельгия"
+  ]
+ },
+ {
+  "en": "Liptov&nbsp;Baldspotted&nbsp;Rabbit",
+  "wiki": "Liptov Baldspotted Rabbit",
+  "label_key": "Liptov&nbsp;Baldspotted&nbsp;Rabbit",
+  "weight_min": 1.81,
+  "weight_max": 1.93,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Словакия"
+  ]
+ },
+ {
+  "en": "Lynx",
+  "wiki": "Lynx (rabbit)",
+  "label_key": "Lynx",
+  "weight_min": 1.13,
+  "weight_max": 1.45,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Германия"
+  ]
+ },
+ {
+  "en": "Marburger Feh [UK]",
+  "wiki": "Marburger Feh [UK]",
+  "label_key": "Marburger Feh",
+  "weight_min": 4.15,
+  "weight_max": 7.2,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Mecklenburger Piebald",
+  "wiki": "Mecklenburger Piebald",
+  "label_key": "Mecklenburger Piebald",
+  "weight_min": 2.04,
+  "weight_max": 2.49,
+  "fur": "Medium",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Германия"
+  ]
+ },
+ {
+  "en": "Meissner Lop",
+  "wiki": "Meissner Lop",
+  "label_key": "Meissner Lop",
+  "weight_min": 10.0,
+  "weight_max": 12.0,
+  "fur": "Short",
+  "ears": "Lop",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Германия"
+  ]
+ },
+ {
+  "en": "Mellerud rabbit",
+  "wiki": "Mellerud rabbit",
+  "label_key": "Mellerud rabbit",
+  "weight_min": 6.6,
+  "weight_max": 7.7,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Швеция"
+  ]
+ },
+ {
+  "en": "Mini Lop [US]",
+  "wiki": "Mini Lop [US]",
+  "label_key": "Mini Lop",
+  "weight_min": 5.0,
+  "weight_max": 6.0,
+  "fur": "Short",
+  "ears": "Lop",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Нидерланды"
+  ]
+ },
+ {
+  "en": "Mini Rex",
+  "wiki": "Mini Rex",
+  "label_key": "Mini Rex",
+  "weight_min": 3.0,
+  "weight_max": 4.5,
+  "fur": "Rex Straight Short",
+  "ears": "Erect",
+  "origin_ru": "США",
+  "origin_all": [
+   "США"
+  ]
+ },
+ {
+  "en": "Mini Satin [US]",
+  "wiki": "Mini Satin [US]",
+  "label_key": "Mini Satin",
+  "weight_min": 4.0,
+  "weight_max": 4.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "США",
+  "origin_all": [
+   "США"
+  ]
+ },
+ {
+  "en": "Miniature Cashmere Lop",
+  "wiki": "Cashmere Lop",
+  "label_key": "Miniature Cashmere Lop",
+  "weight_min": 3.5,
+  "weight_max": 3.5,
+  "fur": "Long",
+  "ears": "Lop",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ]
+ },
+ {
+  "en": "Miniature Lion Lop",
+  "wiki": "Miniature Lion Lop",
+  "label_key": "Miniature Lion Lop",
+  "weight_min": 0.68,
+  "weight_max": 0.73,
+  "fur": "Long",
+  "ears": "Lop",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ]
+ },
+ {
+  "en": "Miniature Lop [UK/NL]",
+  "wiki": "Miniature Lop [UK/NL]",
+  "label_key": "Miniature Lop [UK/NL]",
+  "weight_min": 3.4,
+  "weight_max": 3.8,
+  "fur": "Short",
+  "ears": "Lop",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Нидерланды"
+  ]
+ },
+ {
+  "en": "Miniature Papillon",
+  "wiki": "Miniature Papillon (rabbit)",
+  "label_key": "Miniature Papillon",
+  "weight_min": 0.54,
+  "weight_max": 0.86,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ]
+ },
+ {
+  "en": "Miniature Satin [UK]",
+  "wiki": "Miniature Satin [UK]",
+  "label_key": "Miniature Satin",
+  "weight_min": 4.0,
+  "weight_max": 5.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "США",
+  "origin_all": [
+   "США"
+  ]
+ },
+ {
+  "en": "Moshtohor",
+  "wiki": "Moshtohor (rabbit)",
+  "label_key": "Moshtohor",
+  "weight_min": 1.09,
+  "weight_max": 1.77,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Египет",
+  "origin_all": [
+   "Египет"
+  ]
+ },
+ {
+  "en": "Netherland Dwarf",
+  "wiki": "Netherland Dwarf",
+  "label_key": "Netherland Dwarf",
+  "weight_min": 1.1,
+  "weight_max": 2.5,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Нидерланды"
+  ]
+ },
+ {
+  "en": "New Zealand [US]",
+  "wiki": "New Zealand [US]",
+  "label_key": "New Zealand",
+  "weight_min": 9.0,
+  "weight_max": 12.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "США",
+  "origin_all": [
+   "США"
+  ]
+ },
+ {
+  "en": "New Zealand red [UK]",
+  "wiki": "New Zealand red [UK]",
+  "label_key": "New Zealand red",
+  "weight_min": 8.0,
+  "weight_max": 8.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "США",
+  "origin_all": [
+   "США"
+  ]
+ },
+ {
+  "en": "New Zealand white [UK]",
+  "wiki": "New Zealand white [UK]",
+  "label_key": "New Zealand white",
+  "weight_min": 9.0,
+  "weight_max": 12.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "США",
+  "origin_all": [
+   "США"
+  ]
+ },
+ {
+  "en": "Nitransky",
+  "wiki": "Nitransky (rabbit)",
+  "label_key": "Nitransky",
+  "weight_min": 1.59,
+  "weight_max": 2.49,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Словения"
+  ]
+ },
+ {
+  "en": "Opossum",
+  "wiki": "Rex rabbit",
+  "label_key": "Opossum",
+  "weight_min": 6.0,
+  "weight_max": 8.0,
+  "fur": "Rex Curly Long",
+  "ears": "Erect",
+  "origin_ru": "Швейцария",
+  "origin_all": [
+   "Швейцария"
+  ]
+ },
+ {
+  "en": "Orange",
+  "wiki": "Orange (rabbit)",
+  "label_key": "Orange",
+  "weight_min": 1.13,
+  "weight_max": 1.45,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Швеция"
+  ]
+ },
+ {
+  "en": "Ørestad",
+  "wiki": "Ørestad (rabbit)",
+  "label_key": "Ørestad",
+  "weight_min": 1.13,
+  "weight_max": 1.45,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Швеция"
+  ]
+ },
+ {
+  "en": "Palomino",
+  "wiki": "Palomino rabbit",
+  "label_key": "Palomino",
+  "weight_min": 10.0,
+  "weight_max": 11.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "США",
+  "origin_all": [
+   "США"
+  ]
+ },
+ {
+  "en": "Pannon White",
+  "wiki": "Pannon White (rabbit)",
+  "label_key": "Pannon White",
+  "weight_min": 5.0,
+  "weight_max": 10.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Венгрия"
+  ]
+ },
+ {
+  "en": "Perlfee",
+  "wiki": "Perlfee",
+  "label_key": "Perlfee",
+  "weight_min": 5.0,
+  "weight_max": 8.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ]
+ },
+ {
+  "en": "Plush Lop (Miniature)",
+  "wiki": "Plush Lop (Miniature)",
+  "label_key": "Plush Lop",
+  "weight_min": 0.77,
+  "weight_max": 0.82,
+  "fur": "Rex Straight Short",
+  "ears": "Lop",
+  "origin_ru": "Австралия",
+  "origin_all": [
+   "Австралия"
+  ]
+ },
+ {
+  "en": "Pointed Beveren",
+  "wiki": "Pointed Beveren (rabbit)",
+  "label_key": "Pointed Beveren",
+  "weight_min": 7.0,
+  "weight_max": 7.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Бельгия"
+  ]
+ },
+ {
+  "en": "Polish [UK]",
+  "wiki": "Polish [UK]",
+  "label_key": "Polish",
+  "weight_min": 2.5,
+  "weight_max": 2.5,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ]
+ },
+ {
+  "en": "Rex [US]",
+  "wiki": "Rex [US]",
+  "label_key": "Rex",
+  "weight_min": 6.0,
+  "weight_max": 10.5,
+  "fur": "Rex Straight Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Rhinelander",
+  "wiki": "Rhinelander rabbit",
+  "label_key": "Rhinelander",
+  "weight_min": 9.0,
+  "weight_max": 10.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Германия"
+  ]
+ },
+ {
+  "en": "SA Phendula",
+  "wiki": "SA Phendula (rabbit)",
+  "label_key": "SA Phendula",
+  "weight_min": 8.8,
+  "weight_max": 11.5,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Южная Африка",
+  "origin_all": [
+   "Южная Африка"
+  ]
+ },
+ {
+  "en": "San Juan",
+  "wiki": "San Juan (rabbit)",
+  "label_key": "San Juan",
+  "weight_min": 3.0,
+  "weight_max": 5.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "США",
+  "origin_all": [
+   "США"
+  ]
+ },
+ {
+  "en": "Satin [UK]",
+  "wiki": "Satin [UK]",
+  "label_key": "Satin",
+  "weight_min": 6.0,
+  "weight_max": 8.0,
+  "fur": "Medium",
+  "ears": "Erect",
+  "origin_ru": "США",
+  "origin_all": [
+   "США"
+  ]
+ },
+ {
+  "en": "Satin Angora",
+  "wiki": "Angora rabbit",
+  "label_key": "Satin Angora",
+  "weight_min": 6.5,
+  "weight_max": 9.5,
+  "fur": "Long",
+  "ears": "Erect",
+  "origin_ru": "",
+  "origin_all": []
+ },
+ {
+  "en": "Separator [DE]",
+  "wiki": "Separator [DE]",
+  "label_key": "Separator",
+  "weight_min": 1.36,
+  "weight_max": 1.7,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "",
+  "origin_all": []
+ },
+ {
+  "en": "Siamese Sable",
+  "wiki": "Siamese Sable (rabbit)",
+  "label_key": "Siamese Sable",
+  "weight_min": 5.0,
+  "weight_max": 7.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Siberian",
+  "wiki": "Siberian (rabbit)",
+  "label_key": "Siberian",
+  "weight_min": 5.0,
+  "weight_max": 7.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ]
+ },
+ {
+  "en": "Silver [UK]",
+  "wiki": "Silver [UK]",
+  "label_key": "Silver",
+  "weight_min": 5.0,
+  "weight_max": 6.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ]
+ },
+ {
+  "en": "Silver Fox [US]",
+  "wiki": "Silver Fox [US]",
+  "label_key": "Silver Fox",
+  "weight_min": 9.0,
+  "weight_max": 12.0,
+  "fur": "Long",
+  "ears": "Erect",
+  "origin_ru": "США",
+  "origin_all": [
+   "США"
+  ]
+ },
+ {
+  "en": "Silver Marten",
+  "wiki": "Silver Marten rabbit",
+  "label_key": "Silver Marten",
+  "weight_min": 9.5,
+  "weight_max": 9.5,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Simenwar",
+  "wiki": "Simenwar (rabbit)",
+  "label_key": "Simenwar",
+  "weight_min": 0.61,
+  "weight_max": 0.61,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "Египет",
+  "origin_all": [
+   "Египет"
+  ]
+ },
+ {
+  "en": "Slovenian Rabbit",
+  "wiki": "Slovenian Rabbit",
+  "label_key": "Slovenian Rabbit",
+  "weight_min": 1.36,
+  "weight_max": 2.27,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Словения"
+  ]
+ },
+ {
+  "en": "Smoke Pearl",
+  "wiki": "Smoke Pearl (rabbit)",
+  "label_key": "Smoke Pearl",
+  "weight_min": 5.0,
+  "weight_max": 7.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Шотландия",
+  "origin_all": [
+   "Шотландия"
+  ]
+ },
+ {
+  "en": "Spanish Giant",
+  "wiki": "Spanish Giant (rabbit)",
+  "label_key": "Spanish Giant",
+  "weight_min": 12.5,
+  "weight_max": 15.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Испания"
+  ]
+ },
+ {
+  "en": "Squirrel",
+  "wiki": "Squirrel (rabbit)",
+  "label_key": "Squirrel",
+  "weight_min": 5.0,
+  "weight_max": 7.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Шотландия",
+  "origin_all": [
+   "Шотландия"
+  ]
+ },
+ {
+  "en": "Standard Chinchilla [US]",
+  "wiki": "Standard Chinchilla [US]",
+  "label_key": "Standard Chinchilla",
+  "weight_min": 5.0,
+  "weight_max": 7.5,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ]
+ },
+ {
+  "en": "Stone rabbit",
+  "wiki": "Stone rabbit",
+  "label_key": "Stone rabbit",
+  "weight_min": 1.25,
+  "weight_max": 1.25,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Бельгия"
+  ]
+ },
+ {
+  "en": "Sussex",
+  "wiki": "Sussex (rabbit)",
+  "label_key": "Sussex",
+  "weight_min": 7.0,
+  "weight_max": 8.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ]
+ },
+ {
+  "en": "Swedish Fur",
+  "wiki": "Swedish Fur (rabbit)",
+  "label_key": "Swedish Fur",
+  "weight_min": 1.36,
+  "weight_max": 1.68,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Швеция"
+  ]
+ },
+ {
+  "en": "Swedish Hare",
+  "wiki": "Swedish Hare",
+  "label_key": "Swedish Hare",
+  "weight_min": 5.0,
+  "weight_max": 5.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Швеция"
+  ]
+ },
+ {
+  "en": "Swiss Fox",
+  "wiki": "Swiss Fox (rabbit)",
+  "label_key": "Swiss Fox",
+  "weight_min": 5.0,
+  "weight_max": 8.0,
+  "fur": "Long",
+  "ears": "Erect",
+  "origin_ru": "Швейцария",
+  "origin_all": [
+   "Швейцария"
+  ]
+ },
+ {
+  "en": "Tadla",
+  "wiki": "Tadla (rabbit)",
+  "label_key": "Tadla",
+  "weight_min": 4.0,
+  "weight_max": 5.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Марокко",
+  "origin_all": [
+   "Марокко"
+  ]
+ },
+ {
+  "en": "Tan",
+  "wiki": "Tan rabbit",
+  "label_key": "Tan",
+  "weight_min": 4.0,
+  "weight_max": 6.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ]
+ },
+ {
+  "en": "Tax-Xiber",
+  "wiki": "Tax-Xiber",
+  "label_key": "Tax-Xiber",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": []
+ },
+ {
+  "en": "Teddy Dwarf",
+  "wiki": "Teddy Dwarf (rabbit)",
+  "label_key": "Teddy Dwarf",
+  "weight_min": 0.36,
+  "weight_max": 0.77,
+  "fur": "Long",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Германия"
+  ]
+ },
+ {
+  "en": "Teddy Lop",
+  "wiki": "Teddy Lop (rabbit)",
+  "label_key": "Teddy Lop",
+  "weight_min": 0.59,
+  "weight_max": 0.91,
+  "fur": "Long",
+  "ears": "Lop",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Германия"
+  ]
+ },
+ {
+  "en": "Thrianta",
+  "wiki": "Thrianta",
+  "label_key": "Thrianta",
+  "weight_min": 6.0,
+  "weight_max": 6.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Нидерланды"
+  ]
+ },
+ {
+  "en": "Thuringer",
+  "wiki": "Thuringer (rabbit)",
+  "label_key": "Thuringer",
+  "weight_min": 9.0,
+  "weight_max": 9.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Германия"
+  ]
+ },
+ {
+  "en": "Tri-Colour Dutch",
+  "wiki": "Tri Coloured Dutch",
+  "label_key": "Tri-Colour Dutch",
+  "weight_min": 4.0,
+  "weight_max": 5.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ]
+ },
+ {
+  "en": "Tri-Colour English",
+  "wiki": "Tri-Colour English (rabbit)",
+  "label_key": "Tri-Colour English",
+  "weight_min": 6.0,
+  "weight_max": 8.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ]
+ },
+ {
+  "en": "Trønder",
+  "wiki": "Trønder (rabbit)",
+  "label_key": "Trønder",
+  "weight_min": 1.81,
+  "weight_max": 2.72,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Норвегия",
+  "origin_all": [
+   "Норвегия"
+  ]
+ },
+ {
+  "en": "V-line",
+  "wiki": "V-line (rabbit)",
+  "label_key": "V-line",
+  "weight_min": 1.51,
+  "weight_max": 1.51,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "Египет",
+  "origin_all": [
+   "Египет"
+  ]
+ },
+ {
+  "en": "Velveteen Lop",
+  "wiki": "Velveteen Lop",
+  "label_key": "Velveteen Lop",
+  "weight_min": 5.0,
+  "weight_max": 6.5,
+  "fur": "Rex Straight Short",
+  "ears": "Lop",
+  "origin_ru": "США",
+  "origin_all": [
+   "США"
+  ]
+ },
+ {
+  "en": "Vienna Coloured",
+  "wiki": "Vienna Coloured (rabbit)",
+  "label_key": "Vienna Coloured",
+  "weight_min": 1.59,
+  "weight_max": 2.38,
+  "fur": "Medium",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Австрия"
+  ]
+ },
+ {
+  "en": "Vienna White",
+  "wiki": "Vienna White (rabbit)",
+  "label_key": "Vienna White",
+  "weight_min": 1.59,
+  "weight_max": 2.38,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Австрия"
+  ]
+ },
+ {
+  "en": "Wheaten",
+  "wiki": "Wheaten (rabbit)",
+  "label_key": "Wheaten",
+  "weight_min": 5.5,
+  "weight_max": 7.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "",
+  "origin_all": []
+ },
+ {
+  "en": "Wheaten Lynx",
+  "wiki": "Wheaten Lynx (rabbit)",
+  "label_key": "Wheaten Lynx",
+  "weight_min": 5.5,
+  "weight_max": 7.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "",
+  "origin_all": []
+ },
+ {
+  "en": "White Country",
+  "wiki": "White Country (rabbit)",
+  "label_key": "White Country",
+  "weight_min": 1.72,
+  "weight_max": 2.09,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Дания"
+  ]
+ },
+ {
+  "en": "Zemmouri",
+  "wiki": "Zemmouri rabbit",
+  "label_key": "Zemmouri",
+  "weight_min": 0.82,
+  "weight_max": 1.32,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Марокко",
+  "origin_all": [
+   "Марокко"
+  ]
+ },
+ {
+  "en": "Zika",
+  "wiki": "Zika rabbit",
+  "label_key": "Zika",
+  "weight_min": 1.45,
+  "weight_max": 1.45,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Германия"
+  ]
+ },
+ {
+  "en": "Beaver",
+  "wiki": "Beaver",
+  "label_key": "Beaver",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "extinct": true
+ },
+ {
+  "en": "Blanc de Chauny",
+  "wiki": "Blanc de Chauny",
+  "label_key": "Blanc de Chauny",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "extinct": true
+ },
+ {
+  "en": "Blanc de L'Oural",
+  "wiki": "Blanc de L'Oural",
+  "label_key": "Blanc de L'Oural",
+  "weight_min": 8.0,
+  "weight_max": 10.0,
+  "fur": "—",
+  "ears": "—",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ],
+  "extinct": true
+ },
+ {
+  "en": "Blue Imperial",
+  "wiki": "Blue Imperial rabbit",
+  "label_key": "Blue Imperial",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "extinct": true
+ },
+ {
+  "en": "Golden Fawn",
+  "wiki": "Golden Fawn",
+  "label_key": "Golden Fawn",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "extinct": true
+ },
+ {
+  "en": "Old English Red",
+  "wiki": "Old English Red",
+  "label_key": "Old English Red",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ],
+  "extinct": true
+ },
+ {
+  "en": "Patagonian",
+  "wiki": "Patagonian",
+  "label_key": "Patagonian",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз"
+  ],
+  "extinct": true
+ },
+ {
+  "en": "Petite Brabancon",
+  "wiki": "Petite Brabancon",
+  "label_key": "Petite Brabancon",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Бельгия"
+  ],
+  "extinct": true
+ },
+ {
+  "en": "Rouennais",
+  "wiki": "Rouennais",
+  "label_key": "Rouennais",
+  "weight_min": 8.0,
+  "weight_max": 10.0,
+  "fur": "Short",
+  "ears": "Erect",
+  "origin_ru": "Евросоюз",
+  "origin_all": [
+   "Евросоюз",
+   "Франция"
+  ],
+  "extinct": true
+ },
+ {
+  "en": "Sitka",
+  "wiki": "Sitka",
+  "label_key": "Sitka",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "Англия",
+  "origin_all": [
+   "Англия"
+  ],
+  "extinct": true
+ },
+ {
+  "en": "Swan",
+  "wiki": "Swan",
+  "label_key": "Swan",
+  "weight_min": 16.0,
+  "weight_max": 20.0,
+  "fur": "—",
+  "ears": "—",
+  "origin_ru": "",
+  "origin_all": [],
+  "extinct": true
+ },
+ {
+  "en": "Alaska rabbit",
+  "wiki": "Alaska rabbit",
+  "label_key": "Alaska rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Alexandria (rabbit)",
+  "wiki": "Alexandria (rabbit)",
+  "label_key": "Alexandria",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Altex rabbit",
+  "wiki": "Altex rabbit",
+  "label_key": "Altex rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "American Fuzzy Lop",
+  "wiki": "American Fuzzy Lop",
+  "label_key": "American Fuzzy Lop",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "American Sable rabbit",
+  "wiki": "American Sable rabbit",
+  "label_key": "American Sable rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "American rabbit",
+  "wiki": "American rabbit",
+  "label_key": "American rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Angora rabbit",
+  "wiki": "Angora rabbit",
+  "label_key": "Angora rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Argenté rabbit",
+  "wiki": "Argenté rabbit",
+  "label_key": "Argenté rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Baladi rabbit",
+  "wiki": "Baladi rabbit",
+  "label_key": "Baladi rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Bauscat rabbit",
+  "wiki": "Bauscat rabbit",
+  "label_key": "Bauscat rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Beige rabbit",
+  "wiki": "Beige rabbit",
+  "label_key": "Beige rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Beveren rabbit",
+  "wiki": "Beveren rabbit",
+  "label_key": "Beveren rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Big Silver Marten rabbit",
+  "wiki": "Big Silver Marten rabbit",
+  "label_key": "Big Silver Marten rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Blue Imperial rabbit",
+  "wiki": "Blue Imperial rabbit",
+  "label_key": "Blue Imperial rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Brazilian domestic rabbit",
+  "wiki": "Brazilian domestic rabbit",
+  "label_key": "Brazilian domestic rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "British Giant rabbit",
+  "wiki": "British Giant rabbit",
+  "label_key": "British Giant rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Brown Chestnut of Lorraine",
+  "wiki": "Brown Chestnut of Lorraine",
+  "label_key": "Brown Chestnut of Lorraine",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Brun Marron de Lorraine rabbit",
+  "wiki": "Brun Marron de Lorraine rabbit",
+  "label_key": "Brun Marron de Lorraine rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Caldes rabbit",
+  "wiki": "Caldes rabbit",
+  "label_key": "Caldes rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Californian rabbit",
+  "wiki": "Californian rabbit",
+  "label_key": "Californian rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Chaudry rabbit",
+  "wiki": "Chaudry rabbit",
+  "label_key": "Chaudry rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Checkered Giant rabbit",
+  "wiki": "Checkered Giant rabbit",
+  "label_key": "Checkered Giant rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Chinchilla rabbit",
+  "wiki": "Chinchilla rabbit",
+  "label_key": "Chinchilla rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Cinnamon rabbit",
+  "wiki": "Cinnamon rabbit",
+  "label_key": "Cinnamon rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Continental Giant rabbit",
+  "wiki": "Continental Giant rabbit",
+  "label_key": "Continental Giant rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Criollo rabbit",
+  "wiki": "Criollo rabbit",
+  "label_key": "Criollo rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Cuban Brown Rabbit",
+  "wiki": "Cuban Brown Rabbit",
+  "label_key": "Cuban Brown Rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Czech Checkered rabbit",
+  "wiki": "Czech Checkered rabbit",
+  "label_key": "Czech Checkered rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Czech Red rabbit",
+  "wiki": "Czech Red rabbit",
+  "label_key": "Czech Red rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Czech White rabbit",
+  "wiki": "Czech White rabbit",
+  "label_key": "Czech White rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Dutch rabbit",
+  "wiki": "Dutch rabbit",
+  "label_key": "Dutch rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Dwarf Gangora",
+  "wiki": "Dwarf Gangora",
+  "label_key": "Dwarf Gangora",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Dwarf rabbit",
+  "wiki": "Dwarf rabbit",
+  "label_key": "Dwarf rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Enderby Island rabbit",
+  "wiki": "Enderby Island rabbit",
+  "label_key": "Enderby Island rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Fauve de Bourgogne",
+  "wiki": "Fauve de Bourgogne",
+  "label_key": "Fauve de Bourgogne",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Fee de Marbourg",
+  "wiki": "Fee de Marbourg",
+  "label_key": "Fee de Marbourg",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Flemish Giant rabbit",
+  "wiki": "Flemish Giant rabbit",
+  "label_key": "Flemish Giant rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Florida White rabbit",
+  "wiki": "Florida White rabbit",
+  "label_key": "Florida White rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Fox (rabbit)",
+  "wiki": "Fox (rabbit)",
+  "label_key": "Fox",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Gabali rabbit",
+  "wiki": "Gabali rabbit",
+  "label_key": "Gabali rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Giant Sable rabbit",
+  "wiki": "Giant Sable rabbit",
+  "label_key": "Giant Sable rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Giant Siver (rabbit)",
+  "wiki": "Giant Siver (rabbit)",
+  "label_key": "Giant Siver",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Gotland rabbit",
+  "wiki": "Gotland rabbit",
+  "label_key": "Gotland rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Gouda rabbit",
+  "wiki": "Gouda rabbit",
+  "label_key": "Gouda rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Great Havana rabbit",
+  "wiki": "Great Havana rabbit",
+  "label_key": "Great Havana rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Harlequin rabbit",
+  "wiki": "Harlequin rabbit",
+  "label_key": "Harlequin rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Havana rabbit",
+  "wiki": "Havana rabbit",
+  "label_key": "Havana rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Himalayan rabbit",
+  "wiki": "Himalayan rabbit",
+  "label_key": "Himalayan rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Jamora",
+  "wiki": "Jamora",
+  "label_key": "Jamora",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Japanese Harlequin rabbit",
+  "wiki": "Japanese Harlequin rabbit",
+  "label_key": "Japanese Harlequin rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Japanese White",
+  "wiki": "Japanese White",
+  "label_key": "Japanese White",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Jumbo rabbit",
+  "wiki": "Jumbo rabbit",
+  "label_key": "Jumbo rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Light Groot Silver rabbit",
+  "wiki": "Light Groot Silver rabbit",
+  "label_key": "Light Groot Silver rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Lilac rabbit",
+  "wiki": "Lilac rabbit",
+  "label_key": "Lilac rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Line M rabbit",
+  "wiki": "Line M rabbit",
+  "label_key": "Line M rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Line V rabbit",
+  "wiki": "Line V rabbit",
+  "label_key": "Line V rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Line-V rabbit",
+  "wiki": "Line-V rabbit",
+  "label_key": "Line-V rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Lionhead rabbit",
+  "wiki": "Lionhead rabbit",
+  "label_key": "Lionhead rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Liptov Baldspotted rabbit",
+  "wiki": "Liptov Baldspotted rabbit",
+  "label_key": "Liptov Baldspotted rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Little Squirrel rabbit",
+  "wiki": "Little Squirrel rabbit",
+  "label_key": "Little Squirrel rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Lop rabbit",
+  "wiki": "Lop rabbit",
+  "label_key": "Lop rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Luchskanianchen rabbit",
+  "wiki": "Luchskanianchen rabbit",
+  "label_key": "Luchskanianchen rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Lux rabbit",
+  "wiki": "Lux rabbit",
+  "label_key": "Lux rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Mecklenburg Pinto rabbit",
+  "wiki": "Mecklenburg Pinto rabbit",
+  "label_key": "Mecklenburg Pinto rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Miniature Lop",
+  "wiki": "Miniature Lop",
+  "label_key": "Miniature Lop",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Netherland Dwarf rabbit",
+  "wiki": "Netherland Dwarf rabbit",
+  "label_key": "Netherland Dwarf rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "New Zealand rabbit",
+  "wiki": "New Zealand rabbit",
+  "label_key": "New Zealand rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Norwegian Silver Fox rabbit",
+  "wiki": "Norwegian Silver Fox rabbit",
+  "label_key": "Norwegian Silver Fox rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Orylag",
+  "wiki": "Orylag",
+  "label_key": "Orylag",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Palomino rabbit",
+  "wiki": "Palomino rabbit",
+  "label_key": "Palomino rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Polish rabbit",
+  "wiki": "Polish rabbit",
+  "label_key": "Polish rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Popielno White rabbit",
+  "wiki": "Popielno White rabbit",
+  "label_key": "Popielno White rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Rabbit of Nitra",
+  "wiki": "Rabbit of Nitra",
+  "label_key": "Rabbit of Nitra",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Rex du Poitou rabbit",
+  "wiki": "Rex du Poitou rabbit",
+  "label_key": "Rex du Poitou rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Rex rabbit",
+  "wiki": "Rex rabbit",
+  "label_key": "Rex rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Rhinelander rabbit",
+  "wiki": "Rhinelander rabbit",
+  "label_key": "Rhinelander rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Rhone (rabbit)",
+  "wiki": "Rhone (rabbit)",
+  "label_key": "Rhone",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Rhön rabbit",
+  "wiki": "Rhön rabbit",
+  "label_key": "Rhön rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Sachsengold",
+  "wiki": "Sachsengold",
+  "label_key": "Sachsengold",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Saxon Gold rabbit",
+  "wiki": "Saxon Gold rabbit",
+  "label_key": "Saxon Gold rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Silver Fox rabbit",
+  "wiki": "Silver Fox rabbit",
+  "label_key": "Silver Fox rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Silver Marten rabbit",
+  "wiki": "Silver Marten rabbit",
+  "label_key": "Silver Marten rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Silver rabbit",
+  "wiki": "Silver rabbit",
+  "label_key": "Silver rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "St. Nicholas Blue rabbit",
+  "wiki": "St. Nicholas Blue rabbit",
+  "label_key": "St. Nicholas Blue rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Tan rabbit",
+  "wiki": "Tan rabbit",
+  "label_key": "Tan rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Tri Coloured Dutch",
+  "wiki": "Tri Coloured Dutch",
+  "label_key": "Tri Coloured Dutch",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Vienna rabbit",
+  "wiki": "Vienna rabbit",
+  "label_key": "Vienna rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Zemmouri rabbit",
+  "wiki": "Zemmouri rabbit",
+  "label_key": "Zemmouri rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ },
+ {
+  "en": "Zika rabbit",
+  "wiki": "Zika rabbit",
+  "label_key": "Zika rabbit",
+  "weight_min": null,
+  "weight_max": null,
+  "fur": "",
+  "ears": "",
+  "origin_ru": "",
+  "origin_all": [],
+  "from_category": true
+ }
+]

@@ -1,0 +1,3701 @@
+[
+ {
+  "en": "Kākāpō",
+  "wiki": "Kākāpō",
+  "scientific": "S. habroptilus",
+  "iucn": "CR",
+  "range": "Codfish Island / Whenua Hou, Anchor Island, and Little Barrier Island",
+  "family": "Strigopidae",
+  "subfamily": ""
+ },
+ {
+  "en": "New Zealand kākā",
+  "wiki": "New Zealand kākā",
+  "scientific": "N. meridionalis",
+  "iucn": "EN",
+  "range": "",
+  "family": "Strigopidae",
+  "subfamily": ""
+ },
+ {
+  "en": "Norfolk kākā",
+  "wiki": "Norfolk kākā",
+  "scientific": "†N. productus",
+  "iucn": "EX",
+  "range": "Formerly Norfolk Island and Phillip Island until 1851",
+  "family": "Strigopidae",
+  "subfamily": ""
+ },
+ {
+  "en": "Kea",
+  "wiki": "Kea",
+  "scientific": "N. notabilis",
+  "iucn": "VU",
+  "range": "",
+  "family": "Strigopidae",
+  "subfamily": ""
+ },
+ {
+  "en": "Red-tailed black cockatoo",
+  "wiki": "Red-tailed black cockatoo",
+  "scientific": "C. banksii",
+  "iucn": "LC",
+  "range": "",
+  "family": "Cacatuidae",
+  "subfamily": "Calyptorhynchinae"
+ },
+ {
+  "en": "Glossy black cockatoo",
+  "wiki": "Glossy black cockatoo",
+  "scientific": "C. lathami",
+  "iucn": "VU",
+  "range": "",
+  "family": "Cacatuidae",
+  "subfamily": "Calyptorhynchinae"
+ },
+ {
+  "en": "Baudin's black cockatoo",
+  "wiki": "Baudin's black cockatoo",
+  "scientific": "Z. baudinii",
+  "iucn": "CR",
+  "range": "",
+  "family": "Cacatuidae",
+  "subfamily": "Calyptorhynchinae"
+ },
+ {
+  "en": "Yellow-tailed black cockatoo",
+  "wiki": "Yellow-tailed black cockatoo",
+  "scientific": "Z. funerea",
+  "iucn": "LC",
+  "range": "",
+  "family": "Cacatuidae",
+  "subfamily": "Calyptorhynchinae"
+ },
+ {
+  "en": "Carnaby's black cockatoo",
+  "wiki": "Carnaby's black cockatoo",
+  "scientific": "Z. latirostris",
+  "iucn": "EN",
+  "range": "",
+  "family": "Cacatuidae",
+  "subfamily": "Calyptorhynchinae"
+ },
+ {
+  "en": "Cockatiel",
+  "wiki": "Cockatiel",
+  "scientific": "N. hollandicus",
+  "iucn": "LC",
+  "range": "",
+  "family": "Cacatuidae",
+  "subfamily": "Nymphicinae"
+ },
+ {
+  "en": "Palm cockatoo",
+  "wiki": "Palm cockatoo",
+  "scientific": "P. aterrimus",
+  "iucn": "NT",
+  "range": "",
+  "family": "Cacatuidae",
+  "subfamily": "Cacatuinae"
+ },
+ {
+  "en": "Gang-gang cockatoo",
+  "wiki": "Gang-gang cockatoo",
+  "scientific": "C. fimbriatum",
+  "iucn": "VU",
+  "range": "",
+  "family": "Cacatuidae",
+  "subfamily": "Cacatuinae"
+ },
+ {
+  "en": "Galah",
+  "wiki": "Galah",
+  "scientific": "E. roseicapilla",
+  "iucn": "LC",
+  "range": "",
+  "family": "Cacatuidae",
+  "subfamily": "Cacatuinae"
+ },
+ {
+  "en": "White cockatoo",
+  "wiki": "White cockatoo",
+  "scientific": "C. alba",
+  "iucn": "EN",
+  "range": "North Maluku",
+  "family": "Cacatuidae",
+  "subfamily": "Cacatuinae"
+ },
+ {
+  "en": "Solomons cockatoo",
+  "wiki": "Solomons cockatoo",
+  "scientific": "C. ducorpsii",
+  "iucn": "LC",
+  "range": "Solomon Islands",
+  "family": "Cacatuidae",
+  "subfamily": "Cacatuinae"
+ },
+ {
+  "en": "Sulphur-crested cockatoo",
+  "wiki": "Sulphur-crested cockatoo",
+  "scientific": "C. galerita",
+  "iucn": "LC",
+  "range": "",
+  "family": "Cacatuidae",
+  "subfamily": "Cacatuinae"
+ },
+ {
+  "en": "Tanimbar corella",
+  "wiki": "Tanimbar corella",
+  "scientific": "C. goffiniana",
+  "iucn": "NT",
+  "range": "Yamdena and Larat of the Tanimbar Islands, and introduced to the Kai Islands",
+  "family": "Cacatuidae",
+  "subfamily": "Cacatuinae"
+ },
+ {
+  "en": "Red-vented cockatoo",
+  "wiki": "Red-vented cockatoo",
+  "scientific": "C. haematuropygia",
+  "iucn": "CR",
+  "range": "The Philippines",
+  "family": "Cacatuidae",
+  "subfamily": "Cacatuinae"
+ },
+ {
+  "en": "Pink cockatoo",
+  "wiki": "Pink cockatoo",
+  "scientific": "C. leadbeateri",
+  "iucn": "LC",
+  "range": "",
+  "family": "Cacatuidae",
+  "subfamily": "Cacatuinae"
+ },
+ {
+  "en": "Salmon-crested cockatoo",
+  "wiki": "Salmon-crested cockatoo",
+  "scientific": "C. moluccensis",
+  "iucn": "VU",
+  "range": "Seram, Ambon Island, Saparua and Haruku Island",
+  "family": "Cacatuidae",
+  "subfamily": "Cacatuinae"
+ },
+ {
+  "en": "Blue-eyed cockatoo",
+  "wiki": "Blue-eyed cockatoo",
+  "scientific": "C. ophthalmica",
+  "iucn": "VU",
+  "range": "",
+  "family": "Cacatuidae",
+  "subfamily": "Cacatuinae"
+ },
+ {
+  "en": "Western corella",
+  "wiki": "Western corella",
+  "scientific": "C. pastinator",
+  "iucn": "LC",
+  "range": "Southwest Australian coast",
+  "family": "Cacatuidae",
+  "subfamily": "Cacatuinae"
+ },
+ {
+  "en": "Little corella",
+  "wiki": "Little corella",
+  "scientific": "C. sanguinea",
+  "iucn": "LC",
+  "range": "Australia, excluding Cape York Peninsula and west central Australia, and introduced to Tasmania",
+  "family": "Cacatuidae",
+  "subfamily": "Cacatuinae"
+ },
+ {
+  "en": "Yellow-crested cockatoo",
+  "wiki": "Yellow-crested cockatoo",
+  "scientific": "C. sulphurea",
+  "iucn": "CR",
+  "range": "",
+  "family": "Cacatuidae",
+  "subfamily": "Cacatuinae"
+ },
+ {
+  "en": "Long-billed corella",
+  "wiki": "Long-billed corella",
+  "scientific": "C. tenuirostris",
+  "iucn": "LC",
+  "range": "New South Wales, excluding the eastern coast",
+  "family": "Cacatuidae",
+  "subfamily": "Cacatuinae"
+ },
+ {
+  "en": "Grey parrot",
+  "wiki": "Grey parrot",
+  "scientific": "P. erithacus",
+  "iucn": "EN",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Psittacinae"
+ },
+ {
+  "en": "Timneh parrot",
+  "wiki": "Timneh parrot",
+  "scientific": "P. timneh",
+  "iucn": "EN",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Psittacinae"
+ },
+ {
+  "en": "Senegal parrot",
+  "wiki": "Senegal parrot",
+  "scientific": "P. senegalus",
+  "iucn": "LC",
+  "range": "West Africa (excluding the Maghreb)",
+  "family": "Psittacidae",
+  "subfamily": "Psittacinae"
+ },
+ {
+  "en": "Red-bellied parrot",
+  "wiki": "Red-bellied parrot",
+  "scientific": "P. rufiventris",
+  "iucn": "LC",
+  "range": "Eastern Horn of Africa, eastern Kenya, and northeast Tanzania",
+  "family": "Psittacidae",
+  "subfamily": "Psittacinae"
+ },
+ {
+  "en": "Rüppell's parrot",
+  "wiki": "Rüppell's parrot",
+  "scientific": "P. rueppellii",
+  "iucn": "LC",
+  "range": "Northern Namibia and the coast of Angola",
+  "family": "Psittacidae",
+  "subfamily": "Psittacinae"
+ },
+ {
+  "en": "Brown-necked parrot",
+  "wiki": "Brown-necked parrot",
+  "scientific": "P. fuscicollis",
+  "iucn": "LC",
+  "range": "From Gambia and southern Senegal to Ghana and Togo",
+  "family": "Psittacidae",
+  "subfamily": "Psittacinae"
+ },
+ {
+  "en": "Cape parrot",
+  "wiki": "Cape parrot",
+  "scientific": "P. robustus",
+  "iucn": "VU",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Psittacinae"
+ },
+ {
+  "en": "Meyer's parrot",
+  "wiki": "Meyer's parrot",
+  "scientific": "P. meyeri",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Psittacinae"
+ },
+ {
+  "en": "Red-fronted parrot",
+  "wiki": "Red-fronted parrot",
+  "scientific": "P. gulielmi",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Psittacinae"
+ },
+ {
+  "en": "Yellow-fronted parrot",
+  "wiki": "Yellow-fronted parrot",
+  "scientific": "P. flavifrons",
+  "iucn": "LC",
+  "range": "Western Ethiopia",
+  "family": "Psittacidae",
+  "subfamily": "Psittacinae"
+ },
+ {
+  "en": "Brown-headed parrot",
+  "wiki": "Brown-headed parrot",
+  "scientific": "P. cryptoxanthus",
+  "iucn": "LC",
+  "range": "Southeast African coast",
+  "family": "Psittacidae",
+  "subfamily": "Psittacinae"
+ },
+ {
+  "en": "Niam-Niam parrot",
+  "wiki": "Niam-Niam parrot",
+  "scientific": "P. crassus",
+  "iucn": "LC",
+  "range": "Central Central African Republic",
+  "family": "Psittacidae",
+  "subfamily": "Psittacinae"
+ },
+ {
+  "en": "Burrowing parrot",
+  "wiki": "Burrowing parrot",
+  "scientific": "C. patagonus",
+  "iucn": "LC",
+  "range": "Central Argentina stretching to the coasts",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Slender-billed parakeet",
+  "wiki": "Slender-billed parakeet",
+  "scientific": "E. leptorhynchus",
+  "iucn": "LC",
+  "range": "Central Chilean coast (central meaning halfway between the northern and southern extremes)",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Austral parakeet",
+  "wiki": "Austral parakeet",
+  "scientific": "E. ferrugineus",
+  "iucn": "LC",
+  "range": "Eastern Patagonian coast, southern Tierra del Fuego, the Falkland Islands, South Sandwich Islands and South Georgia",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Thick-billed parrot",
+  "wiki": "Thick-billed parrot",
+  "scientific": "R. pachyrhyncha",
+  "iucn": "EN",
+  "range": "Sierra Madre Occidental",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Maroon-fronted parrot",
+  "wiki": "Maroon-fronted parrot",
+  "scientific": "R. terrisi",
+  "iucn": "EN",
+  "range": "Sierra Madre Oriental",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Ochre-marked parakeet",
+  "wiki": "Ochre-marked parakeet",
+  "scientific": "P. cruentata",
+  "iucn": "VU",
+  "range": "Scattered populations around the southeastern coast of Brazil (north of São Paulo)",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Maroon-bellied parakeet",
+  "wiki": "Maroon-bellied parakeet",
+  "scientific": "P. frontalis",
+  "iucn": "LC",
+  "range": "Southwest Brazil, northern Uruguay, and southern Paraguay",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Blaze-winged parakeet",
+  "wiki": "Blaze-winged parakeet",
+  "scientific": "P. devillei",
+  "iucn": "NT",
+  "range": "Northern Paraguay and Southwest Brazil along the Brazil/(northern) Paraguay border",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Crimson-bellied parakeet",
+  "wiki": "Crimson-bellied parakeet",
+  "scientific": "P. perlata",
+  "iucn": "VU",
+  "range": "Central Brazil and along the Brazil/Bolivia border",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Pearly parakeet",
+  "wiki": "Pearly parakeet",
+  "scientific": "P. lepida",
+  "iucn": "VU",
+  "range": "Northeast Brazil south of the Amazon River",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Green-cheeked parakeet",
+  "wiki": "Green-cheeked parakeet",
+  "scientific": "P. molinae",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Painted parakeet",
+  "wiki": "Painted parakeet",
+  "scientific": "P. picta",
+  "iucn": "LC",
+  "range": "Northeast South America, north of the Amazon river and east of the Venezuela/Colombia border",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Sinú parakeet",
+  "wiki": "Sinú parakeet",
+  "scientific": "P. subandina",
+  "iucn": "CR",
+  "range": "Sinú Valley in northern Colombia near (but not bordering) the Gulf of Darién",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Azuero parakeet",
+  "wiki": "Azuero parakeet",
+  "scientific": "P. eisenmanni",
+  "iucn": "EN",
+  "range": "Southwest Azuero Peninsula",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Venezuelan parakeet",
+  "wiki": "Venezuelan parakeet",
+  "scientific": "P. emma",
+  "iucn": "LC",
+  "range": "Northern coast of Venezuela",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Santarem parakeet",
+  "wiki": "Santarem parakeet",
+  "scientific": "P. amazonum",
+  "iucn": "EN",
+  "range": "Central and southeast Amazon in Brazil",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Madeira parakeet",
+  "wiki": "Madeira parakeet",
+  "scientific": "P. snethlageae",
+  "iucn": "VU",
+  "range": "Eastern Brazil, west of the Brazil/Bolivia border, south of the Madeira River, and north of the Araguaia River",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Bonaparte's parakeet",
+  "wiki": "Bonaparte's parakeet",
+  "scientific": "P. lucianii",
+  "iucn": "LC",
+  "range": "Northwest Amazon rainforest in Brazil",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Rose-fronted parakeet",
+  "wiki": "Rose-fronted parakeet",
+  "scientific": "P. roseifrons",
+  "iucn": "LC",
+  "range": "Along the Peru/Brazil border and Peru/Bolivia border",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Wavy-breasted parakeet",
+  "wiki": "Wavy-breasted parakeet",
+  "scientific": "P. peruviana",
+  "iucn": "LC",
+  "range": "Along the Marañón river in northern Peru and Ecuador",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "White-eared parakeet",
+  "wiki": "White-eared parakeet",
+  "scientific": "P. leucotis",
+  "iucn": "VU",
+  "range": "Southeast Brazilian coast, north of Rio de Janeiro and south of Salvador de Bahia",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Grey-breasted parakeet",
+  "wiki": "Grey-breasted parakeet",
+  "scientific": "P. griseipectus",
+  "iucn": "EN",
+  "range": "Scattered populations in northern Ceará, a state in Brazil",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Pfrimer's parakeet",
+  "wiki": "Pfrimer's parakeet",
+  "scientific": "P. pfrimeri",
+  "iucn": "EN",
+  "range": "Dry forest near the Serra Geral",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Fiery-shouldered parakeet",
+  "wiki": "Fiery-shouldered parakeet",
+  "scientific": "P. egregia",
+  "iucn": "LC",
+  "range": "Venezuela west of the Rio Caroni, and Guyana east of the Mazaruni River",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Santa Marta parakeet",
+  "wiki": "Santa Marta parakeet",
+  "scientific": "P. viridicata",
+  "iucn": "EN",
+  "range": "Sierra Nevada de Santa Marta",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Maroon-tailed parakeet",
+  "wiki": "Maroon-tailed parakeet",
+  "scientific": "P. melanura",
+  "iucn": "LC",
+  "range": "Northwest South America, east of the Andes Mountains",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "El Oro parakeet",
+  "wiki": "El Oro parakeet",
+  "scientific": "P. orcesi",
+  "iucn": "EN",
+  "range": "El Oro Province in Ecuador",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Black-capped parakeet",
+  "wiki": "Black-capped parakeet",
+  "scientific": "P. rupicola",
+  "iucn": "NT",
+  "range": "Around the Brazil/Peru/Bolivia border within the State of Acre and west of the Andes mountains",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "White-breasted parakeet",
+  "wiki": "White-breasted parakeet",
+  "scientific": "P. albipectus",
+  "iucn": "VU",
+  "range": "Zamora-Chinchipe Province",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Flame-winged parakeet",
+  "wiki": "Flame-winged parakeet",
+  "scientific": "P. calliptera",
+  "iucn": "VU",
+  "range": "Andes mountains in Colombia",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Blood-eared parakeet",
+  "wiki": "Blood-eared parakeet",
+  "scientific": "P. hoematotis",
+  "iucn": "LC",
+  "range": "Northern coast of Venezuela",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Rose-crowned parakeet",
+  "wiki": "Rose-crowned parakeet",
+  "scientific": "P. rhodocephala",
+  "iucn": "LC",
+  "range": "Andes mountains in Venezuela, near Lake Maracaibo",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Sulphur-winged parakeet",
+  "wiki": "Sulphur-winged parakeet",
+  "scientific": "P. hoffmanni",
+  "iucn": "LC",
+  "range": "Continental Divide running through Costa Rica and Panama",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Glaucous macaw",
+  "wiki": "Glaucous macaw",
+  "scientific": "A. glaucus",
+  "iucn": "CR",
+  "range": "A small population in northeast Argentina near the Argentina/Brazil/Paraguay border",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Hyacinth macaw",
+  "wiki": "Hyacinth macaw",
+  "scientific": "A. hyacinthinus",
+  "iucn": "VU",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Lear's macaw",
+  "wiki": "Lear's macaw",
+  "scientific": "A. leari",
+  "iucn": "EN",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Golden-plumed parakeet",
+  "wiki": "Golden-plumed parakeet",
+  "scientific": "L. branickii",
+  "iucn": "VU",
+  "range": "Andes mountains in Peru, Colombia, and near the Ecuador/Peru and Ecuador/Colombia borders",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Yellow-eared parrot",
+  "wiki": "Yellow-eared parrot",
+  "scientific": "O. icterotis",
+  "iucn": "EN",
+  "range": "Along the Chocó Department/Antioquia Department border",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Southern red-shouldered macaw",
+  "wiki": "Red-shouldered macaw",
+  "scientific": "D. cumanensis",
+  "iucn": "LC",
+  "range": "Brazil, south of the Amazon rainforest",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Northern Red-shouldered Macaw",
+  "wiki": "Hahn's macaw",
+  "scientific": "D. nobilis",
+  "iucn": "LC",
+  "range": "Northern coasts of French Guiana and Suriname, northern Guyana, and eastern Venezuela",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Golden parakeet",
+  "wiki": "Golden parakeet",
+  "scientific": "G. guarouba",
+  "iucn": "VU",
+  "range": "Southern border of the Amazon rainforest in Brazil, but regionally extinct near the coast",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Carolina parakeet",
+  "wiki": "Carolina parakeet",
+  "scientific": "†C. carolinensis",
+  "iucn": "EX",
+  "range": "Formerly the eastern and southern United States",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Spix's macaw",
+  "wiki": "Spix's macaw",
+  "scientific": "C. spixii",
+  "iucn": "EW",
+  "range": "Central eastern Brazil",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Red-bellied macaw",
+  "wiki": "Red-bellied macaw",
+  "scientific": "O. manilatus",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Great green macaw",
+  "wiki": "Great green macaw",
+  "scientific": "A. ambiguus",
+  "iucn": "EN",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Blue-and-yellow macaw",
+  "wiki": "Blue-and-yellow macaw",
+  "scientific": "A. ararauna",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Red-and-green macaw",
+  "wiki": "Red-and-green macaw",
+  "scientific": "A. chloropterus",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Blue-throated macaw",
+  "wiki": "Blue-throated macaw",
+  "scientific": "A. glaucogularis",
+  "iucn": "CR",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Scarlet macaw",
+  "wiki": "Scarlet macaw",
+  "scientific": "A. macao",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Military macaw",
+  "wiki": "Military macaw",
+  "scientific": "A. militaris",
+  "iucn": "VU",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Red-fronted macaw",
+  "wiki": "Red-fronted macaw",
+  "scientific": "A. rubrogenys",
+  "iucn": "CR",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Chestnut-fronted macaw",
+  "wiki": "Chestnut-fronted macaw",
+  "scientific": "A. severus",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Cuban macaw",
+  "wiki": "Cuban macaw",
+  "scientific": "†A. tricolor",
+  "iucn": "EX",
+  "range": "Formerly Cuba and Isla de la Juventud until 1885",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Golden-collared macaw",
+  "wiki": "Golden-collared macaw",
+  "scientific": "P. auricollis",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Blue-headed macaw",
+  "wiki": "Blue-headed macaw",
+  "scientific": "P. couloni",
+  "iucn": "VU",
+  "range": "Southern Peru east of the Andes, and the along the northern Bolivia/Brazil and Bolivia/Peru borders",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Blue-winged macaw",
+  "wiki": "Blue-winged macaw",
+  "scientific": "P. maracana",
+  "iucn": "NT",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Golden-capped parakeet",
+  "wiki": "Golden-capped parakeet",
+  "scientific": "A. auricapillus",
+  "iucn": "NT",
+  "range": "Scattered populations in southeast Brazil, north of São Paulo",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Jandaya parakeet",
+  "wiki": "Jandaya parakeet",
+  "scientific": "A. jandaya",
+  "iucn": "LC",
+  "range": "Eastern Brazil",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Sulphur-breasted parakeet",
+  "wiki": "Sulphur-breasted parakeet",
+  "scientific": "A. maculata",
+  "iucn": "LC",
+  "range": "Scattered populations in Pará and Amapá (states in Brazil)",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Nanday parakeet",
+  "wiki": "Nanday parakeet",
+  "scientific": "A. nenday",
+  "iucn": "LC",
+  "range": "Central Paraguay, spilling over to the southeastern Bolivia/Brazil border",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Sun parakeet",
+  "wiki": "Sun parakeet",
+  "scientific": "A. solstitialis",
+  "iucn": "EN",
+  "range": "Northwest Roraima (a state in Brazil), and along the Brazil/Venezuela/Guyana border",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Dusky-headed parakeet",
+  "wiki": "Dusky-headed parakeet",
+  "scientific": "A. weddellii",
+  "iucn": "LC",
+  "range": "Eastern South America, east of the Andes, south of the Colombia/Peru border, and north of central Bolivia",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Aztec parakeet",
+  "wiki": "Aztec parakeet",
+  "scientific": "E. astec",
+  "iucn": "LC",
+  "range": "Middle America along the Caribbean Sea",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Peach-fronted parakeet",
+  "wiki": "Peach-fronted parakeet",
+  "scientific": "E. aurea",
+  "iucn": "LC",
+  "range": "Brazil (excluding northwest Brazil), eastern Bolivia, and central Paraguay",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Caatinga parakeet",
+  "wiki": "Caatinga parakeet",
+  "scientific": "E. cactorum",
+  "iucn": "LC",
+  "range": "The Caatinga region in Brazil",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Orange-fronted parakeet",
+  "wiki": "Eupsittula canicularis",
+  "scientific": "E. canicularis",
+  "iucn": "LC",
+  "range": "Middle America bordering the Pacific Ocean (excluding the Gulf of California), and introduced to Puerto Rico",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Jamaican parakeet",
+  "wiki": "Olive-throated parakeet",
+  "scientific": "E. nana",
+  "iucn": "NT",
+  "range": "Jamaica",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Brown-throated parakeet",
+  "wiki": "Brown-throated parakeet",
+  "scientific": "E. pertinax",
+  "iucn": "LC",
+  "range": "Northern South America and Panama, introduced to the British Virgin Islands and Dominica",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Blue-crowned parakeet",
+  "wiki": "Blue-crowned parakeet",
+  "scientific": "P. acuticaudatus",
+  "iucn": "LC",
+  "range": "Northern Venezuela, southwest Bolivia, Paraguay, northern Argentina (west of the Andes and excluding the coast), and the Caatinga",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Socorro parakeet",
+  "wiki": "Socorro parakeet",
+  "scientific": "P. brevipes",
+  "iucn": "NE",
+  "range": "Socorro Island",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Hispaniolan parakeet",
+  "wiki": "Hispaniolan parakeet",
+  "scientific": "P. chloropterus",
+  "iucn": "VU",
+  "range": "Scattered areas in Hispaniola",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Red-masked parakeet",
+  "wiki": "Red-masked parakeet",
+  "scientific": "P. erythrogenys",
+  "iucn": "NT",
+  "range": "Ecuador and northern Peru, west of the Andes mountains",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Cuban parakeet",
+  "wiki": "Cuban parakeet",
+  "scientific": "P. euops",
+  "iucn": "VU",
+  "range": "Scattered areas in Cuba",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Finsch's parakeet",
+  "wiki": "Finsch's parakeet",
+  "scientific": "P. finschi",
+  "iucn": "LC",
+  "range": "Costa Rica, Nicaragua, and western Panama (along the Pacific Ocean)",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Cordilleran parakeet",
+  "wiki": "Cordilleran parakeet",
+  "scientific": "P. frontatus",
+  "iucn": "NT",
+  "range": "Peru west of the Andes mountains",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Green parakeet",
+  "wiki": "Green parakeet",
+  "scientific": "P. holochlorus",
+  "iucn": "LC",
+  "range": "Mexico east of the Sierra Madre Oriental and west of the Sierra Madre Occidental, and Honduras and Guatemala bordering the Pacific Ocean",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Guadeloupe parakeet",
+  "wiki": "Guadeloupe parakeet",
+  "scientific": "†P. labati",
+  "iucn": "EX",
+  "range": "Formerly Guadeloupe until the mid-18th century",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "White-eyed parakeet",
+  "wiki": "White-eyed parakeet",
+  "scientific": "P. leucophthalmus",
+  "iucn": "LC",
+  "range": "Central South America and the northeast coast",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Puerto Rican parakeet",
+  "wiki": "Puerto Rican parakeet",
+  "scientific": "†P. maugei",
+  "iucn": "NE",
+  "range": "Formerly Puerto Rico until the mid-19th century",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Mitred parakeet",
+  "wiki": "Mitred parakeet",
+  "scientific": "P. mitratus",
+  "iucn": "LC",
+  "range": "Andes mountains in Bolivia, southern Peru, and northern Argentina",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Red-throated parakeet",
+  "wiki": "Red-throated parakeet",
+  "scientific": "P. rubritorquis",
+  "iucn": "LC",
+  "range": "Honduras, southern Guatemala, and northern Nicaragua, excluding the coasts",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Pacific parakeet",
+  "wiki": "Pacific parakeet",
+  "scientific": "P. strenuus",
+  "iucn": "NE",
+  "range": "western Nicaragua",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Scarlet-fronted parakeet",
+  "wiki": "Scarlet-fronted parakeet",
+  "scientific": "P. wagleri",
+  "iucn": "NT",
+  "range": "Andes mountains in Colombia and Venezuela",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Green-thighed parrot",
+  "wiki": "Green-thighed parrot",
+  "scientific": "P. leucogaster",
+  "iucn": "EN",
+  "range": "North central Brazil",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Black-legged parrot",
+  "wiki": "Black-legged parrot",
+  "scientific": "P. xanthomerius",
+  "iucn": "LC",
+  "range": "Northern Bolivia, eastern Peru, and western Brazil around the Peru/Brazil and Bolivia/Brazil borders",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Yellow-tailed parrot",
+  "wiki": "Yellow-tailed parrot",
+  "scientific": "P. xanthurus",
+  "iucn": "VU",
+  "range": "Northwest Brazil",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Black-headed parrot",
+  "wiki": "Black-headed parrot",
+  "scientific": "P. melanocephalus",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Red-fan parrot",
+  "wiki": "Red-fan parrot",
+  "scientific": "D. accipitrinus",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Pacific parrotlet",
+  "wiki": "Pacific parrotlet",
+  "scientific": "F. coelestis",
+  "iucn": "LC",
+  "range": "Ecuador and northern Peru, west of the Andes mountains",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Spectacled parrotlet",
+  "wiki": "Spectacled parrotlet",
+  "scientific": "F. conspicillatus",
+  "iucn": "LC",
+  "range": "Northern Colombia and eastern Panama",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Mexican parrotlet",
+  "wiki": "Mexican parrotlet",
+  "scientific": "F. cyanopygius",
+  "iucn": "NT",
+  "range": "Sierra Madre Occidental",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Dusky-billed parrotlet",
+  "wiki": "Dusky-billed parrotlet",
+  "scientific": "F. modestus",
+  "iucn": "LC",
+  "range": "Northern Bolivia, northern and eastern Peru, southern Colombia, western Brazil, and the mouth of the Amazon river",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Green-rumped parrotlet",
+  "wiki": "Green-rumped parrotlet",
+  "scientific": "F. passerinus",
+  "iucn": "LC",
+  "range": "Northern Atlantic coast of South America, and introduced to Barbados and Jamaica",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Turquoise-winged parrotlet",
+  "wiki": "Forpus spengeli",
+  "scientific": "Forpus spengeli",
+  "iucn": "LC",
+  "range": "Pacific coast of Colombia",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Yellow-faced parrotlet",
+  "wiki": "Yellow-faced parrotlet",
+  "scientific": "F. xanthops",
+  "iucn": "VU",
+  "range": "Marañón Valley, Peru",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Cobalt-rumped parrotlet",
+  "wiki": "Cobalt-rumped parrotlet",
+  "scientific": "F. xanthopterygius",
+  "iucn": "LC",
+  "range": "Eastern Brazil, central Bolivia, and Peru east of the Andes mountains",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Riparian parrotlet",
+  "wiki": "Riparian parrotlet",
+  "scientific": "F. crassirostris",
+  "iucn": "NE",
+  "range": "Southeastern Colombia to western Brazil and northern Peru",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Mountain parakeet",
+  "wiki": "Mountain parakeet",
+  "scientific": "P. aurifrons",
+  "iucn": "LC",
+  "range": "Andes mountains in Peru, Bolivia, and Argentina",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Grey-hooded parakeet",
+  "wiki": "Grey-hooded parakeet",
+  "scientific": "P. aymara",
+  "iucn": "LC",
+  "range": "Andes mountains in Bolivia and Argentina",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Rufous-fronted parakeet",
+  "wiki": "Rufous-fronted parakeet",
+  "scientific": "B. ferrugineifrons",
+  "iucn": "VU",
+  "range": "Andes mountains in southern Colombia",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Barred parakeet",
+  "wiki": "Barred parakeet",
+  "scientific": "B. lineola",
+  "iucn": "LC",
+  "range": "Andes mountains excluding those in Chile and Argentina, and the mountains of Central America",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Andean parakeet",
+  "wiki": "Andean parakeet",
+  "scientific": "B. orbygnesius",
+  "iucn": "LC",
+  "range": "Andes mountains of Bolivia and Peru",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Manu parrotlet",
+  "wiki": "Manu parrotlet",
+  "scientific": "N. dachilleae",
+  "iucn": "NT",
+  "range": "Southern Peru, north of the Andes mountains, along the Peru/Bolivia border",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Tepui parrotlet",
+  "wiki": "Tepui parrotlet",
+  "scientific": "N. panychlora",
+  "iucn": "LC",
+  "range": "Scattered in southern Venezuela",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Lilac-tailed parrotlet",
+  "wiki": "Lilac-tailed parrotlet",
+  "scientific": "T. batavicus",
+  "iucn": "LC",
+  "range": "Northern Guyana, Suriname, and French Guiana",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Scarlet-shouldered parrotlet",
+  "wiki": "Scarlet-shouldered parrotlet",
+  "scientific": "T. huetii",
+  "iucn": "VU",
+  "range": "Andes mountains in Peru and Ecuador, western Venezuela, northern Guyana, and north central Brazil",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Red-fronted parrotlet",
+  "wiki": "Red-fronted parrotlet",
+  "scientific": "T. costaricensis",
+  "iucn": "VU",
+  "range": "Mountains of Costa Rica and western Panama",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Blue-fronted parrotlet",
+  "wiki": "Blue-fronted parrotlet",
+  "scientific": "T. dilectissimus",
+  "iucn": "LC",
+  "range": "Ecuador and Colombia west of the Andes mountains",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Brown-backed parrotlet",
+  "wiki": "Brown-backed parrotlet",
+  "scientific": "T. melanonotus",
+  "iucn": "EN",
+  "range": "Southeast coast of Brazil",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Sapphire-rumped parrotlet",
+  "wiki": "Sapphire-rumped parrotlet",
+  "scientific": "T. purpuratus",
+  "iucn": "LC",
+  "range": "Northeast South America, stretching to the Peru/Colombia/Ecuador border",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Spot-winged parrotlet",
+  "wiki": "Spot-winged parrotlet",
+  "scientific": "T. stictopterus",
+  "iucn": "VU",
+  "range": "Andes mountains in Ecuador",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Golden-tailed parrotlet",
+  "wiki": "Golden-tailed parrotlet",
+  "scientific": "T. surdus",
+  "iucn": "VU",
+  "range": "Coast of Brazil, excluding the northeast coast Tribe Androglossini {{Main article|Androglossini}} {|",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Pileated parrot",
+  "wiki": "Pileated parrot",
+  "scientific": "P. pileata",
+  "iucn": "LC",
+  "range": "Southern Paraguay, and the southeast coast of Brazil",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Blue-bellied parrot",
+  "wiki": "Blue-bellied parrot",
+  "scientific": "T. malachitacea",
+  "iucn": "NT",
+  "range": "Fragmented populations near Rio de Janeiro, São Paulo, and Rio Grande do Sul",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Bald parrot",
+  "wiki": "Bald parrot",
+  "scientific": "P. aurantiocephala",
+  "iucn": "NT",
+  "range": "Lower Madeira and Upper Tapajós rivers",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Orange-cheeked parrot",
+  "wiki": "Orange-cheeked parrot",
+  "scientific": "P. barrabandi",
+  "iucn": "NT",
+  "range": "Northwest South America east of the Andes mountains",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Caica parrot",
+  "wiki": "Caica parrot",
+  "scientific": "P. caica",
+  "iucn": "NT",
+  "range": "Roraima, Pará, French Guiana, Suriname, Guyana, and eastern Venezuela",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Brown-hooded parrot",
+  "wiki": "Brown-hooded parrot",
+  "scientific": "P. haematotis",
+  "iucn": "LC",
+  "range": "Central America, excluding the mountain ranges",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Rose-faced parrot",
+  "wiki": "Rose-faced parrot",
+  "scientific": "P. pulchra",
+  "iucn": "LC",
+  "range": "Ecuador and Colombia west of the Andes mountains",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Saffron-headed parrot",
+  "wiki": "Saffron-headed parrot",
+  "scientific": "P. pyrilia",
+  "iucn": "NT",
+  "range": "Andes mountains in Colombia and western Venezuela",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Vulturine parrot",
+  "wiki": "Vulturine parrot",
+  "scientific": "P. vulturina",
+  "iucn": "VU",
+  "range": "Pará south of the Amazon river",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Bronze-winged parrot",
+  "wiki": "Bronze-winged parrot",
+  "scientific": "P. chalcopterus",
+  "iucn": "LC",
+  "range": "Andes mountains in Ecuador, Colombia, and Venezuela",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Dusky parrot",
+  "wiki": "Dusky parrot",
+  "scientific": "P. fuscus",
+  "iucn": "LC",
+  "range": "Northeast South America and along the Colombia/Venezuela border west of Lake Maracaibo",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Scaly-headed parrot",
+  "wiki": "Scaly-headed parrot",
+  "scientific": "P. maximiliani",
+  "iucn": "LC",
+  "range": "Paraguay, southern Brazil, and east and central Bolivia",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Blue-headed parrot",
+  "wiki": "Blue-headed parrot",
+  "scientific": "P. menstruus",
+  "iucn": "LC",
+  "range": "Northern and central South America, excluding the Andes",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "White-crowned parrot",
+  "wiki": "White-crowned parrot",
+  "scientific": "P. senilis",
+  "iucn": "LC",
+  "range": "Central America bordering the Caribbean Sea and the Sierra Madre Oriental",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "White-capped parrot",
+  "wiki": "White-capped parrot",
+  "scientific": "P. seniloides",
+  "iucn": "LC",
+  "range": "Andes mountains in Venezuela, Colombia, Ecuador, and northern Peru",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Red-billed parrot",
+  "wiki": "Red-billed parrot",
+  "scientific": "P. sordidus",
+  "iucn": "LC",
+  "range": "Andes mountains in Bolivia, Venezuela, Ecuador, northern Peru, and southern Colombia",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Speckle-faced parrot",
+  "wiki": "Plum-crowned parrot",
+  "scientific": "P. tumultuosus",
+  "iucn": "LC",
+  "range": "Andes mountains in southern Peru and northern Bolivia",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Short-tailed parrot",
+  "wiki": "Short-tailed parrot",
+  "scientific": "G. brachyurus",
+  "iucn": "LC",
+  "range": "Along the Amazon river",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Yellow-faced parrot",
+  "wiki": "Yellow-faced parrot",
+  "scientific": "A. xanthops",
+  "iucn": "NT",
+  "range": "Central Brazil south of the Amazon",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Blue-fronted amazon",
+  "wiki": "Blue-fronted amazon",
+  "scientific": "A. aestiva",
+  "iucn": "LC",
+  "range": "Paraguay, western Bolivia, northern Argentina, southern Brazil",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Black-billed amazon",
+  "wiki": "Black-billed amazon",
+  "scientific": "A. agilis",
+  "iucn": "VU",
+  "range": "Central Jamaica",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "White-fronted amazon",
+  "wiki": "White-fronted amazon",
+  "scientific": "A. albifrons",
+  "iucn": "LC",
+  "range": "Northwest Costa Rica, western Nicaragua, western Honduras, Western Mexico, and the Yucatán Peninsula",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Orange-winged amazon",
+  "wiki": "Orange-winged amazon",
+  "scientific": "A. amazonica",
+  "iucn": "LC",
+  "range": "Northern South America and the southeast coast of Brazil",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Red-necked amazon",
+  "wiki": "Red-necked amazon",
+  "scientific": "A. arausiaca",
+  "iucn": "VU",
+  "range": "Central Dominica",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Yellow-naped amazon",
+  "wiki": "Yellow-naped amazon",
+  "scientific": "A. auropalliata",
+  "iucn": "VU",
+  "range": "Pacific coast of Guatemala, Honduras, Nicaragua, northern Costa Rica, and southern Mexico",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Red-lored amazon",
+  "wiki": "Red-lored amazon",
+  "scientific": "A. autumnalis",
+  "iucn": "LC",
+  "range": "Central America, northern Colombia, and the Sierra Madre Oriental",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Yellow-shouldered amazon",
+  "wiki": "Yellow-shouldered amazon",
+  "scientific": "A. barbadensis",
+  "iucn": "VU",
+  "range": "Margarita Island, Blanquilla Island, Curaçao, Bonaire, and northern Venezuela",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Red-tailed amazon",
+  "wiki": "Red-tailed amazon",
+  "scientific": "A. brasiliensis",
+  "iucn": "VU",
+  "range": "Southern coast of São Paulo",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Yellow-billed amazon",
+  "wiki": "Yellow-billed amazon",
+  "scientific": "A. collaria",
+  "iucn": "VU",
+  "range": "Jamaica",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Diademed amazon",
+  "wiki": "Diademed amazon",
+  "scientific": "A. diadema",
+  "iucn": "EN",
+  "range": "Northeast Amazonas",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Blue-cheeked amazon",
+  "wiki": "Blue-cheeked amazon",
+  "scientific": "A. dufresniana",
+  "iucn": "NT",
+  "range": "Suriname, French Guiana, Guyana, and east Venezuela",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Festive amazon",
+  "wiki": "Festive amazon",
+  "scientific": "A. festiva",
+  "iucn": "NT",
+  "range": "Along the Amazon river",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Lilac-crowned amazon",
+  "wiki": "Lilac-crowned amazon",
+  "scientific": "A. finschi",
+  "iucn": "EN",
+  "range": "Pacific coast of Mexico",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Mealy amazon",
+  "wiki": "Mealy amazon",
+  "scientific": "A. farinosa",
+  "iucn": "NT",
+  "range": "Central and South America",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Saint Vincent amazon",
+  "wiki": "Saint Vincent amazon",
+  "scientific": "A. guildingii",
+  "iucn": "VU",
+  "range": "Northeast St Vincent and the Grenadines",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Imperial amazon",
+  "wiki": "Imperial amazon",
+  "scientific": "A. imperialis",
+  "iucn": "EN",
+  "range": "Dominica",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Kawall's amazon",
+  "wiki": "Kawall's amazon",
+  "scientific": "A. kawalli",
+  "iucn": "NT",
+  "range": "Southern Amazonas and eastern Pará",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Cuban amazon",
+  "wiki": "Cuban amazon",
+  "scientific": "A. leucocephala",
+  "iucn": "NT",
+  "range": "Cuba, the Isle of Pines, Abaco Islands, Great Inagua, and the Cayman Islands",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Lilacine amazon",
+  "wiki": "Lilacine amazon",
+  "scientific": "A. lilacina",
+  "iucn": "EN",
+  "range": "Ecuador west of the Andes mountains",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Martinique amazon",
+  "wiki": "Martinique amazon",
+  "scientific": "†A. martinicana",
+  "iucn": "EX",
+  "range": "Formerly Martinique until 1779",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Scaly-naped amazon",
+  "wiki": "Scaly-naped amazon",
+  "scientific": "A. mercenarius",
+  "iucn": "LC",
+  "range": "Andes mountains in Venezuela, Colombia, Ecuador, Peru, and northern Bolivia",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Yellow-crowned amazon",
+  "wiki": "Yellow-crowned amazon",
+  "scientific": "A. ochrocephala",
+  "iucn": "LC",
+  "range": "Northern South America, east of the Andes",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Yellow-headed amazon",
+  "wiki": "Yellow-headed amazon",
+  "scientific": "A. oratrix",
+  "iucn": "EN",
+  "range": "Scattered coastal areas of southern Mexico",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Red-spectacled amazon",
+  "wiki": "Red-spectacled amazon",
+  "scientific": "A. pretrei",
+  "iucn": "VU",
+  "range": "Scattered populations in central Rio Grande do Sul",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Red-browed amazon",
+  "wiki": "Red-browed amazon",
+  "scientific": "A. rhodocorytha",
+  "iucn": "EN",
+  "range": "Scattered populations along the southeast coastline of Brazil",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Tucumán amazon",
+  "wiki": "Tucumán amazon",
+  "scientific": "A. tucumana",
+  "iucn": "VU",
+  "range": "Andes mountains in northern Argentina and southern Bolivia",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Hispaniolan amazon",
+  "wiki": "Hispaniolan amazon",
+  "scientific": "A. ventralis",
+  "iucn": "VU",
+  "range": "Hispaniola, Grande Cayemite, Gonâve, Beata, and Saona Island, and introduced to Puerto Rico, St Croix, and St. Thomas Island",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Saint Lucia amazon",
+  "wiki": "Saint Lucia amazon",
+  "scientific": "A. versicolor",
+  "iucn": "VU",
+  "range": "St Lucia",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Vinaceous-breasted amazon",
+  "wiki": "Vinaceous-breasted amazon",
+  "scientific": "A. vinacea",
+  "iucn": "EN",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Guadeloupe amazon",
+  "wiki": "Guadeloupe amazon",
+  "scientific": "†A. violacea",
+  "iucn": "EX",
+  "range": "Formerly Guadeloupe until 1779",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Red-crowned amazon",
+  "wiki": "Red-crowned amazon",
+  "scientific": "A. viridigenalis",
+  "iucn": "EN",
+  "range": "Sierra Madre Occidental",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Puerto Rican amazon",
+  "wiki": "Puerto Rican amazon",
+  "scientific": "A. vittata",
+  "iucn": "CR",
+  "range": "",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Yucatán amazon",
+  "wiki": "Yucatán amazon",
+  "scientific": "A. xantholora",
+  "iucn": "LC",
+  "range": "Yucatán Peninsula",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Rusty-faced parrot",
+  "wiki": "Rusty-faced parrot",
+  "scientific": "H. amazonina",
+  "iucn": "VU",
+  "range": "Andes mountains in Colombia and Venezuela",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Fuertes's parrot",
+  "wiki": "Fuertes's parrot",
+  "scientific": "H. fuertesi",
+  "iucn": "CR",
+  "range": "Andes mountains in central Colombia",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Black-winged parrot",
+  "wiki": "Black-winged parrot",
+  "scientific": "H. melanotis",
+  "iucn": "LC",
+  "range": "Andes mountains in northern Bolivia and central Peru",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Red-faced parrot",
+  "wiki": "Red-faced parrot",
+  "scientific": "H. pyrrhops",
+  "iucn": "EN",
+  "range": "Andes mountains in southern Ecuador",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Yellow-chevroned parakeet",
+  "wiki": "Yellow-chevroned parakeet",
+  "scientific": "B. chiriri",
+  "iucn": "LC",
+  "range": "Southern Brazil, eastern Bolivia and Paraguay, and introduced to California around Los Angeles and San Francisco, and southern Florida",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Golden-winged parakeet",
+  "wiki": "Golden-winged parakeet",
+  "scientific": "B. chrysoptera",
+  "iucn": "LC",
+  "range": "French Guiana, Guyana, Suriname, eastern Venezuela, and northeast Brazil",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Cobalt-winged parakeet",
+  "wiki": "Cobalt-winged parakeet",
+  "scientific": "B. cyanoptera",
+  "iucn": "LC",
+  "range": "Northwest South America, east of the Andes mountains",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Orange-chinned parakeet",
+  "wiki": "Orange-chinned parakeet",
+  "scientific": "B. jugularis",
+  "iucn": "LC",
+  "range": "Panama, Costa Rica, Nicaragua, southern El Salvador and Guatemala, northern Colombia, and northwest Venezuela",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Grey-cheeked parakeet",
+  "wiki": "Grey-cheeked parakeet",
+  "scientific": "B. pyrrhoptera",
+  "iucn": "EN",
+  "range": "Ecuador, west of the Andes mountains",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Tui parakeet",
+  "wiki": "Tui parakeet",
+  "scientific": "B. sanctithomae",
+  "iucn": "LC",
+  "range": "Northern Bolivia, eastern Peru, and along the Amazon river in Brazil",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Plain parakeet",
+  "wiki": "Plain parakeet",
+  "scientific": "B. tirica",
+  "iucn": "LC",
+  "range": "Southern coast of Brazil",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "White-winged parakeet",
+  "wiki": "White-winged parakeet",
+  "scientific": "B. versicolurus",
+  "iucn": "LC",
+  "range": "Along the Amazon river, and introduced to California around Los Angeles and San Francisco",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Cliff parakeet",
+  "wiki": "Cliff parakeet",
+  "scientific": "M. luchsi",
+  "iucn": "LC",
+  "range": "Andes mountains in Bolivia",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Monk parakeet",
+  "wiki": "Monk parakeet",
+  "scientific": "M. monachus",
+  "iucn": "LC",
+  "range": "Paraguay, Uruguay, and eastern Argentina, introduced to Puerto Rico, Guadeloupe, Japan, Virgin Islands, the southern and eastern United States, and western Europe",
+  "family": "Psittacidae",
+  "subfamily": "Arinae (neotropical parrots)"
+ },
+ {
+  "en": "Western rosella",
+  "wiki": "Western rosella",
+  "scientific": "P. icterotis",
+  "iucn": "LC",
+  "range": "Southwest Australia",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Crimson rosella",
+  "wiki": "Crimson rosella",
+  "scientific": "P. elegans",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Green rosella",
+  "wiki": "Green rosella",
+  "scientific": "P. caledonicus",
+  "iucn": "LC",
+  "range": "Tasmania and the Bass Strait islands",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Pale-headed rosella",
+  "wiki": "Pale-headed rosella",
+  "scientific": "P. adscitus",
+  "iucn": "LC",
+  "range": "Cape York Peninsula and northeastern New South Wales",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Eastern rosella",
+  "wiki": "Eastern rosella",
+  "scientific": "P. eximius",
+  "iucn": "LC",
+  "range": "Eastern Australia and Tasmania, naturalized in New Zealand",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Northern rosella",
+  "wiki": "Northern rosella",
+  "scientific": "P. venustus",
+  "iucn": "LC",
+  "range": "Western half of the Gulf of Carpentaria to the Kimberley",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Masked shining parrot",
+  "wiki": "Masked shining parrot",
+  "scientific": "P. personata",
+  "iucn": "NT",
+  "range": "Viti Levu, the largest island of Fiji",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Maroon shining parrot",
+  "wiki": "Maroon shining parrot",
+  "scientific": "P. tabuensis",
+  "iucn": "LC",
+  "range": "Vanua Levu and Taveuni, which are two islands of Fiji",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Crimson shining parrot",
+  "wiki": "Crimson shining parrot",
+  "scientific": "P. splendens",
+  "iucn": "NT",
+  "range": "Kadavu and Ono, which are part of the Kadavu Group in Fiji",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Horned parakeet",
+  "wiki": "Horned parakeet",
+  "scientific": "E. cornutus",
+  "iucn": "VU",
+  "range": "New Caledonia",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Ouvea parakeet",
+  "wiki": "Ouvea parakeet",
+  "scientific": "E. uvaeensis",
+  "iucn": "EN",
+  "range": "Uvea, an island of Loyalty Islands, and New Caledonia",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Yellow-crowned parakeet",
+  "wiki": "Yellow-crowned parakeet",
+  "scientific": "C. auriceps",
+  "iucn": "NT",
+  "range": "New Zealand, Stewart Island, and Auckland Island",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Malherbe's parakeet",
+  "wiki": "Malherbe's parakeet",
+  "scientific": "C. malherbi",
+  "iucn": "CR",
+  "range": "South Island (of New Zealand)",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Red-crowned parakeet",
+  "wiki": "Red-crowned parakeet",
+  "scientific": "C. novaezelandiae",
+  "iucn": "NT",
+  "range": "New Zealand and several nearby islands, New Caledonia, and Norfolk Island",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Society parakeet",
+  "wiki": "Society parakeet",
+  "scientific": "†C. ulietanus",
+  "iucn": "EX",
+  "range": "Formerly Raiatea, an island of the Society Islands in French Polynesia until 1777",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Antipodes parakeet",
+  "wiki": "Antipodes parakeet",
+  "scientific": "C. unicolor",
+  "iucn": "VU",
+  "range": "Antipodes Islands of New Zealand",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Black-fronted parakeet",
+  "wiki": "Black-fronted parakeet",
+  "scientific": "†C. zealandicus",
+  "iucn": "EX",
+  "range": "Formerly Tahiti and French Polynesia until 1844",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Australian ringneck",
+  "wiki": "Australian ringneck",
+  "scientific": "B. zonarius",
+  "iucn": "LC",
+  "range": "Australian mainland, excluding the northern and eastern coasts",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Red-capped parrot",
+  "wiki": "Red-capped parrot",
+  "scientific": "P. spurius",
+  "iucn": "LC",
+  "range": "Southwestern tip of Australia",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Swift parrot",
+  "wiki": "Swift parrot",
+  "scientific": "L. discolor",
+  "iucn": "CR",
+  "range": "",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Eastern bluebonnet",
+  "wiki": "Eastern bluebonnet",
+  "scientific": "N. haematogaster",
+  "iucn": "LC",
+  "range": "New South Wales and into Southern Australia and the southeastern corner of Western Australia",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Naretha bluebonnet",
+  "wiki": "Naretha bluebonnet",
+  "scientific": "N. narethae",
+  "iucn": "NE",
+  "range": "southeastern Western Australia, southwestern South Australia",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Red-rumped parrot",
+  "wiki": "Red-rumped parrot",
+  "scientific": "P. haematonotus",
+  "iucn": "LC",
+  "range": "New South Wales and southern Queensland",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Mulga parrot",
+  "wiki": "Mulga parrot",
+  "scientific": "P. varius",
+  "iucn": "LC",
+  "range": "Southern and central Australia",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Hooded parrot",
+  "wiki": "Hooded parrot",
+  "scientific": "P. dissimilis",
+  "iucn": "LC",
+  "range": "Northern Territory",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Golden-shouldered parrot",
+  "wiki": "Golden-shouldered parrot",
+  "scientific": "P. chrysopterygius",
+  "iucn": "EN",
+  "range": "Cape York Peninsula",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Paradise parrot",
+  "wiki": "Paradise parrot",
+  "scientific": "†P. pulcherrimus",
+  "iucn": "EX",
+  "range": "Formerly eastern Australia until 1928",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Blue-winged parrot",
+  "wiki": "Blue-winged parrot",
+  "scientific": "N. chrysostoma",
+  "iucn": "VU",
+  "range": "Western New South Wales, eastern Southern Australia, and a resident population in Tasmania and the southern coast of New South Wales",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Elegant parrot",
+  "wiki": "Elegant parrot",
+  "scientific": "N. elegans",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Rock parrot",
+  "wiki": "Rock parrot",
+  "scientific": "N. petrophila",
+  "iucn": "LC",
+  "range": "Spencer Gulf, Peron Peninsula, and the southwest coast of Western Australia",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Orange-bellied parrot",
+  "wiki": "Orange-bellied parrot",
+  "scientific": "N. chrysogaster",
+  "iucn": "CR",
+  "range": "Melaleuca, Tasmania and they spend winter in the southern coast of Victoria",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Turquoise parrot",
+  "wiki": "Turquoise parrot",
+  "scientific": "N. pulchella",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Scarlet-chested parrot",
+  "wiki": "Scarlet-chested parrot",
+  "scientific": "N. splendida",
+  "iucn": "LC",
+  "range": "Large patches in the southern half of Australia",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Bourke's parrot",
+  "wiki": "Bourke's parrot",
+  "scientific": "N. bourkii",
+  "iucn": "LC",
+  "range": "Western and South Australia, and central Australia",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Night parrot",
+  "wiki": "Night parrot",
+  "scientific": "P. occidentalis",
+  "iucn": "CR",
+  "range": "",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Ground parrot",
+  "wiki": "Ground parrot",
+  "scientific": "P. wallicus",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittaculidae",
+  "subfamily": "Platycercinae"
+ },
+ {
+  "en": "Madarasz's tiger parrot",
+  "wiki": "Madarasz's tiger parrot",
+  "scientific": "P. madaraszi",
+  "iucn": "LC",
+  "range": "New Guinea Highlands",
+  "family": "Psittaculidae",
+  "subfamily": "Psittacellinae"
+ },
+ {
+  "en": "Modest tiger parrot",
+  "wiki": "Modest tiger parrot",
+  "scientific": "P. modesta",
+  "iucn": "LC",
+  "range": "New Guinea Highlands",
+  "family": "Psittaculidae",
+  "subfamily": "Psittacellinae"
+ },
+ {
+  "en": "Painted tiger parrot",
+  "wiki": "Painted tiger parrot",
+  "scientific": "P. picta",
+  "iucn": "LC",
+  "range": "New Guinea Highlands on the Papua New Guinea side",
+  "family": "Psittaculidae",
+  "subfamily": "Psittacellinae"
+ },
+ {
+  "en": "Brehm's tiger parrot",
+  "wiki": "Brehm's tiger parrot",
+  "scientific": "P. brehmii",
+  "iucn": "LC",
+  "range": "New Guinea Highlands",
+  "family": "Psittaculidae",
+  "subfamily": "Psittacellinae"
+ },
+ {
+  "en": "Black lory",
+  "wiki": "Black lory",
+  "scientific": "C. atra",
+  "iucn": "LC",
+  "range": "West Papua",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Brown lory",
+  "wiki": "Brown lory",
+  "scientific": "C. duivenbodei",
+  "iucn": "LC",
+  "range": "Northern New Guinea",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Yellow-streaked lory",
+  "wiki": "Yellow-streaked lory",
+  "scientific": "C. scintillata",
+  "iucn": "LC",
+  "range": "New Guinea, south of the New Guinea Highlands",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Black-winged lory",
+  "wiki": "Black-winged lory",
+  "scientific": "E. cyanogenia",
+  "iucn": "VU",
+  "range": "Schouten Islands",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Violet-necked lory",
+  "wiki": "Violet-necked lory",
+  "scientific": "E. squamata",
+  "iucn": "LC",
+  "range": "North Maluku",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Blue-streaked lory",
+  "wiki": "Blue-streaked lory",
+  "scientific": "E. reticulata",
+  "iucn": "NT",
+  "range": "Banda Sea islands",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Red-and-blue lory",
+  "wiki": "Red-and-blue lory",
+  "scientific": "E. histrio",
+  "iucn": "EN",
+  "range": "Talaud Islands",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Red lory",
+  "wiki": "Red lory",
+  "scientific": "E. bornea",
+  "iucn": "LC",
+  "range": "Seram Island, an island of the Maluka archipelago between the Banda and Ceram seas",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Blue-eared lory",
+  "wiki": "Blue-eared lory",
+  "scientific": "E. semilarvata",
+  "iucn": "LC",
+  "range": "Central Pulua Seram, and island of the Maluka archipelago between the Banda and Ceram seas",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Dusky lory",
+  "wiki": "Dusky lory",
+  "scientific": "P. fuscata",
+  "iucn": "LC",
+  "range": "New Guinea",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Cardinal lory",
+  "wiki": "Cardinal lory",
+  "scientific": "P. cardinalis",
+  "iucn": "LC",
+  "range": "Solomon Islands",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Rainbow lorikeet",
+  "wiki": "Rainbow lorikeet",
+  "scientific": "T. moluccanus",
+  "iucn": "LC",
+  "range": "Eastern Australian coast, introduced to Perth",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Sunset lorikeet",
+  "wiki": "Sunset lorikeet",
+  "scientific": "T. forsteni",
+  "iucn": "NT",
+  "range": "Islands of Bali, Lombok, Sumbawa, Tanahjampea, and Kalaotoa",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Leaf lorikeet",
+  "wiki": "Leaf lorikeet",
+  "scientific": "T. weberi",
+  "iucn": "NT",
+  "range": "Flores",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Marigold lorikeet",
+  "wiki": "Marigold lorikeet",
+  "scientific": "T. capistratus",
+  "iucn": "LC",
+  "range": "Timor",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Coconut lorikeet",
+  "wiki": "Coconut lorikeet",
+  "scientific": "T. haematodus",
+  "iucn": "LC",
+  "range": "Maluku, New Guinea, Solomon Islands, Vanuatu, and New Caledonia",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Biak lorikeet",
+  "wiki": "Biak lorikeet",
+  "scientific": "T. rosenbergii",
+  "iucn": "VU",
+  "range": "Biak, and island of the Schouten Islands",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Red-collared lorikeet",
+  "wiki": "Red-collared lorikeet",
+  "scientific": "T. rubritorquis",
+  "iucn": "LC",
+  "range": "Northern Australia, excluding Cape York Peninsula",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Olive-headed lorikeet",
+  "wiki": "Olive-headed lorikeet",
+  "scientific": "T. euteles",
+  "iucn": "LC",
+  "range": "East Nusa Tenggara and Timor",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Pohnpei lorikeet",
+  "wiki": "Pohnpei lorikeet",
+  "scientific": "T. rubiginosus",
+  "iucn": "NT",
+  "range": "Pohnpei, and island of Micronesia",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Scaly-breasted lorikeet",
+  "wiki": "Scaly-breasted lorikeet",
+  "scientific": "T. chlorolepidotus",
+  "iucn": "LC",
+  "range": "Eastern Australia",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Yellow-cheeked lorikeet",
+  "wiki": "Yellow-cheeked lorikeet",
+  "scientific": "S. meyeri",
+  "iucn": "LC",
+  "range": "Sulawesi",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Mindanao lorikeet",
+  "wiki": "Mindanao lorikeet",
+  "scientific": "S. johnstoniae",
+  "iucn": "NT",
+  "range": "Mindanao, the second largest island of the Philippines",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Sula lorikeet",
+  "wiki": "Sula lorikeet",
+  "scientific": "S. flavoviridis",
+  "iucn": "LC",
+  "range": "Sula Islands",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Ornate lorikeet",
+  "wiki": "Ornate lorikeet",
+  "scientific": "S. ornatus",
+  "iucn": "LC",
+  "range": "Sulawesi and surrounding islands",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Iris lorikeet",
+  "wiki": "Iris lorikeet",
+  "scientific": "S. iris",
+  "iucn": "LC",
+  "range": "Timor",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Varied lorikeet",
+  "wiki": "Varied lorikeet",
+  "scientific": "P. versicolor",
+  "iucn": "LC",
+  "range": "Northern Australia",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Goldie's lorikeet",
+  "wiki": "Goldie's lorikeet",
+  "scientific": "G. goldiei",
+  "iucn": "LC",
+  "range": "New Guinea Highlands",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Chattering lory",
+  "wiki": "Chattering lory",
+  "scientific": "L. garrulus",
+  "iucn": "VU",
+  "range": "North Maluku",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Purple-naped lory",
+  "wiki": "Purple-naped lory",
+  "scientific": "L. domicella",
+  "iucn": "EN",
+  "range": "Seram, Ambon, and possibly Haruku and Saparua of South Maluku",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Black-capped lory",
+  "wiki": "Black-capped lory",
+  "scientific": "L. lory",
+  "iucn": "LC",
+  "range": "New Guinea, excluding the New Guinea Highlands",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Purple-bellied lory",
+  "wiki": "Purple-bellied lory",
+  "scientific": "L. hypoinochrous",
+  "iucn": "LC",
+  "range": "New Britain, New Ireland, and the eastern coastline of the Papuan Peninsula",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "White-naped lory",
+  "wiki": "White-naped lory",
+  "scientific": "L. albidinucha",
+  "iucn": "NT",
+  "range": "New Ireland",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Yellow-bibbed lory",
+  "wiki": "Yellow-bibbed lory",
+  "scientific": "L. chlorocercus",
+  "iucn": "LC",
+  "range": "Southern Solomon Islands",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Blue-crowned lorikeet",
+  "wiki": "Blue-crowned lorikeet",
+  "scientific": "V. australis",
+  "iucn": "LC",
+  "range": "Various islands east of Fiji, including Samoa, and formerly Tonga and Wallis and Futuna",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Kuhl's lorikeet",
+  "wiki": "Kuhl's lorikeet",
+  "scientific": "V. kuhlii",
+  "iucn": "EN",
+  "range": "Washington Island, Fanning Island, and Christmas Island of Kiribati, and Rimatara of French Polynesia",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Stephen's lorikeet",
+  "wiki": "Stephen's lorikeet",
+  "scientific": "V. stepheni",
+  "iucn": "VU",
+  "range": "Henderson Island in the Pitcairn Islands (UK)",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Blue lorikeet",
+  "wiki": "Blue lorikeet",
+  "scientific": "V. peruviana",
+  "iucn": "VU",
+  "range": "Eastern French Polynesia, and formerly central French Polynesia",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Ultramarine lorikeet",
+  "wiki": "Ultramarine lorikeet",
+  "scientific": "V. ultramarina",
+  "iucn": "EN",
+  "range": "Marquesas Islands",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Collared lory",
+  "wiki": "Collared lory",
+  "scientific": "V. solitaria",
+  "iucn": "LC",
+  "range": "Fiji",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Meek's lorikeet",
+  "wiki": "Meek's lorikeet",
+  "scientific": "V. meeki",
+  "iucn": "LC",
+  "range": "Bougainville Island and six islands of the Solomon Islands",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Red-chinned lorikeet",
+  "wiki": "Red-chinned lorikeet",
+  "scientific": "V. rubrigularis",
+  "iucn": "LC",
+  "range": "New Britain, New Ireland, New Hanover Island, and Karkar Island",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "New Caledonian lorikeet",
+  "wiki": "New Caledonian lorikeet",
+  "scientific": "V. diadema",
+  "iucn": "CR",
+  "range": "Last official sighting in 1913 in New Caledonia",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Red-throated lorikeet",
+  "wiki": "Red-throated lorikeet",
+  "scientific": "V. amabilis",
+  "iucn": "CR",
+  "range": "Viti Levu, Vanua Levu, Taveuni and Ovalau (islands of Fiji)",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Palm lorikeet",
+  "wiki": "Palm lorikeet",
+  "scientific": "V. palmarum",
+  "iucn": "VU",
+  "range": "Santa Cruz and Vanuatu {|",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Purple-crowned lorikeet",
+  "wiki": "Purple-crowned lorikeet",
+  "scientific": "P. porphyrocephala",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Little lorikeet",
+  "wiki": "Little lorikeet",
+  "scientific": "P. pusilla",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Musk lorikeet",
+  "wiki": "Musk lorikeet",
+  "scientific": "G. concinna",
+  "iucn": "LC",
+  "range": "Southeast Australia and Tasmania",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Pygmy lorikeet",
+  "wiki": "Pygmy lorikeet",
+  "scientific": "C. wilhelminae",
+  "iucn": "LC",
+  "range": "New Guinea Highlands",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Red-fronted lorikeet",
+  "wiki": "Red-fronted lorikeet",
+  "scientific": "H. rubronotata",
+  "iucn": "LC",
+  "range": "Northern New Guinea and West Papua",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Red-flanked lorikeet",
+  "wiki": "Red-flanked lorikeet",
+  "scientific": "H. placentis",
+  "iucn": "LC",
+  "range": "New Guinea (excluding the New Guinea Highlands), North Maluku, Maluku, New Britain, New Ireland, and Bougainville Island",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Blue-fronted lorikeet",
+  "wiki": "Blue-fronted lorikeet",
+  "scientific": "C. toxopei",
+  "iucn": "CR",
+  "range": "Buru of Maluku",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Fairy lorikeet",
+  "wiki": "Fairy lorikeet",
+  "scientific": "C. pulchella",
+  "iucn": "LC",
+  "range": "New Guinea Highlands, West Papua, and Papuan Peninsula",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Striated lorikeet",
+  "wiki": "Striated lorikeet",
+  "scientific": "S. multistriata",
+  "iucn": "LC",
+  "range": "New Guinea Highlands {|",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Duchess lorikeet",
+  "wiki": "Duchess lorikeet",
+  "scientific": "C. margarethae",
+  "iucn": "LC",
+  "range": "Bougainville Island and six islands of the Solomon Islands",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Josephine's lorikeet",
+  "wiki": "Josephine's lorikeet",
+  "scientific": "C. josefinae",
+  "iucn": "LC",
+  "range": "New Guinea Highlands",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "West Papuan lorikeet",
+  "wiki": "West Papuan lorikeet",
+  "scientific": "C. papou",
+  "iucn": "LC",
+  "range": "West Papua",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Stella's lorikeet",
+  "wiki": "Stella's lorikeet",
+  "scientific": "C. stellae",
+  "iucn": "LC",
+  "range": "West Papua",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Plum-faced lorikeet",
+  "wiki": "Plum-faced lorikeet",
+  "scientific": "O. arfaki",
+  "iucn": "LC",
+  "range": "New Guinea Highlands",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Yellow-billed lorikeet",
+  "wiki": "Yellow-billed lorikeet",
+  "scientific": "N. musschenbroekii",
+  "iucn": "LC",
+  "range": "New Guinea Highlands",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Orange-billed lorikeet",
+  "wiki": "Orange-billed lorikeet",
+  "scientific": "N. pullicauda",
+  "iucn": "LC",
+  "range": "New Guinea Highlands",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Budgerigar",
+  "wiki": "Budgerigar",
+  "scientific": "M. undulatus",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Blue-fronted fig parrot",
+  "wiki": "Blue-fronted fig parrot",
+  "scientific": "C. gulielmitertii",
+  "iucn": "LC",
+  "range": "Salawati and the Bird's Head Peninsula in New Guinea",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Black-fronted fig parrot",
+  "wiki": "Black-fronted fig parrot",
+  "scientific": "C. nigrifrons",
+  "iucn": "LC",
+  "range": "northern New Guinea",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Dusky-cheeked fig parrot",
+  "wiki": "Dusky-cheeked fig parrot",
+  "scientific": "C. melanogenia",
+  "iucn": "LC",
+  "range": "southern New Guinea and Aru Island",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Double-eyed fig parrot",
+  "wiki": "Double-eyed fig parrot",
+  "scientific": "C. diophthalma",
+  "iucn": "LC",
+  "range": "Aru Islands, Waigeo, New Guinea, and the eastern coast of Cape York Peninsula",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Large fig parrot",
+  "wiki": "Large fig parrot",
+  "scientific": "P. desmarestii",
+  "iucn": "LC",
+  "range": "West Papua",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Edwards's fig parrot",
+  "wiki": "Edwards's fig parrot",
+  "scientific": "P. edwardsii",
+  "iucn": "LC",
+  "range": "Northern coast of Papua New Guinea",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Salvadori's fig parrot",
+  "wiki": "Salvadori's fig parrot",
+  "scientific": "P. salvadorii",
+  "iucn": "LC",
+  "range": "Northern coast of Papua Province",
+  "family": "Psittaculidae",
+  "subfamily": "Loriinae"
+ },
+ {
+  "en": "Rosy-faced lovebird",
+  "wiki": "Rosy-faced lovebird",
+  "scientific": "A. roseicollis",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Yellow-collared lovebird",
+  "wiki": "Yellow-collared lovebird",
+  "scientific": "A. personatus",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Fischer's lovebird",
+  "wiki": "Fischer's lovebird",
+  "scientific": "A. fischeri",
+  "iucn": "NT",
+  "range": "",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Lilian's lovebird",
+  "wiki": "Lilian's lovebird",
+  "scientific": "A. lilianae",
+  "iucn": "NT",
+  "range": "",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Black-cheeked lovebird",
+  "wiki": "Black-cheeked lovebird",
+  "scientific": "A. nigrigenis",
+  "iucn": "VU",
+  "range": "",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Grey-headed lovebird",
+  "wiki": "Grey-headed lovebird",
+  "scientific": "A. canus",
+  "iucn": "LC",
+  "range": "Coast of Madagascar and formerly Comoros",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Black-winged lovebird",
+  "wiki": "Black-winged lovebird",
+  "scientific": "A. taranta",
+  "iucn": "LC",
+  "range": "Ethiopia and central Eritrea",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Red-headed lovebird",
+  "wiki": "Red-headed lovebird",
+  "scientific": "A. pullarius",
+  "iucn": "LC",
+  "range": "Sub-Saharan Africa north of the Democratic Republic of the Congo, and around the Gulf of Guinea",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Black-collared lovebird",
+  "wiki": "Black-collared lovebird",
+  "scientific": "A. swindernianus",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Moluccan hanging parrot",
+  "wiki": "Moluccan hanging parrot",
+  "scientific": "L. amabilis",
+  "iucn": "LC",
+  "range": "North Maluku",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Orange-fronted hanging parrot",
+  "wiki": "Orange-fronted hanging parrot",
+  "scientific": "L. aurantiifrons",
+  "iucn": "LC",
+  "range": "New Guinea, excluding the New Guinea Highlands",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Sri Lanka hanging parrot",
+  "wiki": "Sri Lanka hanging parrot",
+  "scientific": "L. beryllinus",
+  "iucn": "LC",
+  "range": "Southern Sri Lanka",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Sangihe hanging parrot",
+  "wiki": "Sangihe hanging parrot",
+  "scientific": "L. catamene",
+  "iucn": "NT",
+  "range": "Sangihe Islands",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Pygmy hanging parrot",
+  "wiki": "Pygmy hanging parrot",
+  "scientific": "L. exilis",
+  "iucn": "NT",
+  "range": "Sulawesi",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Wallace's hanging parrot",
+  "wiki": "Wallace's hanging parrot",
+  "scientific": "L. flosculus",
+  "iucn": "EN",
+  "range": "Flores",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Blue-crowned hanging parrot",
+  "wiki": "Blue-crowned hanging parrot",
+  "scientific": "L. galgulus",
+  "iucn": "LC",
+  "range": "Sumatra, Borneo and the Malay Peninsula",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Sula hanging parrot",
+  "wiki": "Sula hanging parrot",
+  "scientific": "L. sclateri",
+  "iucn": "LC",
+  "range": "Taliabu, Peleng, and smaller, nearby islands",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Great hanging parrot",
+  "wiki": "Great hanging parrot",
+  "scientific": "L. stigmatus",
+  "iucn": "LC",
+  "range": "Sulawesi",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Bismarck hanging parrot",
+  "wiki": "Bismarck hanging parrot",
+  "scientific": "L. tener",
+  "iucn": "NT",
+  "range": "New Britain, New Ireland, and New Hanover",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Philippine hanging parrot",
+  "wiki": "Philippine hanging parrot",
+  "scientific": "L. philippensis",
+  "iucn": "LC",
+  "range": "The Philippines",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Black-billed hanging parrot",
+  "wiki": "Black-billed hanging parrot",
+  "scientific": "L. bonapartei",
+  "iucn": "",
+  "range": "is green above and blue below. Most of its feathers are bright green, its bill is black and its irises are brown]]",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Camiguin hanging parrot",
+  "wiki": "Camiguin hanging parrot",
+  "scientific": "L. camiguinensis",
+  "iucn": "",
+  "range": "",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Yellow-throated hanging parrot",
+  "wiki": "Yellow-throated hanging parrot",
+  "scientific": "L. pusillus",
+  "iucn": "NT",
+  "range": "Java and Bali",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Vernal hanging parrot",
+  "wiki": "Vernal hanging parrot",
+  "scientific": "L. vernalis",
+  "iucn": "LC",
+  "range": "Indochina (excluding the Malay Peninsula), and the Eastern and Western Ghats",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Guaiabero",
+  "wiki": "Guaiabero",
+  "scientific": "B. lunulatus",
+  "iucn": "LC",
+  "range": "Philippines, excluding the central islands",
+  "family": "Psittaculidae",
+  "subfamily": "Agapornithinae"
+ },
+ {
+  "en": "Moluccan king parrot",
+  "wiki": "Moluccan king parrot",
+  "scientific": "A. amboinensis",
+  "iucn": "LC",
+  "range": "West Papua, Maluku, North Maluku, Buru Island, and the Banggai Islands",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Australian king parrot",
+  "wiki": "Australian king parrot",
+  "scientific": "A. scapularis",
+  "iucn": "LC",
+  "range": "Eastern coast of Australia",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Papuan king parrot",
+  "wiki": "Papuan king parrot",
+  "scientific": "A. chloropterus",
+  "iucn": "LC",
+  "range": "New Guinea, excluding West Papua and the New Guinea Highlands",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Jonquil parrot",
+  "wiki": "Jonquil parrot",
+  "scientific": "A. jonquillaceus",
+  "iucn": "NT",
+  "range": "Timor",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Red-winged parrot",
+  "wiki": "Red-winged parrot",
+  "scientific": "A. erythropterus",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Superb parrot",
+  "wiki": "Superb parrot",
+  "scientific": "P. swainsonii",
+  "iucn": "LC",
+  "range": "Central New South Wales",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Regent parrot",
+  "wiki": "Regent parrot",
+  "scientific": "P. anthopeplus",
+  "iucn": "LC",
+  "range": "Southwest Western Australia and southwest New South Wales and northwest Victoria",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Princess parrot",
+  "wiki": "Princess parrot",
+  "scientific": "P. alexandrae",
+  "iucn": "NT",
+  "range": "Central Australia",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Montane racket-tail",
+  "wiki": "Montane racket-tail",
+  "scientific": "P. montanus",
+  "iucn": "NT",
+  "range": "Luzon",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Mindanao racket-tail",
+  "wiki": "Mindanao racket-tail",
+  "scientific": "P. waterstradti",
+  "iucn": "NT",
+  "range": "Mindanao, an island of the Philippines",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Blue-headed racket-tail",
+  "wiki": "Blue-headed racket-tail",
+  "scientific": "P. platenae",
+  "iucn": "VU",
+  "range": "Palawan, an island chain of the Philippines",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Green racket-tail",
+  "wiki": "Green racket-tail",
+  "scientific": "P. luconensis",
+  "iucn": "EN",
+  "range": "Luzon and Marinduque",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Blue-crowned racket-tail",
+  "wiki": "Blue-crowned racket-tail",
+  "scientific": "P. discurus",
+  "iucn": "LC",
+  "range": "Central and southern Philippines",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Mindoro racket-tail",
+  "wiki": "Mindoro racket-tail",
+  "scientific": "P. mindorensis",
+  "iucn": "VU",
+  "range": "Mindoro, an island of the Philippines",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Blue-winged racket-tail",
+  "wiki": "Blue-winged racket-tail",
+  "scientific": "P. verticalis",
+  "iucn": "CR",
+  "range": "Sulu Archipelago",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Yellow-breasted racket-tail",
+  "wiki": "Yellow-breasted racket-tail",
+  "scientific": "P. flavicans",
+  "iucn": "NT",
+  "range": "Northern Sulawesi",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Golden-mantled racket-tail",
+  "wiki": "Golden-mantled racket-tail",
+  "scientific": "P. platurus",
+  "iucn": "LC",
+  "range": "Sulawesi and the Sula Islands",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Buru racket-tail",
+  "wiki": "Buru racket-tail",
+  "scientific": "P. mada",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Moluccan eclectus",
+  "wiki": "Moluccan eclectus",
+  "scientific": "E. roratus",
+  "iucn": "LC",
+  "range": "Maluku, North Maluku",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Sumba eclectus",
+  "wiki": "Sumba eclectus",
+  "scientific": "E. cornelia",
+  "iucn": "EN",
+  "range": "Sumba",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Tanimbar eclectus",
+  "wiki": "Tanimbar eclectus",
+  "scientific": "E. riedeli",
+  "iucn": "VU",
+  "range": "Tanimbar Islands",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Papuan eclectus",
+  "wiki": "Papuan eclectus",
+  "scientific": "E. polychloros",
+  "iucn": "LC",
+  "range": "from Kai Islands and western islands of the West Papua province in the west, across the island of New Guinea to the Trobriands, D'Entrecasteaux Islands, and Louisiade Archipelago",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Oceanic eclectus",
+  "wiki": "Oceanic eclectus",
+  "scientific": "†E. infectus",
+  "iucn": "EX",
+  "range": "Formerly Tonga and possibly Malakula until the late 1700s",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Red-cheeked parrot",
+  "wiki": "Red-cheeked parrot",
+  "scientific": "G. geoffroyi",
+  "iucn": "LC",
+  "range": "New Guinea (excluding the New Guinea Highlands), Maluku, North Maluku, Buru Island, Aru Islands, Timor, and the Lesser Sunda Islands",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Blue-collared parrot",
+  "wiki": "Blue-collared parrot",
+  "scientific": "G. simplex",
+  "iucn": "LC",
+  "range": "New Guinea Highlands and West Papua",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Song parrot",
+  "wiki": "Song parrot",
+  "scientific": "G. heteroclitus",
+  "iucn": "LC",
+  "range": "New Britain, New Ireland, New Hanover, and the Solomon Islands",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Rennell parrot",
+  "wiki": "Rennell parrot",
+  "scientific": "G. hyacinthinus",
+  "iucn": "LC",
+  "range": "Rennell Island, an island of the Solomon Islands {|",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Great-billed parrot",
+  "wiki": "Great-billed parrot",
+  "scientific": "T. megalorynchos",
+  "iucn": "LC",
+  "range": "North Maluku, Maluku, Buru Island, Tanimbar Islands, East Nusa Tenggara, and Sumba",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Blue-naped parrot",
+  "wiki": "Blue-naped parrot",
+  "scientific": "T. lucionensis",
+  "iucn": "NT",
+  "range": "The Philippines",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Blue-backed parrot",
+  "wiki": "Blue-backed parrot",
+  "scientific": "T. sumatranus",
+  "iucn": "LC",
+  "range": "The Philippines, Sulawesi, and Taliabu",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Black-lored parrot",
+  "wiki": "Black-lored parrot",
+  "scientific": "T. gramineus",
+  "iucn": "VU",
+  "range": "Buru Island {|",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Blue-rumped parrot",
+  "wiki": "Blue-rumped parrot",
+  "scientific": "P. cyanurus",
+  "iucn": "NT",
+  "range": "Borneo, Sumatra, the Mentawai Islands, Bangka Island, Riau Archipelago, the Lingga Islands, and the Malay Peninsula",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Simeulue parrot",
+  "wiki": "Simeulue parrot",
+  "scientific": "P. abbotti",
+  "iucn": "NT",
+  "range": "Simeulue and the Siumat Islands",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Newton's parakeet",
+  "wiki": "Newton's parakeet",
+  "scientific": "†P. exsul",
+  "iucn": "EX",
+  "range": "Formerly Rodrigues, an island of Mauritius until 1875",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Echo parakeet",
+  "wiki": "Echo parakeet",
+  "scientific": "P. eques",
+  "iucn": "EN",
+  "range": "Southwest corner of Mauritius and formerly Réunion",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Rose-ringed parakeet",
+  "wiki": "Rose-ringed parakeet",
+  "scientific": "P. krameri",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Alexandrine parakeet",
+  "wiki": "Alexandrine parakeet",
+  "scientific": "P. eupatria",
+  "iucn": "NT",
+  "range": "Eastern India, Western Ghats, the Himalayas, Indochina, and introduced to Bahrain and southwest Iran",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Seychelles parakeet",
+  "wiki": "Seychelles parakeet",
+  "scientific": "†P. wardi",
+  "iucn": "EX",
+  "range": "Formerly Mahé, Praslin, and Silhouette Island until 1883",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Plum-headed parakeet",
+  "wiki": "Plum-headed parakeet",
+  "scientific": "P. cyanocephala",
+  "iucn": "LC",
+  "range": "India, Sri Lanka, and the Himalayas",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Blossom-headed parakeet",
+  "wiki": "Blossom-headed parakeet",
+  "scientific": "P. roseata",
+  "iucn": "NT",
+  "range": "Indochina (excluding Malaysia) and the eastern Himalayas",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Slaty-headed parakeet",
+  "wiki": "Slaty-headed parakeet",
+  "scientific": "P. himalayana",
+  "iucn": "LC",
+  "range": "the Himalayas",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Grey-headed parakeet",
+  "wiki": "Grey-headed parakeet",
+  "scientific": "P. finschii",
+  "iucn": "NT",
+  "range": "Indochina, excluding Thailand and Malaysia",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Blue-winged parakeet",
+  "wiki": "Blue-winged parakeet",
+  "scientific": "P. columboides",
+  "iucn": "LC",
+  "range": "Western Ghats",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Layard's parakeet",
+  "wiki": "Layard's parakeet",
+  "scientific": "P. calthrapae",
+  "iucn": "LC",
+  "range": "Southern Sri Lanka",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Lord Derby's parakeet",
+  "wiki": "Lord Derby's parakeet",
+  "scientific": "P. derbiana",
+  "iucn": "NT",
+  "range": "Southern China near the China/India and China/Myanmar border",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Red-breasted parakeet",
+  "wiki": "Red-breasted parakeet",
+  "scientific": "P. alexandri",
+  "iucn": "NT",
+  "range": "Indochina (excluding central Thailand) and the Himalayas",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Nicobar parakeet",
+  "wiki": "Nicobar parakeet",
+  "scientific": "P. caniceps",
+  "iucn": "NT",
+  "range": "Nicobar Islands which is northwest of Sumatra",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Long-tailed parakeet",
+  "wiki": "Long-tailed parakeet",
+  "scientific": "P. longicauda",
+  "iucn": "NT",
+  "range": "Sumatra, coasts of Borneo, tip of the Malay Peninsula",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Mascarene grey parakeet",
+  "wiki": "Mascarene grey parakeet",
+  "scientific": "†P. bensoni",
+  "iucn": "EX",
+  "range": "Formerly Mauritius until 1764",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Broad-billed parrot",
+  "wiki": "Broad-billed parrot",
+  "scientific": "†L. mauritianus",
+  "iucn": "EX",
+  "range": "Formerly Mauritius until 1693",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Rodrigues parrot",
+  "wiki": "Rodrigues parrot",
+  "scientific": "†N. rodricanus",
+  "iucn": "EX",
+  "range": "Formerly Rodrigues, an island of Mauritius, until 1761 Tribe Micropsittini {{Main article|Micropsittini}} {|",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Buff-faced pygmy parrot",
+  "wiki": "Buff-faced pygmy parrot",
+  "scientific": "M. pusio",
+  "iucn": "LC",
+  "range": "Northern coast of New Guinea, coast of the Papuan Peninsula, and the southern islands of the Bismarck Archipelago",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Yellow-capped pygmy parrot",
+  "wiki": "Yellow-capped pygmy parrot",
+  "scientific": "M. keiensis",
+  "iucn": "LC",
+  "range": "Southern New Guinea, the Aru Islands, coast of West Papua, and the Raja Ampat Islands",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Geelvink pygmy parrot",
+  "wiki": "Geelvink pygmy parrot",
+  "scientific": "M. geelvinkiana",
+  "iucn": "NT",
+  "range": "Biak-Supiori and Numfor (islands of the Baik Island)",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Meek's pygmy parrot",
+  "wiki": "Meek's pygmy parrot",
+  "scientific": "M. meeki",
+  "iucn": "LC",
+  "range": "Admiralty Islands and the St Matthias Islands",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Finsch's pygmy parrot",
+  "wiki": "Finsch's pygmy parrot",
+  "scientific": "M. finschii",
+  "iucn": "LC",
+  "range": "",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Red-breasted pygmy parrot",
+  "wiki": "Red-breasted pygmy parrot",
+  "scientific": "M. bruijnii",
+  "iucn": "LC",
+  "range": "New Guinea Highlands, New Britain, New Ireland, Bougainville Island, Kolombangara Island, Guadalcanal, West Papua, and Maruku",
+  "family": "Psittaculidae",
+  "subfamily": "Psittaculinae"
+ },
+ {
+  "en": "Greater vasa parrot",
+  "wiki": "Greater vasa parrot",
+  "scientific": "C. vasa",
+  "iucn": "LC",
+  "range": "The coasts of Madagascar and Comoros (excluding Mayotte)",
+  "family": "Psittrichasiidae",
+  "subfamily": "Coracopsinae"
+ },
+ {
+  "en": "Lesser vasa parrot",
+  "wiki": "Lesser vasa parrot",
+  "scientific": "C. nigra",
+  "iucn": "LC",
+  "range": "Madagascar",
+  "family": "Psittrichasiidae",
+  "subfamily": "Coracopsinae"
+ },
+ {
+  "en": "Seychelles black parrot",
+  "wiki": "Seychelles black parrot",
+  "scientific": "C. barklyi",
+  "iucn": "VU",
+  "range": "Praslin and possibly Curieuse Island",
+  "family": "Psittrichasiidae",
+  "subfamily": "Coracopsinae"
+ },
+ {
+  "en": "Pesquet's parrot",
+  "wiki": "Pesquet's parrot",
+  "scientific": "P. fulgidus",
+  "iucn": "VU",
+  "range": "New Guinea Highlands",
+  "family": "Psittrichasiidae",
+  "subfamily": "Psittrichasinae"
+ }
+]

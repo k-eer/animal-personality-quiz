@@ -1,0 +1,695 @@
+{
+ "Beaver": {
+  "ru": "бобры",
+  "en": "beaver",
+  "country": "",
+  "ru_wiki": "Бобры",
+  "qid": "Q47542"
+ },
+ "Angora rabbit": {
+  "ru": "Ангорский кролик",
+  "en": "Angora rabbit",
+  "country": "Турция",
+  "ru_wiki": "Ангорский кролик",
+  "qid": "Q542500"
+ },
+ "American&nbsp;Fuzzy&nbsp;Lop": {
+  "ru": "",
+  "en": "American Fuzzy Lop",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q49690"
+ },
+ "Blue of Sint-Niklaas": {
+  "ru": "",
+  "en": "Blue of Sint-Niklaas",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q750085"
+ },
+ "American Sable": {
+  "ru": "",
+  "en": "American Sable",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q1894452"
+ },
+ "American rabbit": {
+  "ru": "",
+  "en": "American rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q4745525"
+ },
+ "Beveren rabbit": {
+  "ru": "",
+  "en": "Beveren",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q2004574"
+ },
+ "Argente rabbit": {
+  "ru": "",
+  "en": "Argente rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q1477501"
+ },
+ "Bauscat rabbit": {
+  "ru": "",
+  "en": "Bauscat rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q4873590"
+ },
+ "Baladi White (rabbit)": {
+  "ru": "",
+  "en": "Baladi rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q4849777"
+ },
+ "Alaska rabbit": {
+  "ru": "Аляска",
+  "en": "Alaska rabbit",
+  "country": "",
+  "ru_wiki": "Аляска (порода кроликов)",
+  "qid": "Q1595990"
+ },
+ "Altex rabbit": {
+  "ru": "",
+  "en": "Altex rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q21500108"
+ },
+ "Blanc de Bouscat": {
+  "ru": "",
+  "en": "Blanc de Bouscat",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q3122854"
+ },
+ "Beige rabbit": {
+  "ru": "",
+  "en": "Beige rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q4881064"
+ },
+ "Blanc de Hotot": {
+  "ru": "",
+  "en": "Blanc de Hotot",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q1568897"
+ },
+ "Blanc de Termonde": {
+  "ru": "",
+  "en": "Blanc de Termonde",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q4924746"
+ },
+ "Blanc de Popielno": {
+  "ru": "",
+  "en": "Blanc de Popielno",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q4924747"
+ },
+ "Blue of Ham": {
+  "ru": "",
+  "en": "Blue of Ham",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q2249468"
+ },
+ "Armenian Marder": {
+  "ru": "",
+  "en": "Armenian Marder",
+  "country": "Армения",
+  "ru_wiki": "",
+  "qid": "Q85743004"
+ },
+ "Big Silver Marten rabbit": {
+  "ru": "",
+  "en": "list of rabbit breeds not recognized by the American Rabbit Breeders Association or the British Rabbit Council",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q105605285"
+ },
+ "Blue Imperial rabbit": {
+  "ru": "",
+  "en": "Blue Imperial rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q125759054"
+ },
+ "Chinchilla": {
+  "ru": "шиншиллы",
+  "en": "Chinchilla",
+  "country": "",
+  "ru_wiki": "Шиншиллы",
+  "qid": "Q192930"
+ },
+ "Criollo": {
+  "ru": "",
+  "en": "Criollo",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q415527"
+ },
+ "Dwarf rabbit": {
+  "ru": "Карликовый кролик",
+  "en": "dwarf rabbit",
+  "country": "Великобритания",
+  "ru_wiki": "Карликовый кролик",
+  "qid": "Q244190"
+ },
+ "Californian rabbit": {
+  "ru": "Калифорнийский кролик",
+  "en": "Californian rabbit",
+  "country": "",
+  "ru_wiki": "Калифорнийская (порода кроликов)",
+  "qid": "Q1405086"
+ },
+ "Dutch rabbit": {
+  "ru": "",
+  "en": "Dutch rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q1624960"
+ },
+ "Chinchilla rabbit": {
+  "ru": "",
+  "en": "Chinchilla rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q656299"
+ },
+ "Enderby Island rabbit": {
+  "ru": "",
+  "en": "Enderby Island Rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q5376062"
+ },
+ "Checkered Giant rabbit": {
+  "ru": "",
+  "en": "Checkered Giant",
+  "country": "Франция",
+  "ru_wiki": "",
+  "qid": "Q3504840"
+ },
+ "Cinnamon rabbit": {
+  "ru": "",
+  "en": "Cinnamon rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q5121053"
+ },
+ "Czech Red rabbit": {
+  "ru": "",
+  "en": "Czech Red",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q1571166"
+ },
+ "Bourbonnais Grey rabbit": {
+  "ru": "",
+  "en": "Bourbonnais Grey",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q4950123"
+ },
+ "Deilenaar": {
+  "ru": "",
+  "en": "Deilenaar",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q1183211"
+ },
+ "Caldes rabbit": {
+  "ru": "",
+  "en": "Caldes rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q5019079"
+ },
+ "Brown Chestnut of Lorraine": {
+  "ru": "",
+  "en": "Brown Chestnut of Lorraine",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q1698944"
+ },
+ "Chaudry rabbit": {
+  "ru": "",
+  "en": "Chaudry rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q5088125"
+ },
+ "British Giant rabbit": {
+  "ru": "",
+  "en": "British Giant rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q4970013"
+ },
+ "Cashmere Lop": {
+  "ru": "",
+  "en": "Cashmere Lop",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q5048766"
+ },
+ "Continental Giant rabbit": {
+  "ru": "",
+  "en": "Continental Giant rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q5165281"
+ },
+ "Brazilian domestic rabbit": {
+  "ru": "",
+  "en": "Brazilian domestic rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q4958812"
+ },
+ "Carmagnola Grey": {
+  "ru": "",
+  "en": "Carmagnola Grey",
+  "country": "Италия",
+  "ru_wiki": "",
+  "qid": "Q3686987"
+ },
+ "Dwarf Hotot": {
+  "ru": "",
+  "en": "Dwarf Hotot",
+  "country": "Франция",
+  "ru_wiki": "",
+  "qid": "Q16967612"
+ },
+ "Czech Checkered rabbit": {
+  "ru": "",
+  "en": "list of rabbit breeds not recognized by the American Rabbit Breeders Association or the British Rabbit Council",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q105605285"
+ },
+ "Dalmatian (rabbit)": {
+  "ru": "",
+  "en": "Dalmatian",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q105555677"
+ },
+ "French Angora": {
+  "ru": "Ангорский кролик",
+  "en": "Angora rabbit",
+  "country": "Турция",
+  "ru_wiki": "Ангорский кролик",
+  "qid": "Q542500"
+ },
+ "Flemish Giant rabbit": {
+  "ru": "Фландр",
+  "en": "Flemish Giant",
+  "country": "",
+  "ru_wiki": "Фландр",
+  "qid": "Q1956184"
+ },
+ "French Lop": {
+  "ru": "",
+  "en": "French Lop",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q3048912"
+ },
+ "English Spot": {
+  "ru": "Бабочка",
+  "en": "English Spot",
+  "country": "Англия",
+  "ru_wiki": "Бабочка (порода кроликов)",
+  "qid": "Q656138"
+ },
+ "English Lop": {
+  "ru": "",
+  "en": "English Lop",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q11693283"
+ },
+ "Havana rabbit": {
+  "ru": "Гаванна",
+  "en": "Havana",
+  "country": "",
+  "ru_wiki": "Гавана (порода кроликов)",
+  "qid": "Q1591452"
+ },
+ "Harlequin rabbit": {
+  "ru": "",
+  "en": "Harlequin rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q1683199"
+ },
+ "Fauve de Bourgogne": {
+  "ru": "",
+  "en": "Fauve de Bourgogne",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q1016086"
+ },
+ "Fee de Marbourg": {
+  "ru": "",
+  "en": "Fee de Marbourg",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q913751"
+ },
+ "Hulstlander": {
+  "ru": "",
+  "en": "Hulstlander",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q16875404"
+ },
+ "German Lop": {
+  "ru": "",
+  "en": "German Lop",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q5551142"
+ },
+ "Golden Glavcot": {
+  "ru": "",
+  "en": "Golden Glavcot",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q5579487"
+ },
+ "Himalayan rabbit": {
+  "ru": "",
+  "en": "Himalayan rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q15079569"
+ },
+ "Florida White Rabbit": {
+  "ru": "",
+  "en": "Florida White",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q5461698"
+ },
+ "Gabali rabbit": {
+  "ru": "",
+  "en": "Gabali rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q5515253"
+ },
+ "Gotland rabbit": {
+  "ru": "",
+  "en": "Gotland rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q1538853"
+ },
+ "Gouda rabbit": {
+  "ru": "",
+  "en": "list of rabbit breeds not recognized by the American Rabbit Breeders Association or the British Rabbit Council",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q105605285"
+ },
+ "Netherland Dwarf": {
+  "ru": "Нидерландский карликовый кролик",
+  "en": "Dutch dwarf Rabbit",
+  "country": "Нидерланды",
+  "ru_wiki": "Нидерландский карликовый кролик",
+  "qid": "Q9677"
+ },
+ "Jersey Wooly": {
+  "ru": "",
+  "en": "Jersey Wooly",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q6184979"
+ },
+ "Mini Rex": {
+  "ru": "",
+  "en": "Mini Rex",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q6865077"
+ },
+ "Lop rabbit": {
+  "ru": "",
+  "en": "Lop rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q389915"
+ },
+ "Lionhead rabbit": {
+  "ru": "",
+  "en": "Lionhead rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q496257"
+ },
+ "Liptov Baldspotted Rabbit": {
+  "ru": "",
+  "en": "Liptov Baldspotted Rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q3502631"
+ },
+ "New Zealand rabbit": {
+  "ru": "",
+  "en": "New Zealand rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q116659036"
+ },
+ "Miniature Lop": {
+  "ru": "",
+  "en": "Miniature Lop",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q1099258"
+ },
+ "Miniature Lion Lop": {
+  "ru": "",
+  "en": "Mini Lion Lop",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q6865048"
+ },
+ "Meissner Lop": {
+  "ru": "",
+  "en": "Meissner Lop",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q6810341"
+ },
+ "Lilac rabbit": {
+  "ru": "",
+  "en": "Lilac rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q6547521"
+ },
+ "Mellerud rabbit": {
+  "ru": "",
+  "en": "Mellerud rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q17145717"
+ },
+ "Japanese White": {
+  "ru": "",
+  "en": "list of rabbit breeds not recognized by the American Rabbit Breeders Association or the British Rabbit Council",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q105605285"
+ },
+ "Rouennais": {
+  "ru": "Руан",
+  "en": "Rouen",
+  "country": "",
+  "ru_wiki": "Руан",
+  "qid": "Q30974"
+ },
+ "Patagonian": {
+  "ru": "Патагония",
+  "en": "Patagonia",
+  "country": "",
+  "ru_wiki": "Патагония",
+  "qid": "Q1507"
+ },
+ "Sitka": {
+  "ru": "Ситка",
+  "en": "Sitka",
+  "country": "",
+  "ru_wiki": "Ситка",
+  "qid": "Q79804"
+ },
+ "Petite Brabancon": {
+  "ru": "Малые бельгийские собаки",
+  "en": "Griffon Bruxellois",
+  "country": "Бельгия",
+  "ru_wiki": "Малые бельгийские собаки",
+  "qid": "Q38889"
+ },
+ "Polish rabbit": {
+  "ru": "Гермелин",
+  "en": "Polish rabbit",
+  "country": "",
+  "ru_wiki": "Гермелин (порода кроликов)",
+  "qid": "Q1613509"
+ },
+ "Rex rabbit": {
+  "ru": "Рекс",
+  "en": "Rex rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q1971061"
+ },
+ "Silver Marten rabbit": {
+  "ru": "",
+  "en": "Silver Marten",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q7516190"
+ },
+ "Silver Fox rabbit": {
+  "ru": "",
+  "en": "Silver Fox rabbit",
+  "country": "США",
+  "ru_wiki": "",
+  "qid": "Q7516035"
+ },
+ "Rhinelander rabbit": {
+  "ru": "",
+  "en": "Rhinelander rabbit",
+  "country": "Германия",
+  "ru_wiki": "",
+  "qid": "Q1738657"
+ },
+ "Perlfee": {
+  "ru": "",
+  "en": "Perlfee",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q2071404"
+ },
+ "Palomino rabbit": {
+  "ru": "",
+  "en": "Palomino rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q25028503"
+ },
+ "Norwegian Silver Fox rabbit": {
+  "ru": "",
+  "en": "list of rabbit breeds not recognized by the American Rabbit Breeders Association or the British Rabbit Council",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q105605285"
+ },
+ "Silver rabbit": {
+  "ru": "",
+  "en": "Silver rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q115805338"
+ },
+ "Sachsengold": {
+  "ru": "",
+  "en": "Sachsengold",
+  "country": "Германия",
+  "ru_wiki": "",
+  "qid": "Q2210611"
+ },
+ "Swan": {
+  "ru": "лебеди",
+  "en": "Cygnus",
+  "country": "",
+  "ru_wiki": "Лебеди",
+  "qid": "Q29564928"
+ },
+ "Tax-Xiber": {
+  "ru": "Породы кроликов",
+  "en": "list of rabbit breeds",
+  "country": "",
+  "ru_wiki": "Породы кроликов",
+  "qid": "Q2197086"
+ },
+ "Tri Coloured Dutch": {
+  "ru": "",
+  "en": "Tri Coloured Dutch",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q7839836"
+ },
+ "Thrianta": {
+  "ru": "",
+  "en": "Thrianta",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q7798119"
+ },
+ "Tan rabbit": {
+  "ru": "",
+  "en": "Tan rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q1477814"
+ },
+ "Zika rabbit": {
+  "ru": "",
+  "en": "Zika rabbit",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q23011549"
+ },
+ "Velveteen Lop": {
+  "ru": "",
+  "en": "Velveteen Lop",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q65075510"
+ },
+ "Thuringer (rabbit)": {
+  "ru": "",
+  "en": "Thuringer",
+  "country": "Германия",
+  "ru_wiki": "",
+  "qid": "Q655850"
+ },
+ "St. Nicholas Blue rabbit": {
+  "ru": "",
+  "en": "list of rabbit breeds not recognized by the American Rabbit Breeders Association or the British Rabbit Council",
+  "country": "",
+  "ru_wiki": "",
+  "qid": "Q105605285"
+ },
+ "Swiss Fox (rabbit)": {
+  "ru": "",
+  "en": "Swiss Fox",
+  "country": "Швейцария",
+  "ru_wiki": "",
+  "qid": "Q2483214"
+ },
+ "Vienna rabbit": {
+  "ru": "",
+  "en": "Vienna rabbit",
+  "country": "Австрия",
+  "ru_wiki": "",
+  "qid": "Q121781730"
+ }
+}
