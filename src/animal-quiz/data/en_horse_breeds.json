@@ -1,0 +1,3277 @@
+[
+ {
+  "en": "Abaga",
+  "wiki": "Abaga horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Abyssinian",
+  "wiki": "Abyssinian (horse breed)",
+  "kind": "riding"
+ },
+ {
+  "en": "Adaev",
+  "wiki": "Adaev (horse)",
+  "kind": "riding"
+ },
+ {
+  "en": "Aegidienberger",
+  "wiki": "Aegidienberger",
+  "kind": "riding"
+ },
+ {
+  "en": "Akhal-Teke",
+  "wiki": "Akhal-Teke",
+  "kind": "riding"
+ },
+ {
+  "en": "Albanian",
+  "wiki": "Albanian horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Altai",
+  "wiki": "Altai horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Alter Real",
+  "wiki": "Alter Real",
+  "kind": "riding"
+ },
+ {
+  "en": "Altwürttemberger",
+  "wiki": "Altwürttemberger",
+  "kind": "riding"
+ },
+ {
+  "en": "American Bashkir Curly",
+  "wiki": "American Bashkir Curly",
+  "kind": "riding"
+ },
+ {
+  "en": "American Belgian Draft",
+  "wiki": "American Belgian Draft",
+  "kind": "riding"
+ },
+ {
+  "en": "American Cream Draft",
+  "wiki": "American Cream Draft",
+  "kind": "riding"
+ },
+ {
+  "en": "American Indian Horse",
+  "wiki": "American Indian Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "American Paint Horse",
+  "wiki": "American Paint Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "American Quarter Horse",
+  "wiki": "American Quarter Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "American Saddlebred",
+  "wiki": "American Saddlebred",
+  "kind": "riding"
+ },
+ {
+  "en": "American Warmblood",
+  "wiki": "American Warmblood",
+  "kind": "riding"
+ },
+ {
+  "en": "Andalusian",
+  "wiki": "Andalusian horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Andravida",
+  "wiki": "Andravida horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Anglo-Arabian",
+  "wiki": "Anglo-Arabian",
+  "kind": "riding"
+ },
+ {
+  "en": "Anglo-Kabarda",
+  "wiki": "Anglo-Kabarda",
+  "kind": "riding"
+ },
+ {
+  "en": "Appaloosa",
+  "wiki": "Appaloosa",
+  "kind": "riding"
+ },
+ {
+  "en": "Arabian",
+  "wiki": "Arabian horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Ardennais",
+  "wiki": "Ardennais",
+  "kind": "riding"
+ },
+ {
+  "en": "Arenberg-Nordkirchen",
+  "wiki": "Arenberg-Nordkirchen",
+  "kind": "riding"
+ },
+ {
+  "en": "Asturcón",
+  "wiki": "Asturcón",
+  "kind": "riding"
+ },
+ {
+  "en": "Australian Draught",
+  "wiki": "Australian Draught",
+  "kind": "riding"
+ },
+ {
+  "en": "Australian Stock Horse",
+  "wiki": "Australian Stock Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Austrian Warmblood",
+  "wiki": "Austrian Warmblood",
+  "kind": "riding"
+ },
+ {
+  "en": "Auvergne",
+  "wiki": "Auvergne horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Auxois",
+  "wiki": "Auxois",
+  "kind": "riding"
+ },
+ {
+  "en": "Axios",
+  "wiki": "Axios horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Azerbaijan",
+  "wiki": "Azerbaijan horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Azteca",
+  "wiki": "Azteca horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Baise horse",
+  "wiki": "Baise horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Bale",
+  "wiki": "Ethiopian horses",
+  "kind": "riding"
+ },
+ {
+  "en": "Balearic horse",
+  "wiki": "Balearic horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Balikun horse",
+  "wiki": "Balikun horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Baluchi horse",
+  "wiki": "Baluchi horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Banker horse",
+  "wiki": "Banker horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Barb horse",
+  "wiki": "Barb horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Bardigiano",
+  "wiki": "Bardigiano",
+  "kind": "riding"
+ },
+ {
+  "en": "Bashkir horse",
+  "wiki": "Bashkir horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Basque Mountain Horse",
+  "wiki": "Basque Mountain Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Bavarian Warmblood",
+  "wiki": "Bavarian Warmblood",
+  "kind": "riding"
+ },
+ {
+  "en": "Belgian Draught",
+  "wiki": "Belgian Draught",
+  "kind": "riding"
+ },
+ {
+  "en": "Belgian Sport Horse",
+  "wiki": "Belgian Sport Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Belgian Trotter",
+  "wiki": "Belgian Trotter",
+  "kind": "riding"
+ },
+ {
+  "en": "Belgian Warmblood",
+  "wiki": "Belgian Warmblood",
+  "kind": "riding"
+ },
+ {
+  "en": "Bhutia Horse",
+  "wiki": "Bhutia Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Black Forest Horse",
+  "wiki": "Black Forest Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Blazer horse",
+  "wiki": "Blazer horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Boerperd",
+  "wiki": "Boerperd",
+  "kind": "riding"
+ },
+ {
+  "en": "Borana",
+  "wiki": "Ethiopian horses",
+  "kind": "riding"
+ },
+ {
+  "en": "Bosnian Mountain Horse",
+  "wiki": "Bosnian Mountain Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Boulonnais horse",
+  "wiki": "Boulonnais horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Brandenburger",
+  "wiki": "Brandenburger",
+  "kind": "riding"
+ },
+ {
+  "en": "Brazilian Sport Horse",
+  "wiki": "Brazilian Sport Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Breton horse",
+  "wiki": "Breton horse",
+  "kind": "riding"
+ },
+ {
+  "en": "British Warmblood",
+  "wiki": "British Warmblood",
+  "kind": "riding"
+ },
+ {
+  "en": "Brumby",
+  "wiki": "Brumby",
+  "kind": "riding"
+ },
+ {
+  "en": "Budyonny horse",
+  "wiki": "Budyonny horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Burguete horse",
+  "wiki": "Burguete horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Burmese Horse",
+  "wiki": "Burmese Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Byelorussian Harness Horse",
+  "wiki": "Byelorussian Harness Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Calabrese horse",
+  "wiki": "Calabrese horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Camargue horse",
+  "wiki": "Camargue horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Camarillo White Horse",
+  "wiki": "Camarillo White Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Campeiro",
+  "wiki": "Campeiro",
+  "kind": "riding"
+ },
+ {
+  "en": "Campolina",
+  "wiki": "Campolina",
+  "kind": "riding"
+ },
+ {
+  "en": "Canadian horse",
+  "wiki": "Canadian horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Canadian Pacer",
+  "wiki": "Canadian Pacer",
+  "kind": "riding"
+ },
+ {
+  "en": "Carolina Marsh Tacky",
+  "wiki": "Carolina Marsh Tacky",
+  "kind": "riding"
+ },
+ {
+  "en": "Carthusian Spanish horse",
+  "wiki": "Carthusian Spanish horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Caspian horse",
+  "wiki": "Caspian horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Castillonnais",
+  "wiki": "Castillonnais",
+  "kind": "riding"
+ },
+ {
+  "en": "Catria horse",
+  "wiki": "Catria horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Cavallo Romano della Maremma Laziale",
+  "wiki": "Cavallo Romano della Maremma Laziale",
+  "kind": "riding"
+ },
+ {
+  "en": "Cerbat Mustang",
+  "wiki": "Cerbat Mustang",
+  "kind": "riding"
+ },
+ {
+  "en": "Chaidamu horse",
+  "wiki": "Chaidamu horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Chakouyi",
+  "wiki": "Chakouyi",
+  "kind": "riding"
+ },
+ {
+  "en": "Chernomor horse",
+  "wiki": "Chernomor horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Chilean horse",
+  "wiki": "Chilean horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Chinese Mongolian horse",
+  "wiki": "Chinese Mongolian horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Choctaw horse",
+  "wiki": "Choctaw horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Cleveland Bay",
+  "wiki": "Cleveland Bay",
+  "kind": "riding"
+ },
+ {
+  "en": "Clydesdale horse",
+  "wiki": "Clydesdale horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Colorado Ranger",
+  "wiki": "Colorado Ranger",
+  "kind": "riding"
+ },
+ {
+  "en": "Coldblood trotter",
+  "wiki": "Coldblood trotter",
+  "kind": "riding"
+ },
+ {
+  "en": "Comtois horse",
+  "wiki": "Comtois horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Corsican horse",
+  "wiki": "Corsican horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Costa Rican Saddle Horse",
+  "wiki": "Costa Rican Saddle Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Criollo horse",
+  "wiki": "Criollo horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Croatian Coldblood",
+  "wiki": "Croatian Coldblood",
+  "kind": "riding"
+ },
+ {
+  "en": "Cuban Criollo",
+  "wiki": "Cuban Criollo",
+  "kind": "riding"
+ },
+ {
+  "en": "Cumberland Island horse",
+  "wiki": "Cumberland Island horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Czech Warmblood",
+  "wiki": "Czech Warmblood",
+  "kind": "riding"
+ },
+ {
+  "en": "Danish Warmblood",
+  "wiki": "Danish Warmblood",
+  "kind": "riding"
+ },
+ {
+  "en": "Danube Delta horse",
+  "wiki": "Danube Delta horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Dareshuri",
+  "wiki": "Dareshuri",
+  "kind": "riding"
+ },
+ {
+  "en": "Datong horse",
+  "wiki": "Datong horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Dølehest",
+  "wiki": "Dølehest",
+  "kind": "riding"
+ },
+ {
+  "en": "Dongola horse",
+  "wiki": "Dongola horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Dutch Harness Horse",
+  "wiki": "Dutch Harness Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Dutch Draft",
+  "wiki": "Dutch Draft",
+  "kind": "riding"
+ },
+ {
+  "en": "Dutch Warmblood",
+  "wiki": "Dutch Warmblood",
+  "kind": "riding"
+ },
+ {
+  "en": "East Bulgarian",
+  "wiki": "East Bulgarian",
+  "kind": "riding"
+ },
+ {
+  "en": "Estonian Draft",
+  "wiki": "Estonian Draft",
+  "kind": "riding"
+ },
+ {
+  "en": "Estonian Native",
+  "wiki": "Estonian Native",
+  "kind": "riding"
+ },
+ {
+  "en": "Ethiopian horses",
+  "wiki": "Ethiopian horses",
+  "kind": "riding"
+ },
+ {
+  "en": "Falabella",
+  "wiki": "Falabella",
+  "kind": "riding"
+ },
+ {
+  "en": "Finnhorse",
+  "wiki": "Finnhorse",
+  "kind": "riding"
+ },
+ {
+  "en": "Flemish Horse",
+  "wiki": "Flemish Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Fleuve",
+  "wiki": "Fleuve",
+  "kind": "riding"
+ },
+ {
+  "en": "Fjord horse",
+  "wiki": "Fjord horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Florida Cracker Horse",
+  "wiki": "Florida Cracker Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Foutanké",
+  "wiki": "Foutanké",
+  "kind": "riding"
+ },
+ {
+  "en": "Frederiksborger",
+  "wiki": "Frederiksborger",
+  "kind": "riding"
+ },
+ {
+  "en": "Freiberger",
+  "wiki": "Freiberger",
+  "kind": "riding"
+ },
+ {
+  "en": "French Trotter",
+  "wiki": "French Trotter",
+  "kind": "riding"
+ },
+ {
+  "en": "Friesian",
+  "wiki": "Friesian horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Furioso-North Star",
+  "wiki": "Furioso-North Star",
+  "kind": "riding"
+ },
+ {
+  "en": "Galiceno",
+  "wiki": "Galiceno",
+  "kind": "riding"
+ },
+ {
+  "en": "Gelderland horse",
+  "wiki": "Gelderland horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Giara Horse",
+  "wiki": "Giara Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Gidran",
+  "wiki": "Gidran",
+  "kind": "riding"
+ },
+ {
+  "en": "Groningen Horse",
+  "wiki": "Groningen Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Gypsy Vanner",
+  "wiki": "Gypsy Vanner",
+  "kind": "riding"
+ },
+ {
+  "en": "Hackney horse",
+  "wiki": "Hackney horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Haflinger",
+  "wiki": "Haflinger",
+  "kind": "riding"
+ },
+ {
+  "en": "Hanoverian horse",
+  "wiki": "Hanoverian horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Heck horse",
+  "wiki": "Heck horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Heihe horse",
+  "wiki": "Heihe horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Henson horse",
+  "wiki": "Henson horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Hequ horse",
+  "wiki": "Hequ horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Hessen horse",
+  "wiki": "Hessen horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Hirzai",
+  "wiki": "Hirzai",
+  "kind": "riding"
+ },
+ {
+  "en": "Hispano-Bretón",
+  "wiki": "Hispano-Bretón",
+  "kind": "riding"
+ },
+ {
+  "en": "Hispano-Árabe",
+  "wiki": "Hispano-Árabe",
+  "kind": "riding"
+ },
+ {
+  "en": "Holsteiner",
+  "wiki": "Holsteiner",
+  "kind": "riding"
+ },
+ {
+  "en": "Horro",
+  "wiki": "Ethiopian horses",
+  "kind": "riding"
+ },
+ {
+  "en": "Hungarian Warmblood",
+  "wiki": "Hungarian Warmblood",
+  "kind": "riding"
+ },
+ {
+  "en": "Icelandic horse",
+  "wiki": "Icelandic horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Indian Country-bred",
+  "wiki": "Indian Country-bred",
+  "kind": "riding"
+ },
+ {
+  "en": "Iomud",
+  "wiki": "Iomud",
+  "kind": "riding"
+ },
+ {
+  "en": "Irish Draught",
+  "wiki": "Irish Draught",
+  "kind": "riding"
+ },
+ {
+  "en": "Irish Sport Horse",
+  "wiki": "Irish Sport Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Italian Heavy Draft",
+  "wiki": "Italian Heavy Draft",
+  "kind": "riding"
+ },
+ {
+  "en": "Italian Trotter",
+  "wiki": "Italian Trotter",
+  "kind": "riding"
+ },
+ {
+  "en": "Jaca Navarra",
+  "wiki": "Jaca Navarra",
+  "kind": "riding"
+ },
+ {
+  "en": "Jeju horse",
+  "wiki": "Jeju horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Jutland horse",
+  "wiki": "Jutland horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Kabarda horse",
+  "wiki": "Kabarda horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Kafa",
+  "wiki": "Ethiopian horses",
+  "kind": "riding"
+ },
+ {
+  "en": "Kaimanawa horses",
+  "wiki": "Kaimanawa horses",
+  "kind": "riding"
+ },
+ {
+  "en": "Kalmyk horse",
+  "wiki": "Kalmyk horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Karabair",
+  "wiki": "Karabair",
+  "kind": "riding"
+ },
+ {
+  "en": "Karabakh horse",
+  "wiki": "Karabakh horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Karachai horse",
+  "wiki": "Karachai horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Kathiawari horse",
+  "wiki": "Kathiawari horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Kazakh Horse",
+  "wiki": "Kazakh Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Kentucky Mountain Saddle Horse",
+  "wiki": "Kentucky Mountain Saddle Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Kiger Mustang",
+  "wiki": "Kiger Mustang",
+  "kind": "riding"
+ },
+ {
+  "en": "Kinsky horse",
+  "wiki": "Kinsky horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Konik",
+  "wiki": "Konik",
+  "kind": "riding"
+ },
+ {
+  "en": "Kyrgyz Horse",
+  "wiki": "Kyrgyz Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Kisber Felver",
+  "wiki": "Kisber Felver",
+  "kind": "riding"
+ },
+ {
+  "en": "Kiso Horse",
+  "wiki": "Kiso Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Kladruber",
+  "wiki": "Kladruber",
+  "kind": "riding"
+ },
+ {
+  "en": "Knabstrupper",
+  "wiki": "Knabstrupper",
+  "kind": "riding"
+ },
+ {
+  "en": "Kundudo horse",
+  "wiki": "Kundudo horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Kurdish horse",
+  "wiki": "Kurdish horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Kustanair",
+  "wiki": "Kustanair",
+  "kind": "riding"
+ },
+ {
+  "en": "Latvian horse",
+  "wiki": "Latvian horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Lipizzan",
+  "wiki": "Lipizzan",
+  "kind": "riding"
+ },
+ {
+  "en": "Lithuanian Heavy Draught",
+  "wiki": "Lithuanian Heavy Draught",
+  "kind": "riding"
+ },
+ {
+  "en": "Ljutomer Trotter",
+  "wiki": "Ljutomer Trotter",
+  "kind": "riding"
+ },
+ {
+  "en": "Lokai",
+  "wiki": "Lokai",
+  "kind": "riding"
+ },
+ {
+  "en": "Losino horse",
+  "wiki": "Losino horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Lusitano",
+  "wiki": "Lusitano",
+  "kind": "riding"
+ },
+ {
+  "en": "Luxembourg Warmblood",
+  "wiki": "Luxembourg Warmblood",
+  "kind": "riding"
+ },
+ {
+  "en": "M'Bayar",
+  "wiki": "M'Bayar",
+  "kind": "riding"
+ },
+ {
+  "en": "M'Par",
+  "wiki": "M'Par",
+  "kind": "riding"
+ },
+ {
+  "en": "Malopolski",
+  "wiki": "Malopolski",
+  "kind": "riding"
+ },
+ {
+  "en": "Mallorquín",
+  "wiki": "Mallorquín",
+  "kind": "riding"
+ },
+ {
+  "en": "Mangalarga",
+  "wiki": "Mangalarga",
+  "kind": "riding"
+ },
+ {
+  "en": "Mangalarga Marchador",
+  "wiki": "Mangalarga Marchador",
+  "kind": "riding"
+ },
+ {
+  "en": "Maremmano",
+  "wiki": "Maremmano",
+  "kind": "riding"
+ },
+ {
+  "en": "Marismeño",
+  "wiki": "Marismeño",
+  "kind": "riding"
+ },
+ {
+  "en": "Marwari horse",
+  "wiki": "Marwari horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Mecklenburger",
+  "wiki": "Mecklenburger",
+  "kind": "riding"
+ },
+ {
+  "en": "Međimurje horse",
+  "wiki": "Međimurje horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Menorquín horse",
+  "wiki": "Menorquín horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Mérens horse",
+  "wiki": "Mérens horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Messara horse",
+  "wiki": "Messara horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Miquelon horse",
+  "wiki": "Miquelon horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Miniature horse",
+  "wiki": "Miniature horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Misaki horse",
+  "wiki": "Misaki horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Missouri Fox Trotter",
+  "wiki": "Missouri Fox Trotter",
+  "kind": "riding"
+ },
+ {
+  "en": "Monchino",
+  "wiki": "Monchino",
+  "kind": "riding"
+ },
+ {
+  "en": "Mongolian Horse",
+  "wiki": "Mongolian Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Monterufolino",
+  "wiki": "Monterufolino",
+  "kind": "riding"
+ },
+ {
+  "en": "Morab",
+  "wiki": "Morab",
+  "kind": "riding"
+ },
+ {
+  "en": "Morgan horse",
+  "wiki": "Morgan horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Mountain Pleasure Horse",
+  "wiki": "Mountain Pleasure Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Moyle horse",
+  "wiki": "Moyle horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Murgese",
+  "wiki": "Murgese",
+  "kind": "riding"
+ },
+ {
+  "en": "Mustang",
+  "wiki": "Mustang",
+  "kind": "riding"
+ },
+ {
+  "en": "Namib Desert Horse",
+  "wiki": "Namib Desert Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Nangchen horse",
+  "wiki": "Nangchen horse",
+  "kind": "riding"
+ },
+ {
+  "en": "National Show Horse",
+  "wiki": "National Show Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "New Altai",
+  "wiki": "New Altai",
+  "kind": "riding"
+ },
+ {
+  "en": "Nez Perce Horse",
+  "wiki": "Nez Perce Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Nivernais horse",
+  "wiki": "Nivernais horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Nokota horse",
+  "wiki": "Nokota horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Noma horse",
+  "wiki": "Noma horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Nonius horse",
+  "wiki": "Nonius horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Nooitgedachter",
+  "wiki": "Nooitgedachter",
+  "kind": "riding"
+ },
+ {
+  "en": "Nordlandshest/ Lyngshest",
+  "wiki": "Nordlandshest/ Lyngshest",
+  "kind": "riding"
+ },
+ {
+  "en": "Noriker horse",
+  "wiki": "Noriker horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Norman Cob",
+  "wiki": "Norman Cob",
+  "kind": "riding"
+ },
+ {
+  "en": "North American Single-footing Horse",
+  "wiki": "North American Single-footing Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "North Swedish horse",
+  "wiki": "North Swedish horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Novoolexandrian Draught",
+  "wiki": "Novoolexandrian Draught",
+  "kind": "riding"
+ },
+ {
+  "en": "Novokirghiz",
+  "wiki": "Novokirghiz",
+  "kind": "riding"
+ },
+ {
+  "en": "Oberlander Horse",
+  "wiki": "Oberlander Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Ogaden",
+  "wiki": "Ethiopian horses",
+  "kind": "riding"
+ },
+ {
+  "en": "Oldenburger",
+  "wiki": "Oldenburger",
+  "kind": "riding"
+ },
+ {
+  "en": "Orlov Trotter",
+  "wiki": "Orlov Trotter",
+  "kind": "riding"
+ },
+ {
+  "en": "Ostfriesen and Alt-Oldenburger",
+  "wiki": "Ostfriesen and Alt-Oldenburger",
+  "kind": "riding"
+ },
+ {
+  "en": "Pampa horse",
+  "wiki": "Pampa horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Paso Fino",
+  "wiki": "Paso Fino",
+  "kind": "riding"
+ },
+ {
+  "en": "Pentro horse",
+  "wiki": "Pentro horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Percheron",
+  "wiki": "Percheron",
+  "kind": "riding"
+ },
+ {
+  "en": "Persano horse",
+  "wiki": "Persano horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Peruvian Paso",
+  "wiki": "Peruvian Paso",
+  "kind": "riding"
+ },
+ {
+  "en": "Pfalz-ardenner",
+  "wiki": "Pfalz-ardenner",
+  "kind": "riding"
+ },
+ {
+  "en": "Pintabian",
+  "wiki": "Pintabian",
+  "kind": "riding"
+ },
+ {
+  "en": "Pleven horse",
+  "wiki": "Pleven horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Poitevin horse",
+  "wiki": "Poitevin horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Posavac",
+  "wiki": "Posavac",
+  "kind": "riding"
+ },
+ {
+  "en": "Pottok",
+  "wiki": "Pottok",
+  "kind": "riding"
+ },
+ {
+  "en": "Priob",
+  "wiki": "Priob",
+  "kind": "riding"
+ },
+ {
+  "en": "Pryor Mountain Mustang",
+  "wiki": "Pryor Mountain Mustang",
+  "kind": "riding"
+ },
+ {
+  "en": "Przewalski's horse",
+  "wiki": "Przewalski's horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Purosangue Orientale",
+  "wiki": "Purosangue Orientale",
+  "kind": "riding"
+ },
+ {
+  "en": "Qatgani",
+  "wiki": "Qatgani",
+  "kind": "riding"
+ },
+ {
+  "en": "Quarab",
+  "wiki": "Quarab",
+  "kind": "riding"
+ },
+ {
+  "en": "Racking horse",
+  "wiki": "Racking horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Retuerta horse",
+  "wiki": "Retuerta horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Rhenish German Coldblood",
+  "wiki": "Rhenish German Coldblood",
+  "kind": "riding"
+ },
+ {
+  "en": "Rhinelander horse",
+  "wiki": "Rhinelander horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Riwoche horse",
+  "wiki": "Riwoche horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Rocky Mountain Horse",
+  "wiki": "Rocky Mountain Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Romanian Sporthorse",
+  "wiki": "Romanian Sporthorse",
+  "kind": "riding"
+ },
+ {
+  "en": "Russian Don",
+  "wiki": "Russian Don",
+  "kind": "riding"
+ },
+ {
+  "en": "Russian Heavy Draft",
+  "wiki": "Russian Heavy Draft",
+  "kind": "riding"
+ },
+ {
+  "en": "Russian Trotter",
+  "wiki": "Russian Trotter",
+  "kind": "riding"
+ },
+ {
+  "en": "Salernitano",
+  "wiki": "Salernitano",
+  "kind": "riding"
+ },
+ {
+  "en": "Samolaco horse",
+  "wiki": "Samolaco horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Sanfratellano",
+  "wiki": "Sanfratellano",
+  "kind": "riding"
+ },
+ {
+  "en": "Santa Cruz Island horse",
+  "wiki": "Santa Cruz Island horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Sarcidano horse",
+  "wiki": "Sarcidano horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Sardinian Anglo-Arab",
+  "wiki": "Sardinian Anglo-Arab",
+  "kind": "riding"
+ },
+ {
+  "en": "Schleswig Coldblood",
+  "wiki": "Schleswig Coldblood",
+  "kind": "riding"
+ },
+ {
+  "en": "Selale",
+  "wiki": "Ethiopian horses",
+  "kind": "riding"
+ },
+ {
+  "en": "Sella Italiano",
+  "wiki": "Sella Italiano",
+  "kind": "riding"
+ },
+ {
+  "en": "Selle Français",
+  "wiki": "Selle Français",
+  "kind": "riding"
+ },
+ {
+  "en": "Senner",
+  "wiki": "Senner",
+  "kind": "riding"
+ },
+ {
+  "en": "Shagya Arabian",
+  "wiki": "Shagya Arabian",
+  "kind": "riding"
+ },
+ {
+  "en": "Shan Horse",
+  "wiki": "Shan Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Shire horse",
+  "wiki": "Shire horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Siciliano indigeno",
+  "wiki": "Siciliano indigeno",
+  "kind": "riding"
+ },
+ {
+  "en": "Silesian horse",
+  "wiki": "Silesian horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Sindhi horse",
+  "wiki": "Sindhi horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Slovenian Cold-blood",
+  "wiki": "Slovenian Cold-blood",
+  "kind": "riding"
+ },
+ {
+  "en": "Sorraia",
+  "wiki": "Sorraia",
+  "kind": "riding"
+ },
+ {
+  "en": "Sokolski horse",
+  "wiki": "Sokolski horse",
+  "kind": "riding"
+ },
+ {
+  "en": "South German Coldblood",
+  "wiki": "South German Coldblood",
+  "kind": "riding"
+ },
+ {
+  "en": "Soviet Heavy Draft",
+  "wiki": "Soviet Heavy Draft",
+  "kind": "riding"
+ },
+ {
+  "en": "Spanish Barb",
+  "wiki": "Spanish Barb",
+  "kind": "riding"
+ },
+ {
+  "en": "Spanish Jennet Horse",
+  "wiki": "Spanish Jennet Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Spanish Mustang",
+  "wiki": "Spanish Mustang",
+  "kind": "riding"
+ },
+ {
+  "en": "Spanish Trotter",
+  "wiki": "Spanish Trotter",
+  "kind": "riding"
+ },
+ {
+  "en": "Spiti Horse",
+  "wiki": "Spiti Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Spotted Saddle Horse",
+  "wiki": "Spotted Saddle Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Standardbred",
+  "wiki": "Standardbred",
+  "kind": "riding"
+ },
+ {
+  "en": "Sudanese Country-Bred",
+  "wiki": "Sudanese Country-Bred",
+  "kind": "riding"
+ },
+ {
+  "en": "Suffolk Punch",
+  "wiki": "Suffolk Punch",
+  "kind": "riding"
+ },
+ {
+  "en": "Swedish Ardennes",
+  "wiki": "Swedish Ardennes",
+  "kind": "riding"
+ },
+ {
+  "en": "Swedish Warmblood",
+  "wiki": "Swedish Warmblood",
+  "kind": "riding"
+ },
+ {
+  "en": "Swiss Warmblood",
+  "wiki": "Swiss Warmblood",
+  "kind": "riding"
+ },
+ {
+  "en": "Taishū horse",
+  "wiki": "Taishū horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Tawleed",
+  "wiki": "Tawleed",
+  "kind": "riding"
+ },
+ {
+  "en": "Tennessee Walking Horse",
+  "wiki": "Tennessee Walking Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Tersk horse",
+  "wiki": "Tersk horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Thoroughbred",
+  "wiki": "Thoroughbred",
+  "kind": "riding"
+ },
+ {
+  "en": "Tiger Horse",
+  "wiki": "Tiger Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Tokara horse",
+  "wiki": "Tokara horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Tolfetano",
+  "wiki": "Tolfetano",
+  "kind": "riding"
+ },
+ {
+  "en": "Tori horse",
+  "wiki": "Tori horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Trait Du Nord",
+  "wiki": "Trait Du Nord",
+  "kind": "riding"
+ },
+ {
+  "en": "Trakehner",
+  "wiki": "Trakehner",
+  "kind": "riding"
+ },
+ {
+  "en": "Tushetian horse",
+  "wiki": "Tushetian horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Tuva horse",
+  "wiki": "Tuva horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Ukrainian Riding Horse",
+  "wiki": "Ukrainian Riding Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Unmol Horse",
+  "wiki": "Unmol Horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Uzunyayla",
+  "wiki": "Uzunyayla",
+  "kind": "riding"
+ },
+ {
+  "en": "Ventasso horse",
+  "wiki": "Ventasso horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Virginia highlander",
+  "wiki": "Virginia highlander",
+  "kind": "riding"
+ },
+ {
+  "en": "Vlaamperd",
+  "wiki": "Vlaamperd",
+  "kind": "riding"
+ },
+ {
+  "en": "Vladimir Heavy Draft",
+  "wiki": "Vladimir Heavy Draft",
+  "kind": "riding"
+ },
+ {
+  "en": "Vyatka horse",
+  "wiki": "Vyatka horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Waler",
+  "wiki": "Waler",
+  "kind": "riding"
+ },
+ {
+  "en": "Walkaloosa",
+  "wiki": "Walkaloosa",
+  "kind": "riding"
+ },
+ {
+  "en": "Warlander",
+  "wiki": "Warlander",
+  "kind": "riding"
+ },
+ {
+  "en": "Welsh Cob",
+  "wiki": "Welsh Pony and Cob",
+  "kind": "riding"
+ },
+ {
+  "en": "Westphalian horse",
+  "wiki": "Westphalian horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Wielkopolski",
+  "wiki": "Wielkopolski",
+  "kind": "riding"
+ },
+ {
+  "en": "Croatian Warmblood",
+  "wiki": "Croatian Warmblood",
+  "kind": "riding"
+ },
+ {
+  "en": "Württemberger",
+  "wiki": "Württemberger",
+  "kind": "riding"
+ },
+ {
+  "en": "Xilingol horse",
+  "wiki": "Xilingol horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Yakutian horse",
+  "wiki": "Yakutian horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Yili horse",
+  "wiki": "Yili horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Yonaguni horse",
+  "wiki": "Yonaguni horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Zangersheide",
+  "wiki": "Zangersheide",
+  "kind": "riding"
+ },
+ {
+  "en": "Zaniskari",
+  "wiki": "Zaniskari",
+  "kind": "riding"
+ },
+ {
+  "en": "Zakynthos horse",
+  "wiki": "Zakynthos horse",
+  "kind": "riding"
+ },
+ {
+  "en": "Zweibrücker",
+  "wiki": "Zweibrücker",
+  "kind": "riding"
+ },
+ {
+  "en": "Žemaitukas",
+  "wiki": "Žemaitukas",
+  "kind": "riding"
+ },
+ {
+  "en": "American Shetland Pony",
+  "wiki": "American Shetland Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "American Walking Pony",
+  "wiki": "American Walking Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Anadolu Pony",
+  "wiki": "Anadolu Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Assateague",
+  "wiki": "Chincoteague Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Australian Pony",
+  "wiki": "Australian Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Australian Riding Pony",
+  "wiki": "Australian Riding Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Bali Pony",
+  "wiki": "Bali Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Basuto pony",
+  "wiki": "Basuto pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Batak Pony",
+  "wiki": "Batak Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Belgian Riding Pony",
+  "wiki": "Belgian Riding Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Bhirum pony",
+  "wiki": "Bhirum pony",
+  "kind": "pony"
+ },
+ {
+  "en": "British Spotted Pony",
+  "wiki": "British Spotted Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Burmese pony",
+  "wiki": "Burmese pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Canadian rustic pony",
+  "wiki": "Canadian rustic pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Chincoteague Pony",
+  "wiki": "Chincoteague Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Chinese Guoxia",
+  "wiki": "Chinese Guoxia",
+  "kind": "pony"
+ },
+ {
+  "en": "Coffin Bay Pony",
+  "wiki": "Coffin Bay Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Connemara pony",
+  "wiki": "Connemara pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Czechoslovakian Small Riding Pony",
+  "wiki": "Czechoslovakian Small Riding Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Dales Pony",
+  "wiki": "Dales Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Danish Sport Pony",
+  "wiki": "Danish Sport Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Dartmoor pony",
+  "wiki": "Dartmoor pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Deli pony",
+  "wiki": "Deli pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Dülmen Pony",
+  "wiki": "Dülmen Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Eriskay pony",
+  "wiki": "Eriskay pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Esperia Pony",
+  "wiki": "Esperia Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Exmoor pony",
+  "wiki": "Exmoor pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Faroe pony",
+  "wiki": "Faroe pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Fell Pony",
+  "wiki": "Fell Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "French Saddle Pony",
+  "wiki": "French Saddle Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Galician Pony",
+  "wiki": "Galician Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Garrano",
+  "wiki": "Garrano",
+  "kind": "pony"
+ },
+ {
+  "en": "Gayoe",
+  "wiki": "Gayoe",
+  "kind": "pony"
+ },
+ {
+  "en": "German Riding Pony",
+  "wiki": "German Riding Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "German Classic Pony",
+  "wiki": "German Classic Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Gotland Pony",
+  "wiki": "Gotland Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Guizhou pony",
+  "wiki": "Guizhou pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Hackney pony",
+  "wiki": "Hackney pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Highland pony",
+  "wiki": "Highland pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Hokkaido Pony",
+  "wiki": "Hokkaido Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Hucul Pony",
+  "wiki": "Hucul Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Java Pony",
+  "wiki": "Java Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Karelian pony",
+  "wiki": "Karelian pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Kerry bog pony",
+  "wiki": "Kerry bog pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Lac La Croix Indian Pony",
+  "wiki": "Lac La Croix Indian Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Landais Pony",
+  "wiki": "Landais Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Lijiang pony",
+  "wiki": "Lijiang pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Lundy Pony",
+  "wiki": "Lundy Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Manipuri Pony",
+  "wiki": "Manipuri Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Miyako Pony",
+  "wiki": "Miyako Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Narym Pony",
+  "wiki": "Narym Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "New Forest pony",
+  "wiki": "New Forest pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Newfoundland pony",
+  "wiki": "Newfoundland pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Peneia Pony",
+  "wiki": "Peneia Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Petiso Argentino",
+  "wiki": "Petiso Argentino",
+  "kind": "pony"
+ },
+ {
+  "en": "Pindos Pony",
+  "wiki": "Pindos Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Poney du Logone",
+  "wiki": "Poney du Logone",
+  "kind": "pony"
+ },
+ {
+  "en": "Pony of the Americas",
+  "wiki": "Pony of the Americas",
+  "kind": "pony"
+ },
+ {
+  "en": "Quarter pony",
+  "wiki": "Quarter pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Sable Island Pony",
+  "wiki": "Sable Island Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Sandalwood Pony",
+  "wiki": "Sandalwood Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Shetland pony",
+  "wiki": "Shetland pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Skyros Pony",
+  "wiki": "Skyros Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Sumba and Sumbawa Pony",
+  "wiki": "Sumba and Sumbawa Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Tibetan Pony",
+  "wiki": "Tibetan Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Timor Pony",
+  "wiki": "Timor Pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Welara",
+  "wiki": "Welara",
+  "kind": "pony"
+ },
+ {
+  "en": "Welsh Pony",
+  "wiki": "Welsh Pony and Cob",
+  "kind": "pony"
+ },
+ {
+  "en": "Western Sudan pony",
+  "wiki": "Western Sudan pony",
+  "kind": "pony"
+ },
+ {
+  "en": "Cob",
+  "wiki": "Cob (horse)",
+  "kind": "type"
+ },
+ {
+  "en": "Colonial Spanish horse",
+  "wiki": "Colonial Spanish horse",
+  "kind": "type"
+ },
+ {
+  "en": "Feral horse",
+  "wiki": "Feral horse",
+  "kind": "type"
+ },
+ {
+  "en": "Gaited horse",
+  "wiki": "Gaited horse",
+  "kind": "type"
+ },
+ {
+  "en": "Garron",
+  "wiki": "Garron",
+  "kind": "type"
+ },
+ {
+  "en": "Grade horse",
+  "wiki": "Grade horse",
+  "kind": "type"
+ },
+ {
+  "en": "Hack",
+  "wiki": "Hack (horse)",
+  "kind": "type"
+ },
+ {
+  "en": "Heavy warmblood",
+  "wiki": "Heavy warmblood",
+  "kind": "type"
+ },
+ {
+  "en": "Iberian horse",
+  "wiki": "Iberian horse",
+  "kind": "type"
+ },
+ {
+  "en": "Meat horse",
+  "wiki": "Meat horse",
+  "kind": "type"
+ },
+ {
+  "en": "Mountain and moorland pony breeds",
+  "wiki": "Mountain and moorland pony breeds",
+  "kind": "type"
+ },
+ {
+  "en": "New Zealand Warmblood",
+  "wiki": "New Zealand Warmblood Horse Association",
+  "kind": "type"
+ },
+ {
+  "en": "Oriental horse",
+  "wiki": "Oriental horse",
+  "kind": "type"
+ },
+ {
+  "en": "Polo pony",
+  "wiki": "Polo pony",
+  "kind": "type"
+ },
+ {
+  "en": "Riding horse",
+  "wiki": "Riding horse",
+  "kind": "type"
+ },
+ {
+  "en": "Riding Pony",
+  "wiki": "Riding Pony",
+  "kind": "type"
+ },
+ {
+  "en": "Sport horse",
+  "wiki": "Sport horse",
+  "kind": "type"
+ },
+ {
+  "en": "Stock horse",
+  "wiki": "Stock horse",
+  "kind": "type"
+ },
+ {
+  "en": "Warmblood",
+  "wiki": "Warmblood",
+  "kind": "type"
+ },
+ {
+  "en": "Windsor Grey",
+  "wiki": "Windsor Grey",
+  "kind": "type"
+ },
+ {
+  "en": "Courser",
+  "wiki": "Courser (horse)",
+  "kind": "type"
+ },
+ {
+  "en": "Destrier",
+  "wiki": "Destrier",
+  "kind": "type"
+ },
+ {
+  "en": "Jennet",
+  "wiki": "Jennet",
+  "kind": "type"
+ },
+ {
+  "en": "Palfrey",
+  "wiki": "Palfrey",
+  "kind": "type"
+ },
+ {
+  "en": "Rouncey",
+  "wiki": "Rouncey",
+  "kind": "type"
+ },
+ {
+  "en": "Steppe horse",
+  "wiki": "Steppe horse (disambiguation)",
+  "kind": "type"
+ },
+ {
+  "en": "Abaco Barb",
+  "wiki": "Abaco Barb",
+  "kind": "extinct"
+ },
+ {
+  "en": "Abtenauer",
+  "wiki": "Noriker",
+  "kind": "extinct"
+ },
+ {
+  "en": "Angevin",
+  "wiki": "Angevin horse",
+  "kind": "extinct"
+ },
+ {
+  "en": "Anglo-Norman",
+  "wiki": "Anglo-Norman horse",
+  "kind": "extinct"
+ },
+ {
+  "en": "Augeron",
+  "wiki": "Percheron",
+  "kind": "extinct"
+ },
+ {
+  "en": "Berrichon",
+  "wiki": "Berrichon horse",
+  "kind": "extinct"
+ },
+ {
+  "en": "Bidet",
+  "wiki": "Bidet horse",
+  "kind": "extinct"
+ },
+ {
+  "en": "Charentais",
+  "wiki": "Charentais horse",
+  "kind": "extinct"
+ },
+ {
+  "en": "Charolais",
+  "wiki": "Charolais horse",
+  "kind": "extinct"
+ },
+ {
+  "en": "Ferghana",
+  "wiki": "Ferghana horse",
+  "kind": "extinct"
+ },
+ {
+  "en": "Galloway",
+  "wiki": "Galloway pony",
+  "kind": "extinct"
+ },
+ {
+  "en": "Haguard",
+  "wiki": "Haguard horse",
+  "kind": "extinct"
+ },
+ {
+  "en": "Irish Hobby",
+  "wiki": "Irish Hobby",
+  "kind": "extinct"
+ },
+ {
+  "en": "Karacabey",
+  "wiki": "Karacabey horse",
+  "kind": "extinct"
+ },
+ {
+  "en": "Lorrain",
+  "wiki": "Cheval Lorrain",
+  "kind": "extinct"
+ },
+ {
+  "en": "Mazury",
+  "wiki": "Mazury horse",
+  "kind": "extinct"
+ },
+ {
+  "en": "Morvan",
+  "wiki": "Cheval du Morvan",
+  "kind": "extinct"
+ },
+ {
+  "en": "Namaqua",
+  "wiki": "Namaqua Pony",
+  "kind": "extinct"
+ },
+ {
+  "en": "Narragansett Pacer",
+  "wiki": "Narragansett Pacer",
+  "kind": "extinct"
+ },
+ {
+  "en": "Navarrin",
+  "wiki": "Navarrin horse",
+  "kind": "extinct"
+ },
+ {
+  "en": "Neapolitan",
+  "wiki": "Neapolitan horse",
+  "kind": "extinct"
+ },
+ {
+  "en": "Nisean",
+  "wiki": "Nisean horse",
+  "kind": "extinct"
+ },
+ {
+  "en": "Norfolk Trotter",
+  "wiki": "Norfolk Trotter",
+  "kind": "extinct"
+ },
+ {
+  "en": "Öland",
+  "wiki": "Öland horse",
+  "kind": "extinct"
+ },
+ {
+  "en": "Old English Black",
+  "wiki": "Old English Black",
+  "kind": "extinct"
+ },
+ {
+  "en": "Pozan",
+  "wiki": "Pozan",
+  "kind": "extinct"
+ },
+ {
+  "en": "Strelets Arab",
+  "wiki": "Strelets Arab",
+  "kind": "extinct"
+ },
+ {
+  "en": "Trait du Maine",
+  "wiki": "Trait du Maine",
+  "kind": "extinct"
+ },
+ {
+  "en": "Turkoman Horse",
+  "wiki": "Turkoman Horse",
+  "kind": "extinct"
+ },
+ {
+  "en": "Yorkshire Coach Horse",
+  "wiki": "Yorkshire Coach Horse",
+  "kind": "extinct"
+ },
+ {
+  "en": "American Miniature Horse",
+  "wiki": "American Miniature Horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Amourski",
+  "wiki": "Amourski",
+  "kind": "category",
+  "categories": [
+   "Horse breeds",
+   "Extinct horse breeds"
+  ]
+ },
+ {
+  "en": "AraAppaloosa",
+  "wiki": "AraAppaloosa",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Arabo-Friesian",
+  "wiki": "Arabo-Friesian",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Argentine Polo Pony",
+  "wiki": "Argentine Polo Pony",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Baixadeiro",
+  "wiki": "Baixadeiro",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Balochi horse",
+  "wiki": "Balochi horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Barraquand horse",
+  "wiki": "Barraquand horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Basuto Pony",
+  "wiki": "Basuto Pony",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Batak pony",
+  "wiki": "Batak pony",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Belarusian Harness Horse",
+  "wiki": "Belarusian Harness Horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Bhimthadi",
+  "wiki": "Bhimthadi",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Bhirum Pony",
+  "wiki": "Bhirum Pony",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Breton bidet",
+  "wiki": "Breton bidet",
+  "kind": "category",
+  "categories": [
+   "Horse breeds",
+   "Extinct horse breeds"
+  ]
+ },
+ {
+  "en": "Brillant 755",
+  "wiki": "Brillant 755",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Canadian Rustic Pony",
+  "wiki": "Canadian Rustic Pony",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Canadian Sport Horse",
+  "wiki": "Canadian Sport Horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Canadian Warmblood",
+  "wiki": "Canadian Warmblood",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Carrossier noir du Cotentin",
+  "wiki": "Carrossier noir du Cotentin",
+  "kind": "category",
+  "categories": [
+   "Horse breeds",
+   "Extinct horse breeds"
+  ]
+ },
+ {
+  "en": "Cauchois horse",
+  "wiki": "Cauchois horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Cerbat mustang",
+  "wiki": "Cerbat mustang",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Chincoteague pony",
+  "wiki": "Chincoteague pony",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Choctaw Horse",
+  "wiki": "Choctaw Horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Coffin Bay pony",
+  "wiki": "Coffin Bay pony",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Comtois",
+  "wiki": "Comtois",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Corlay horse",
+  "wiki": "Corlay horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Cuban Criollo horse",
+  "wiki": "Cuban Criollo horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Cuban Paso",
+  "wiki": "Cuban Paso",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Cuban Trotter",
+  "wiki": "Cuban Trotter",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Cutting horse",
+  "wiki": "Cutting horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Deliboz",
+  "wiki": "Deliboz",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Dombes half-breed",
+  "wiki": "Dombes half-breed",
+  "kind": "category",
+  "categories": [
+   "Horse breeds",
+   "Extinct horse breeds"
+  ]
+ },
+ {
+  "en": "Dosanko",
+  "wiki": "Dosanko",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Dülmener",
+  "wiki": "Dülmener",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Dutch Miniature",
+  "wiki": "Dutch Miniature",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Einsiedler",
+  "wiki": "Einsiedler",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Eriskay Pony",
+  "wiki": "Eriskay Pony",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Erlenbach horse",
+  "wiki": "Erlenbach horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Estonian Native horse",
+  "wiki": "Estonian Native horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Fell pony",
+  "wiki": "Fell pony",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "French Anglo-Arab",
+  "wiki": "French Anglo-Arab",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "French Chaser",
+  "wiki": "French Chaser",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Friesian Sporthorse",
+  "wiki": "Friesian Sporthorse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Galician horse",
+  "wiki": "Galician horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Gelderlander",
+  "wiki": "Gelderlander",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "German Trotter",
+  "wiki": "German Trotter",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Giara horse",
+  "wiki": "Giara horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Gotland Russ",
+  "wiki": "Gotland Russ",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Groninger",
+  "wiki": "Groninger",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Guoxia",
+  "wiki": "Guoxia",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Gypsy horse",
+  "wiki": "Gypsy horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Hucul pony",
+  "wiki": "Hucul pony",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Hungarian Sport Horse",
+  "wiki": "Hungarian Sport Horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Indian half-bred",
+  "wiki": "Indian half-bred",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Indonesian Racing Horse",
+  "wiki": "Indonesian Racing Horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Kaimanawa horse",
+  "wiki": "Kaimanawa horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Karachay horse",
+  "wiki": "Karachay horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Kazakh horse",
+  "wiki": "Kazakh horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Kerry Bog Pony",
+  "wiki": "Kerry Bog Pony",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Kiger mustang",
+  "wiki": "Kiger mustang",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Kustanai horse",
+  "wiki": "Kustanai horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Lac La Croix Pony",
+  "wiki": "Lac La Croix Pony",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Landais pony",
+  "wiki": "Landais pony",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Lavradeiro",
+  "wiki": "Lavradeiro",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Limousin horse",
+  "wiki": "Limousin horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds",
+   "Extinct horse breeds"
+  ]
+ },
+ {
+  "en": "List of horse breeds in DAD-IS",
+  "wiki": "List of horse breeds in DAD-IS",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Lombok horse",
+  "wiki": "Lombok horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Manipuri pony",
+  "wiki": "Manipuri pony",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Marajoara (horse breed)",
+  "wiki": "Marajoara (horse breed)",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Mazury (horse)",
+  "wiki": "Mazury (horse)",
+  "kind": "category",
+  "categories": [
+   "Horse breeds",
+   "Extinct horse breeds"
+  ]
+ },
+ {
+  "en": "Merlerault",
+  "wiki": "Merlerault",
+  "kind": "category",
+  "categories": [
+   "Horse breeds",
+   "Extinct horse breeds"
+  ]
+ },
+ {
+  "en": "Mezen horse",
+  "wiki": "Mezen horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Miyako horse",
+  "wiki": "Miyako horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Mongolian horse",
+  "wiki": "Mongolian horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Moravian Warmblood",
+  "wiki": "Moravian Warmblood",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Murakoz horse",
+  "wiki": "Murakoz horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Nordestino (horse)",
+  "wiki": "Nordestino (horse)",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Nordlandshest/Lyngshest",
+  "wiki": "Nordlandshest/Lyngshest",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "North American Sportpony",
+  "wiki": "North American Sportpony",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "North Swedish Horse",
+  "wiki": "North Swedish Horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Orlov-Rostopchin",
+  "wiki": "Orlov-Rostopchin",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Pampa Horse",
+  "wiki": "Pampa Horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Pantaneiro (horse breed)",
+  "wiki": "Pantaneiro (horse breed)",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Part-Arabian",
+  "wiki": "Part-Arabian",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Pfalz-Ardenner",
+  "wiki": "Pfalz-Ardenner",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Piquira",
+  "wiki": "Piquira",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Pirinenc Català",
+  "wiki": "Pirinenc Català",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Polish Coldblood",
+  "wiki": "Polish Coldblood",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Polish Half-bred",
+  "wiki": "Polish Half-bred",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Pónei da Terceira",
+  "wiki": "Pónei da Terceira",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Tibetan pony",
+  "wiki": "Tibetan pony",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Pryor Mountain mustang",
+  "wiki": "Pryor Mountain mustang",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Puerto Rican Paso Fino",
+  "wiki": "Puerto Rican Paso Fino",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Puruca",
+  "wiki": "Puruca",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Quarter Pony",
+  "wiki": "Quarter Pony",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Racking Horse",
+  "wiki": "Racking Horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Retuertas",
+  "wiki": "Retuertas",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Romanian Sport Horse",
+  "wiki": "Romanian Sport Horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Rottaler",
+  "wiki": "Rottaler",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Sable Island horse",
+  "wiki": "Sable Island horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Saklawi horse",
+  "wiki": "Saklawi horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Sarcidano",
+  "wiki": "Sarcidano",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Scandinavian Coldblood Trotter",
+  "wiki": "Scandinavian Coldblood Trotter",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Shandan horse",
+  "wiki": "Shandan horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Siciliano Indigeno",
+  "wiki": "Siciliano Indigeno",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Silesian Warmblood",
+  "wiki": "Silesian Warmblood",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Sokółka horse",
+  "wiki": "Sokółka horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Spanish Norman",
+  "wiki": "Spanish Norman",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Spanish Sport Horse",
+  "wiki": "Spanish Sport Horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Sumbawa Pony",
+  "wiki": "Sumbawa Pony",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Tiger horse",
+  "wiki": "Tiger horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Trait du Nord",
+  "wiki": "Trait du Nord",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Tswana (horse)",
+  "wiki": "Tswana (horse)",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Turkoman horse",
+  "wiki": "Turkoman horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds",
+   "Extinct horse breeds"
+  ]
+ },
+ {
+  "en": "Ujumqin horse",
+  "wiki": "Ujumqin horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Unmol",
+  "wiki": "Unmol",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Venezuelan Criollo horse",
+  "wiki": "Venezuelan Criollo horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Virginia Highlander",
+  "wiki": "Virginia Highlander",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Western Sudan Pony",
+  "wiki": "Western Sudan Pony",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Yushu horse",
+  "wiki": "Yushu horse",
+  "kind": "category",
+  "categories": [
+   "Horse breeds"
+  ]
+ },
+ {
+  "en": "Clay Trotting Horses",
+  "wiki": "Clay Trotting Horses",
+  "kind": "category",
+  "categories": [
+   "Extinct horse breeds"
+  ]
+ },
+ {
+  "en": "Conestoga horse",
+  "wiki": "Conestoga horse",
+  "kind": "category",
+  "categories": [
+   "Extinct horse breeds"
+  ]
+ },
+ {
+  "en": "Extinct native Japanese horse breeds",
+  "wiki": "Extinct native Japanese horse breeds",
+  "kind": "category",
+  "categories": [
+   "Extinct horse breeds"
+  ]
+ },
+ {
+  "en": "History of horse domestication theories",
+  "wiki": "History of horse domestication theories",
+  "kind": "category",
+  "categories": [
+   "Extinct horse breeds"
+  ]
+ }
+]

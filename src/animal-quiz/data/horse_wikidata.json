@@ -1,0 +1,4044 @@
+{
+ "American Quarter Horse": {
+  "ru": "американская верховая лошадь",
+  "en": "American Quarter Horse",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Akhal-Teke": {
+  "ru": "ахалтекинская лошадь",
+  "en": "Akhal-Teke",
+  "country": "Туркменистан",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Appaloosa": {
+  "ru": "Аппалуза",
+  "en": "Appaloosa",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Arabian horse": {
+  "ru": "арабская лошадь",
+  "en": "Arabian horse",
+  "country": "Саудовская Аравия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "American Paint Horse": {
+  "ru": "Американский пейнтхорс",
+  "en": "American Paint Horse",
+  "country": "США",
+  "kinds": [
+   "порода лошадей",
+   "Color breed"
+  ]
+ },
+ "American Saddlebred": {
+  "ru": "американская верховая лошадь",
+  "en": "American Saddlebred",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "American Belgian Draft": {
+  "ru": "",
+  "en": "American Belgian Draft",
+  "country": "США",
+  "kinds": [
+   "тяжеловозы",
+   "порода лошадей"
+  ]
+ },
+ "Anglo-Arabian": {
+  "ru": "Англо-арабская лошадь",
+  "en": "Anglo-Arabian",
+  "country": "",
+  "kinds": [
+   "type of horse",
+   "порода лошадей"
+  ]
+ },
+ "Alter Real": {
+  "ru": "Лузитанская лошадь",
+  "en": "Lusitano",
+  "country": "Португалия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "AraAppaloosa": {
+  "ru": "",
+  "en": "AraAppaloosa",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Azteca horse": {
+  "ru": "",
+  "en": "Azteca horse",
+  "country": "Мексика",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Ardennais": {
+  "ru": "Арденская лошадь",
+  "en": "Ardennes horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Australian Stock Horse": {
+  "ru": "Австралийская пастушья",
+  "en": "Australian Stock Horse",
+  "country": "Австралия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Abaco Barb": {
+  "ru": "Абако-барб",
+  "en": "Abaco Barb",
+  "country": "Багамские Острова",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "American Bashkir Curly": {
+  "ru": "Североамериканская башкирская курчавая лошадь",
+  "en": "American Bashkir Curly",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Australian Pony": {
+  "ru": "",
+  "en": "Australian Pony",
+  "country": "Австралия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Albanian horse": {
+  "ru": "",
+  "en": "Albanian horse",
+  "country": "Албания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "American Walking Pony": {
+  "ru": "",
+  "en": "American Walking Pony",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Australian Riding Pony": {
+  "ru": "",
+  "en": "Australian Pony",
+  "country": "Австралия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "American Warmblood": {
+  "ru": "",
+  "en": "American Warmblood",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "American Cream Draft": {
+  "ru": "Американская кремовая лошадь",
+  "en": "American Cream Draft",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Auxois": {
+  "ru": "оксуазская лошадь",
+  "en": "Auxois",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Altai horse": {
+  "ru": "Алтайская лошадь",
+  "en": "Altai horse",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Andravida horse": {
+  "ru": "",
+  "en": "Andravida horse",
+  "country": "Греция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Aegidienberger": {
+  "ru": "",
+  "en": "Aegidienberger",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Anglo-Kabarda": {
+  "ru": "",
+  "en": "Anglo-Kabarda",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Abyssinian (horse breed)": {
+  "ru": "",
+  "en": "Ethiopian horses",
+  "country": "",
+  "kinds": []
+ },
+ "Austrian Warmblood": {
+  "ru": "",
+  "en": "Austrian Warmblood",
+  "country": "Австрия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Anadolu Pony": {
+  "ru": "",
+  "en": "Anadolu Pony",
+  "country": "Турция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Anglo-Norman horse": {
+  "ru": "Англо-норманн",
+  "en": "Anglo-Norman horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Australian Draught": {
+  "ru": "",
+  "en": "Australian Draught Horse",
+  "country": "Австралия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Andalusian horse": {
+  "ru": "Андалузская лошадь",
+  "en": "Andalusian horse",
+  "country": "Испания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Azerbaijan horse": {
+  "ru": "Азербайджанская лошадь",
+  "en": "Azerbaijan horse",
+  "country": "Азербайджан",
+  "kinds": [
+   "страница значений в проекте Викимедиа"
+  ]
+ },
+ "Arenberg-Nordkirchen": {
+  "ru": "",
+  "en": "Arenberg-Nordkirchen",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Baise horse": {
+  "ru": "",
+  "en": "Guangxi",
+  "country": "Китай",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Asturcón": {
+  "ru": "",
+  "en": "Asturcón",
+  "country": "Испания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Balearic horse": {
+  "ru": "",
+  "en": "Balearic horse",
+  "country": "",
+  "kinds": [
+   "страница значений в проекте Викимедиа"
+  ]
+ },
+ "Auvergne horse": {
+  "ru": "",
+  "en": "Auvergne horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Angevin horse": {
+  "ru": "",
+  "en": "Angevin horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "American Indian Horse": {
+  "ru": "",
+  "en": "American Indian horse",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "American Shetland Pony": {
+  "ru": "",
+  "en": "American Shetland Pony",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "American Miniature Horse": {
+  "ru": "",
+  "en": "American Miniature Horse",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Axios horse": {
+  "ru": "",
+  "en": "Axios horses",
+  "country": "Греция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Abaga horse": {
+  "ru": "",
+  "en": "Abaga",
+  "country": "Китай",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Arabo-Friesian": {
+  "ru": "",
+  "en": "Arabo-friesian",
+  "country": "Королевство Нидерландов",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Argentine Polo Pony": {
+  "ru": "",
+  "en": "Caballo Polo Argentino",
+  "country": "Аргентина",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Adaev (horse)": {
+  "ru": "Адаевская лошадь",
+  "en": "Adaev",
+  "country": "Казахстан",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Altwürttemberger": {
+  "ru": "",
+  "en": "Altwürttemberger",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Amourski": {
+  "ru": "",
+  "en": "Amurski horse",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Baixadeiro": {
+  "ru": "",
+  "en": "Baixadeiro",
+  "country": "Бразилия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Barb horse": {
+  "ru": "Берберийская лошадь",
+  "en": "Barb horse",
+  "country": "Марокко",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Brandenburger": {
+  "ru": "Бранденбургская лошадь",
+  "en": "Brandenburger",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Budyonny horse": {
+  "ru": "Будённовская лошадь",
+  "en": "Budyonny horse",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Byelorussian Harness Horse": {
+  "ru": "белорусская упряжная лошадь",
+  "en": "Byelorussian Harness",
+  "country": "Беларусь",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Camargue horse": {
+  "ru": "Камаргу",
+  "en": "Camargue horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Brumby": {
+  "ru": "Брамби",
+  "en": "Brumby",
+  "country": "Австралия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Boulonnais horse": {
+  "ru": "Булонская лошадь",
+  "en": "Boulonnais",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Bali Pony": {
+  "ru": "",
+  "en": "Bali Pony",
+  "country": "Индонезия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Batak Pony": {
+  "ru": "",
+  "en": "Batak Pony",
+  "country": "Индонезия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Breton horse": {
+  "ru": "бретонская лошадь",
+  "en": "Breton horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Brazilian Sport Horse": {
+  "ru": "",
+  "en": "Brazilian Sport Horse",
+  "country": "Бразилия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Banker horse": {
+  "ru": "",
+  "en": "Banker horse",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Belgian Warmblood": {
+  "ru": "",
+  "en": "Belgian Warmblood",
+  "country": "Бельгия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Bashkir horse": {
+  "ru": "Башкирская порода",
+  "en": "Bashkir horse",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Bosnian Mountain Horse": {
+  "ru": "",
+  "en": "Bosnian Mountain Horse",
+  "country": "Босния и Герцеговина",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Balikun horse": {
+  "ru": "",
+  "en": "Balikun horse",
+  "country": "Китай",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Basuto pony": {
+  "ru": "",
+  "en": "Basuto pony",
+  "country": "Лесото",
+  "kinds": [
+   "порода лошадей",
+   "беговая лошадь"
+  ]
+ },
+ "Bavarian Warmblood": {
+  "ru": "",
+  "en": "Bavarian Warmblood",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Baluchi horse": {
+  "ru": "",
+  "en": "Baluchi horse",
+  "country": "Пакистан",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Calabrese horse": {
+  "ru": "",
+  "en": "Calabrese horse",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Bardigiano": {
+  "ru": "",
+  "en": "Bardigiano",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Black Forest Horse": {
+  "ru": "Шварцвальдская лошадь",
+  "en": "Black Forest Horse",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Campolina": {
+  "ru": "",
+  "en": "Campolina",
+  "country": "Бразилия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Camarillo White Horse": {
+  "ru": "",
+  "en": "Camarillo White Horse",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "British Spotted Pony": {
+  "ru": "",
+  "en": "British Spotted pony",
+  "country": "Великобритания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Burguete horse": {
+  "ru": "",
+  "en": "Burguete horse",
+  "country": "Испания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Basque Mountain Horse": {
+  "ru": "",
+  "en": "Basque Mountain Horse",
+  "country": "Испания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Boerperd": {
+  "ru": "",
+  "en": "Boer pony",
+  "country": "ЮАР",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Berrichon horse": {
+  "ru": "",
+  "en": "Berrichon horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Bidet horse": {
+  "ru": "",
+  "en": "Bidet horse",
+  "country": "Франция",
+  "kinds": [
+   "домашняя лошадь"
+  ]
+ },
+ "Bhutia Horse": {
+  "ru": "Пони Бхутия",
+  "en": "Bhutia Horse",
+  "country": "Индия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Campeiro": {
+  "ru": "",
+  "en": "Campeiro",
+  "country": "Бразилия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Burmese pony": {
+  "ru": "",
+  "en": "Shan Horse",
+  "country": "Мьянма",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Burmese Horse": {
+  "ru": "",
+  "en": "Burmese Pony",
+  "country": "Мьянма",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Bhimthadi": {
+  "ru": "",
+  "en": "Bhimthadi horse",
+  "country": "Индия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Blazer horse": {
+  "ru": "",
+  "en": "list of North American horse breeds",
+  "country": "",
+  "kinds": [
+   "статья-список в проекте Викимедиа"
+  ]
+ },
+ "Belgian Draught": {
+  "ru": "Брабансон",
+  "en": "Belgian Draught",
+  "country": "Бельгия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Belgian Trotter": {
+  "ru": "",
+  "en": "Belgian Trotter",
+  "country": "Бельгия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Belgian Sport Horse": {
+  "ru": "бельгийская спортивная лошадь",
+  "en": "Belgian Sport Horse",
+  "country": "Бельгия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Bhirum pony": {
+  "ru": "",
+  "en": "Bhirum pony",
+  "country": "Нигерия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Barraquand horse": {
+  "ru": "",
+  "en": "Barraquand horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "British Warmblood": {
+  "ru": "",
+  "en": "British Warmblood",
+  "country": "Великобритания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Breton bidet": {
+  "ru": "",
+  "en": "Bidet breton",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Brillant 755": {
+  "ru": "",
+  "en": "Brilliant 755",
+  "country": "",
+  "kinds": [
+   "домашняя лошадь",
+   "известное животное"
+  ]
+ },
+ "Belgian Riding Pony": {
+  "ru": "",
+  "en": "Poney de selle belge",
+  "country": "Бельгия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Clydesdale horse": {
+  "ru": "Клейдесдаль",
+  "en": "Clydesdale horse",
+  "country": "Шотландия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Conestoga horse": {
+  "ru": "",
+  "en": "Conestoga wagon",
+  "country": "",
+  "kinds": [
+   "тип транспортного средства"
+  ]
+ },
+ "Colonial Spanish horse": {
+  "ru": "",
+  "en": "Colonial Spanish Horse",
+  "country": "Испания",
+  "kinds": [
+   "type of horse"
+  ]
+ },
+ "Cleveland Bay": {
+  "ru": "Кливлендская гнедая",
+  "en": "Cleveland Bay",
+  "country": "Англия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Canadian Pacer": {
+  "ru": "канадская лошадь",
+  "en": "Canadian horse",
+  "country": "Канада",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Connemara pony": {
+  "ru": "Коннемарский пони",
+  "en": "Connemara pony",
+  "country": "Ирландия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Criollo horse": {
+  "ru": "",
+  "en": "Criollo horse",
+  "country": "Аргентина",
+  "kinds": [
+   "порода лошадей",
+   "группа лошадей"
+  ]
+ },
+ "Colorado Ranger": {
+  "ru": "",
+  "en": "Colorado Ranger",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Chilean horse": {
+  "ru": "",
+  "en": "Chilean horse",
+  "country": "Чили",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Chincoteague Pony": {
+  "ru": "",
+  "en": "Chincoteague pony",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Caspian horse": {
+  "ru": "Каспийская лошадь",
+  "en": "Caspian horse",
+  "country": "Иран",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Courser (horse)": {
+  "ru": "",
+  "en": "Courser",
+  "country": "",
+  "kinds": [
+   "боевой конь"
+  ]
+ },
+ "Cob (horse)": {
+  "ru": "",
+  "en": "cob",
+  "country": "",
+  "kinds": []
+ },
+ "Comtois horse": {
+  "ru": "",
+  "en": "Comtois horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Carolina Marsh Tacky": {
+  "ru": "",
+  "en": "Carolina Marsh Tacky",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Chinese Guoxia": {
+  "ru": "",
+  "en": "Chinese Guoxia",
+  "country": "Китай",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Canadian rustic pony": {
+  "ru": "",
+  "en": "Canadian Rustic Pony",
+  "country": "Канада",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Clay Trotting Horses": {
+  "ru": "",
+  "en": "Clay Trotting Horses",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Coffin Bay Pony": {
+  "ru": "",
+  "en": "Coffin Bay Pony",
+  "country": "Австралия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Costa Rican Saddle Horse": {
+  "ru": "",
+  "en": "Costa Rican Saddle Horse",
+  "country": "Коста-Рика",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Choctaw horse": {
+  "ru": "",
+  "en": "Choctaw Horse",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Cavallo Romano della Maremma Laziale": {
+  "ru": "",
+  "en": "Cavallo Romano della Maremma Laziale",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Catria horse": {
+  "ru": "",
+  "en": "Catria horse",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Coldblood trotter": {
+  "ru": "",
+  "en": "Coldblood trotter",
+  "country": "Швеция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Castillonnais": {
+  "ru": "",
+  "en": "Castillonnais",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Charolais horse": {
+  "ru": "",
+  "en": "Charolais horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Charentais horse": {
+  "ru": "",
+  "en": "Charentais horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Croatian Coldblood": {
+  "ru": "",
+  "en": "Croatian Coldblood",
+  "country": "Хорватия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Corsican horse": {
+  "ru": "",
+  "en": "Corsican horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Cheval du Morvan": {
+  "ru": "",
+  "en": "Cheval du Morvan",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Cerbat Mustang": {
+  "ru": "",
+  "en": "Cerbat Mustang",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Cheval Lorrain": {
+  "ru": "",
+  "en": "Cheval lorrain",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Carthusian Spanish horse": {
+  "ru": "",
+  "en": "Carthusian",
+  "country": "Испания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Cauchois horse": {
+  "ru": "",
+  "en": "Cauchois horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Chinese Mongolian horse": {
+  "ru": "",
+  "en": "Chinese Mongolian",
+  "country": "Китай",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Chernomor horse": {
+  "ru": "",
+  "en": "Chernomor",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Chaidamu horse": {
+  "ru": "",
+  "en": "Chaidamu",
+  "country": "Китай",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Canadian Sport Horse": {
+  "ru": "",
+  "en": "Canadian Sport Horse",
+  "country": "Канада",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Canadian Warmblood": {
+  "ru": "",
+  "en": "Canadian Warmblood",
+  "country": "Канада",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Corlay horse": {
+  "ru": "",
+  "en": "Corlay horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Carrossier noir du Cotentin": {
+  "ru": "",
+  "en": "Carrossier noir du Cotentin",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Chakouyi": {
+  "ru": "",
+  "en": "Chakouyi",
+  "country": "Китай",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Croatian Warmblood": {
+  "ru": "",
+  "en": "Hrvatski toplokrvnjak",
+  "country": "Хорватия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Eriskay pony": {
+  "ru": "",
+  "en": "Eriskay Pony",
+  "country": "Шотландия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Dartmoor pony": {
+  "ru": "",
+  "en": "Dartmoor Pony",
+  "country": "Англия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Dales Pony": {
+  "ru": "",
+  "en": "Dales pony",
+  "country": "Англия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Exmoor pony": {
+  "ru": "Эксмурский пони",
+  "en": "Exmoor pony",
+  "country": "Великобритания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Dülmen Pony": {
+  "ru": "",
+  "en": "Dülmener",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Fleuve": {
+  "ru": "",
+  "en": "Fleuve",
+  "country": "Сенегал",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Dølehest": {
+  "ru": "",
+  "en": "Dølehest",
+  "country": "Норвегия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Fjord horse": {
+  "ru": "Фьордская лошадь",
+  "en": "Fjord horse",
+  "country": "Норвегия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Dutch Warmblood": {
+  "ru": "",
+  "en": "Dutch Warmblood",
+  "country": "Нидерланды",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Fell Pony": {
+  "ru": "",
+  "en": "Fell pony",
+  "country": "Великобритания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Destrier": {
+  "ru": "Дестриэ",
+  "en": "Destrier",
+  "country": "",
+  "kinds": []
+ },
+ "Finnhorse": {
+  "ru": "Финская лошадь",
+  "en": "Finnhorse",
+  "country": "Финляндия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Czech Warmblood": {
+  "ru": "",
+  "en": "Czech warm blood",
+  "country": "Чехия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Cuban Criollo": {
+  "ru": "",
+  "en": "Cuban Criollo horse",
+  "country": "Куба",
+  "kinds": [
+   "группа лошадей"
+  ]
+ },
+ "Feral horse": {
+  "ru": "Цимаррон",
+  "en": "feral horse",
+  "country": "",
+  "kinds": [
+   "группа организмов, известная по народному названию"
+  ]
+ },
+ "Falabella": {
+  "ru": "Фалабелла",
+  "en": "Falabella",
+  "country": "Аргентина",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Deli pony": {
+  "ru": "",
+  "en": "Batak Pony",
+  "country": "Индонезия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Cutting horse": {
+  "ru": "",
+  "en": "cutting horse",
+  "country": "",
+  "kinds": [
+   "type of horse"
+  ]
+ },
+ "Danish Warmblood": {
+  "ru": "",
+  "en": "Danish Warmblood",
+  "country": "Дания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Faroe pony": {
+  "ru": "",
+  "en": "Faroe pony",
+  "country": "Фарерские острова",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Dosanko": {
+  "ru": "",
+  "en": "Hokkaido Pony",
+  "country": "Япония",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Ferghana horse": {
+  "ru": "",
+  "en": "Ferghana horse",
+  "country": "",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "East Bulgarian": {
+  "ru": "",
+  "en": "East Bulgarian",
+  "country": "Болгария",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Deliboz": {
+  "ru": "Делибоз",
+  "en": "Deliboz",
+  "country": "Азербайджан",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Dutch Draft": {
+  "ru": "Dutch Heavy Draft",
+  "en": "Dutch Draft",
+  "country": "Нидерланды",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Ethiopian horses": {
+  "ru": "",
+  "en": "Ethiopian horses",
+  "country": "",
+  "kinds": []
+ },
+ "Dutch Harness Horse": {
+  "ru": "",
+  "en": "Dutch harness horse",
+  "country": "Нидерланды",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Estonian Draft": {
+  "ru": "",
+  "en": "Estonian Draft",
+  "country": "Эстония",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Danube Delta horse": {
+  "ru": "",
+  "en": "Danube Delta horse",
+  "country": "Румыния",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Danish Sport Pony": {
+  "ru": "",
+  "en": "Danish Sport Pony",
+  "country": "Дания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Estonian Native": {
+  "ru": "Клеппер",
+  "en": "Estonian horse",
+  "country": "Эстония",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Esperia Pony": {
+  "ru": "",
+  "en": "Esperia Pony",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Cumberland Island horse": {
+  "ru": "",
+  "en": "Cumberland Island horse",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Dongola horse": {
+  "ru": "",
+  "en": "Dongola horse",
+  "country": "Судан",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Extinct native Japanese horse breeds": {
+  "ru": "",
+  "en": "Extinct native Japanese horse breeds",
+  "country": "",
+  "kinds": [
+   "статья-список в проекте Викимедиа"
+  ]
+ },
+ "Flemish Horse": {
+  "ru": "",
+  "en": "Flemish Horse",
+  "country": "Бельгия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Dutch Miniature": {
+  "ru": "",
+  "en": "Dutch Miniature",
+  "country": "Нидерланды",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Einsiedler": {
+  "ru": "",
+  "en": "Einsiedler",
+  "country": "Швейцария",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Datong horse": {
+  "ru": "",
+  "en": "Datong horse",
+  "country": "Китай",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Erlenbach horse": {
+  "ru": "",
+  "en": "Erlenbach horse",
+  "country": "Швейцария",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Cuban Paso": {
+  "ru": "",
+  "en": "Cuban Paso",
+  "country": "Куба",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Cuban Trotter": {
+  "ru": "",
+  "en": "Cuban trotter",
+  "country": "Куба",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Dareshuri": {
+  "ru": "",
+  "en": "Dareshuri",
+  "country": "Иран",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Czechoslovakian Small Riding Pony": {
+  "ru": "",
+  "en": "list of Czech horse breeds",
+  "country": "",
+  "kinds": [
+   "статья-список в проекте Викимедиа"
+  ]
+ },
+ "Dombes half-breed": {
+  "ru": "",
+  "en": "Half-bred horses of Dombes",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Groningen Horse": {
+  "ru": "",
+  "en": "Groningen horse",
+  "country": "Нидерланды",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Friesian horse": {
+  "ru": "Фризская лошадь",
+  "en": "Friesian horse",
+  "country": "Нидерланды",
+  "kinds": [
+   "порода лошадей",
+   "таксон"
+  ]
+ },
+ "Hanoverian horse": {
+  "ru": "Ганноверская лошадь",
+  "en": "Hanoverian horse",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Garron": {
+  "ru": "",
+  "en": "Garron",
+  "country": "",
+  "kinds": [
+   "type of horse"
+  ]
+ },
+ "Gypsy Vanner": {
+  "ru": "Тинкер",
+  "en": "Gypsy Vanner horse",
+  "country": "Великобритания",
+  "kinds": [
+   "порода лошадей",
+   "таксон"
+  ]
+ },
+ "Hackney horse": {
+  "ru": "хакнэ",
+  "en": "Hackney horse",
+  "country": "Англия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Highland pony": {
+  "ru": "",
+  "en": "Highland pony",
+  "country": "Шотландия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Hackney pony": {
+  "ru": "",
+  "en": "Hackney pony",
+  "country": "Англия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Garrano": {
+  "ru": "",
+  "en": "Garrano",
+  "country": "Португалия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Galiceno": {
+  "ru": "",
+  "en": "Galiceno",
+  "country": "Мексика",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Galician Pony": {
+  "ru": "",
+  "en": "Galician Pony",
+  "country": "Испания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Foutanké": {
+  "ru": "",
+  "en": "Foutanké",
+  "country": "Сенегал",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Haflinger": {
+  "ru": "Хафлингер",
+  "en": "Haflinger",
+  "country": "Австрия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Florida Cracker Horse": {
+  "ru": "",
+  "en": "Florida Cracker Horse",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Freiberger": {
+  "ru": "",
+  "en": "Freiberger",
+  "country": "Швейцария",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Gotland Pony": {
+  "ru": "Готландский пони",
+  "en": "Gotland Pony",
+  "country": "Швеция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "French Chaser": {
+  "ru": "",
+  "en": "AQPS",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "French Saddle Pony": {
+  "ru": "",
+  "en": "French Saddle Pony",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Gelderland horse": {
+  "ru": "",
+  "en": "Gelderland horse",
+  "country": "Нидерланды",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Guoxia": {
+  "ru": "",
+  "en": "Chinese Guoxia",
+  "country": "Китай",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Galloway pony": {
+  "ru": "",
+  "en": "Galloway pony",
+  "country": "Великобритания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Gaited horse": {
+  "ru": "",
+  "en": "list of gaited horse breeds",
+  "country": "",
+  "kinds": [
+   "статья-список в проекте Викимедиа"
+  ]
+ },
+ "Friesian Sporthorse": {
+  "ru": "",
+  "en": "Friesian Sporthorse",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "German Riding Pony": {
+  "ru": "",
+  "en": "German Riding Pony",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Gayoe": {
+  "ru": "",
+  "en": "Gayoe",
+  "country": "Индонезия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Heavy warmblood": {
+  "ru": "",
+  "en": "Heavy warmblood",
+  "country": "",
+  "kinds": []
+ },
+ "Frederiksborger": {
+  "ru": "Фредериксборгская лошадь",
+  "en": "Frederiksborg horse",
+  "country": "Дания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Guizhou pony": {
+  "ru": "",
+  "en": "Guizhou pony",
+  "country": "Китай",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Heihe horse": {
+  "ru": "",
+  "en": "Heihe horse",
+  "country": "Китай",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Hirzai": {
+  "ru": "",
+  "en": "Hirzai",
+  "country": "Пакистан",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Heck horse": {
+  "ru": "Лошадь Хека",
+  "en": "Heck horse",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Furioso-North Star": {
+  "ru": "Фуриозо",
+  "en": "Furioso-North Star",
+  "country": "Венгрия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "French Trotter": {
+  "ru": "Французский рысак",
+  "en": "French Trotter",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Grade horse": {
+  "ru": "",
+  "en": "glossary of equestrian terms",
+  "country": "",
+  "kinds": [
+   "список терминов в проекте Викимедиа",
+   "статья-список в проекте Викимедиа",
+   "глоссарий"
+  ]
+ },
+ "Gidran": {
+  "ru": "",
+  "en": "Gidran",
+  "country": "Венгрия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Giara Horse": {
+  "ru": "",
+  "en": "Giara horse",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Hack (horse)": {
+  "ru": "",
+  "en": "Hack",
+  "country": "",
+  "kinds": [
+   "термин"
+  ]
+ },
+ "Henson horse": {
+  "ru": "",
+  "en": "Henson horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Hequ horse": {
+  "ru": "",
+  "en": "Hequ horse",
+  "country": "Тибет",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "German Classic Pony": {
+  "ru": "Немецкие классические пони",
+  "en": "German Classic Pony",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Haguard horse": {
+  "ru": "",
+  "en": "La Hague horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "German Trotter": {
+  "ru": "",
+  "en": "German Trotter",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "French Anglo-Arab": {
+  "ru": "",
+  "en": "French Anglo Arab",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Hessen horse": {
+  "ru": "",
+  "en": "Hessen horse",
+  "country": "",
+  "kinds": []
+ },
+ "Kinsky horse": {
+  "ru": "",
+  "en": "Kinsky horse",
+  "country": "Чехия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Konik": {
+  "ru": "Польский коник",
+  "en": "Konik",
+  "country": "Польша",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Icelandic horse": {
+  "ru": "Исландская лошадь",
+  "en": "Icelandic horse",
+  "country": "Исландия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Kaimanawa horses": {
+  "ru": "",
+  "en": "Kaimanawa horse",
+  "country": "Новая Зеландия",
+  "kinds": [
+   "порода лошадей",
+   "Цимаррон"
+  ]
+ },
+ "Iberian horse": {
+  "ru": "иберийская лошадь",
+  "en": "Iberian horse",
+  "country": "",
+  "kinds": []
+ },
+ "Holsteiner": {
+  "ru": "Голштинская (порода лошадей)",
+  "en": "Holsteiner horse",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Jennet": {
+  "ru": "",
+  "en": "jennet",
+  "country": "",
+  "kinds": []
+ },
+ "Irish Sport Horse": {
+  "ru": "",
+  "en": "Irish Sport Horse",
+  "country": "Ирландия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Karabakh horse": {
+  "ru": "Карабахская лошадь",
+  "en": "Karabakh horse",
+  "country": "Азербайджан",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Kabarda horse": {
+  "ru": "Кабардинская лошадь",
+  "en": "Kabarda horse",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Hucul Pony": {
+  "ru": "Гуцульский пони",
+  "en": "Hucul pony",
+  "country": "Румыния",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Kathiawari horse": {
+  "ru": "Катхиявари",
+  "en": "Kathiawari",
+  "country": "Индия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Kiger Mustang": {
+  "ru": "Кигер-мустанг",
+  "en": "Kiger Mustang",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Irish Draught": {
+  "ru": "Ирландская тяжелоупряжная",
+  "en": "Irish Draught",
+  "country": "Ирландия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Knabstrupper": {
+  "ru": "Кнабструппер",
+  "en": "Knabstrupper",
+  "country": "Дания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Kladruber": {
+  "ru": "Кладрубская лошадь",
+  "en": "Kladruber",
+  "country": "Чехия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Indian Country-bred": {
+  "ru": "",
+  "en": "Indian Country Bred",
+  "country": "Индия",
+  "kinds": [
+   "порода лошадей",
+   "группа лошадей"
+  ]
+ },
+ "Kisber Felver": {
+  "ru": "",
+  "en": "Kisber Felver",
+  "country": "Венгрия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Kerry bog pony": {
+  "ru": "",
+  "en": "Kerry Bog Pony",
+  "country": "Ирландия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Hungarian Warmblood": {
+  "ru": "",
+  "en": "Hungarian Sport Horse",
+  "country": "Венгрия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Hokkaido Pony": {
+  "ru": "",
+  "en": "Hokkaido Pony",
+  "country": "Япония",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Jutland horse": {
+  "ru": "",
+  "en": "Jutland horse",
+  "country": "Дания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Italian Heavy Draft": {
+  "ru": "",
+  "en": "Italian Heavy Draft",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Kentucky Mountain Saddle Horse": {
+  "ru": "",
+  "en": "Kentucky Mountain Saddle Horse",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Hispano-Árabe": {
+  "ru": "",
+  "en": "Hispano-Árabe",
+  "country": "Испания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Iomud": {
+  "ru": "",
+  "en": "Iomud",
+  "country": "Туркменистан",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Indian half-bred": {
+  "ru": "",
+  "en": "Indian Half-Bred",
+  "country": "Индия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Karabair": {
+  "ru": "",
+  "en": "Karabair",
+  "country": "Узбекистан",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Kazakh Horse": {
+  "ru": "Казахская лошадь",
+  "en": "Kazakh horse",
+  "country": "Казахстан",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Java Pony": {
+  "ru": "",
+  "en": "Java Pony",
+  "country": "Индонезия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Karacabey horse": {
+  "ru": "",
+  "en": "Karacabey horse",
+  "country": "Турция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Irish Hobby": {
+  "ru": "",
+  "en": "Irish Hobby",
+  "country": "Ирландия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Italian Trotter": {
+  "ru": "",
+  "en": "Italian Trotter",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Jaca Navarra": {
+  "ru": "",
+  "en": "Jaca Navarra",
+  "country": "Испания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Hispano-Bretón": {
+  "ru": "",
+  "en": "Hispano-Bretón",
+  "country": "Испания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "History of horse domestication theories": {
+  "ru": "",
+  "en": "history of horse domestication theories",
+  "country": "",
+  "kinds": [
+   "исторический аспект"
+  ]
+ },
+ "Jeju horse": {
+  "ru": "",
+  "en": "Jeju horse",
+  "country": "Республика Корея",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Kiso Horse": {
+  "ru": "",
+  "en": "Kiso",
+  "country": "Япония",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Kalmyk horse": {
+  "ru": "Калмыцкая лошадь",
+  "en": "Kalmyk horse",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Karachai horse": {
+  "ru": "Карачаевская лошадь",
+  "en": "Karachay horse",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Kundudo horse": {
+  "ru": "",
+  "en": "Kundido horse",
+  "country": "Эфиопия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Karelian pony": {
+  "ru": "",
+  "en": "Karelian horse",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Indonesian Racing Horse": {
+  "ru": "",
+  "en": "Indonesian Racing Horse",
+  "country": "Индонезия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Mangalarga Marchador": {
+  "ru": "",
+  "en": "Mangalarga Marchador",
+  "country": "Бразилия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Miniature horse": {
+  "ru": "мини-лошадь",
+  "en": "miniature horse",
+  "country": "",
+  "kinds": [
+   "type of horse"
+  ]
+ },
+ "Lipizzan": {
+  "ru": "Липицианская лошадь",
+  "en": "Lipizzaner",
+  "country": "Словения",
+  "kinds": [
+   "порода лошадей",
+   "традиционное знание"
+  ]
+ },
+ "Lusitano": {
+  "ru": "Лузитанская лошадь",
+  "en": "Lusitano",
+  "country": "Португалия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Mazury horse": {
+  "ru": "Великопольская лошадь",
+  "en": "Wielkopolski",
+  "country": "Польша",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Missouri Fox Trotter": {
+  "ru": "",
+  "en": "Missouri Fox Trotter",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "M'Bayar": {
+  "ru": "",
+  "en": "M'Bayar",
+  "country": "Сенегал",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Messara horse": {
+  "ru": "",
+  "en": "Messara",
+  "country": "Греция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Marwari horse": {
+  "ru": "Марварская лошадь",
+  "en": "Marwari horse",
+  "country": "Индия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Maremmano": {
+  "ru": "",
+  "en": "Maremmano",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Mangalarga": {
+  "ru": "",
+  "en": "Mangalarga",
+  "country": "Бразилия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Lundy Pony": {
+  "ru": "",
+  "en": "Lundy",
+  "country": "Великобритания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Manipuri Pony": {
+  "ru": "Пони Манипури",
+  "en": "Manipuri pony",
+  "country": "Индия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Kustanair": {
+  "ru": "Костанайская порода лошадей",
+  "en": "Kustanair",
+  "country": "Казахстан",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Lithuanian Heavy Draught": {
+  "ru": "",
+  "en": "Lithuanian Heavy Draught",
+  "country": "Литва",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Lokai": {
+  "ru": "Локайская порода",
+  "en": "Lokai",
+  "country": "Таджикистан",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Malopolski": {
+  "ru": "",
+  "en": "Malopolski",
+  "country": "Польша",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Latvian horse": {
+  "ru": "",
+  "en": "Latvian horse",
+  "country": "Латвия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Landais Pony": {
+  "ru": "",
+  "en": "Landais pony",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Mallorquín": {
+  "ru": "",
+  "en": "Mallorquín",
+  "country": "Испания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Misaki horse": {
+  "ru": "",
+  "en": "Misaki",
+  "country": "Япония",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Lijiang pony": {
+  "ru": "",
+  "en": "Lijiang pony",
+  "country": "Китай",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Miyako Pony": {
+  "ru": "",
+  "en": "Miyako horse",
+  "country": "Япония",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Mecklenburger": {
+  "ru": "",
+  "en": "Mecklenburger",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Marismeño": {
+  "ru": "",
+  "en": "Marismeño",
+  "country": "Испания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Losino horse": {
+  "ru": "",
+  "en": "Losino horse",
+  "country": "Испания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Monchino": {
+  "ru": "",
+  "en": "Monchino",
+  "country": "Испания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Menorquín horse": {
+  "ru": "",
+  "en": "Menorquín horse",
+  "country": "Испания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "List of horse breeds in DAD-IS": {
+  "ru": "",
+  "en": "list of horse breeds in DAD-IS",
+  "country": "",
+  "kinds": [
+   "статья-список в проекте Викимедиа"
+  ]
+ },
+ "Međimurje horse": {
+  "ru": "маракози",
+  "en": "Međimurje horse",
+  "country": "Хорватия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Mezen horse": {
+  "ru": "",
+  "en": "Mezen horse",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Limousin horse": {
+  "ru": "",
+  "en": "Limousin horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "M'Par": {
+  "ru": "",
+  "en": "M'Par",
+  "country": "Сенегал",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Kyrgyz Horse": {
+  "ru": "Киргизская лошадь",
+  "en": "Kyrgyz Horse",
+  "country": "Кыргызстан",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Luxembourg Warmblood": {
+  "ru": "",
+  "en": "Luxembourg Warmblood",
+  "country": "Люксембург",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Lac La Croix Indian Pony": {
+  "ru": "",
+  "en": "Lac La Croix Indian Pony",
+  "country": "Канада",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Ljutomer Trotter": {
+  "ru": "",
+  "en": "Ljutomer Trotter",
+  "country": "Словения",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Lavradeiro": {
+  "ru": "",
+  "en": "Lavradeiro",
+  "country": "Бразилия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Miquelon horse": {
+  "ru": "",
+  "en": "Miquelon horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Lombok horse": {
+  "ru": "",
+  "en": "Lombok Pony",
+  "country": "Индонезия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Kurdish horse": {
+  "ru": "",
+  "en": "Kurdish horse",
+  "country": "Турция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Merlerault": {
+  "ru": "",
+  "en": "Merlerault horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Meat horse": {
+  "ru": "",
+  "en": "Meat horse",
+  "country": "",
+  "kinds": []
+ },
+ "Marajoara (horse breed)": {
+  "ru": "",
+  "en": "Marajoara (horse breed)",
+  "country": "Бразилия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Morgan horse": {
+  "ru": "Морган",
+  "en": "Morgan horse",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Mustang": {
+  "ru": "Мустанг",
+  "en": "mustang",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Nez Perce Horse": {
+  "ru": "",
+  "en": "Nez Perce Horse",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "New Forest pony": {
+  "ru": "Нью-Форест-пони",
+  "en": "New Forest pony",
+  "country": "Великобритания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Oldenburger": {
+  "ru": "Ольденбургская лошадь",
+  "en": "Oldenburg horse",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Narragansett Pacer": {
+  "ru": "",
+  "en": "Narragansett Pacer",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "National Show Horse": {
+  "ru": "",
+  "en": "National Show Horse",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Noma horse": {
+  "ru": "",
+  "en": "Noma pony",
+  "country": "Япония",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Morab": {
+  "ru": "",
+  "en": "Morab",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Nokota horse": {
+  "ru": "",
+  "en": "Nokota horse",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Newfoundland pony": {
+  "ru": "",
+  "en": "Newfoundland pony",
+  "country": "Канада",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Murgese": {
+  "ru": "",
+  "en": "Murgese",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Mongolian Horse": {
+  "ru": "Монгольская лошадь",
+  "en": "Mongolian horse",
+  "country": "Монголия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Nordlandshest/ Lyngshest": {
+  "ru": "",
+  "en": "Nordlandshest/Lyngshest",
+  "country": "Норвегия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Noriker horse": {
+  "ru": "Пинцгауская лошадь",
+  "en": "Noriker horse",
+  "country": "Австрия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Orlov Trotter": {
+  "ru": "Орловский рысак",
+  "en": "Orlov Trotter",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Novokirghiz": {
+  "ru": "",
+  "en": "Novokirghiz",
+  "country": "Кыргызстан",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Mérens horse": {
+  "ru": "",
+  "en": "Mérens horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "North Swedish horse": {
+  "ru": "",
+  "en": "North Swedish Horse",
+  "country": "Швеция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Nonius horse": {
+  "ru": "Нониус (порода)",
+  "en": "Nonius horse",
+  "country": "Венгрия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Norfolk Trotter": {
+  "ru": "",
+  "en": "Norfolk Trotter",
+  "country": "Англия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Old English Black": {
+  "ru": "",
+  "en": "Old English Black",
+  "country": "Великобритания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Nisean horse": {
+  "ru": "Нисейские лошади",
+  "en": "Nisean horse",
+  "country": "Держава Ахеменидов",
+  "kinds": [
+   "порода лошадей",
+   "вымершее животное"
+  ]
+ },
+ "Mountain and moorland pony breeds": {
+  "ru": "",
+  "en": "Mountain and moorland pony breeds",
+  "country": "",
+  "kinds": []
+ },
+ "Neapolitan horse": {
+  "ru": "",
+  "en": "Neapolitan horse",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Narym Pony": {
+  "ru": "Нарымская лошадь",
+  "en": "Narym Pony",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Nooitgedachter": {
+  "ru": "",
+  "en": "Nooitgedacht pony",
+  "country": "ЮАР",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Oriental horse": {
+  "ru": "Чистокровные породы лошадей",
+  "en": "Oriental horse",
+  "country": "",
+  "kinds": []
+ },
+ "Namib Desert Horse": {
+  "ru": "",
+  "en": "Namib Desert Horse",
+  "country": "Намибия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Nangchen horse": {
+  "ru": "",
+  "en": "Nangchen horse",
+  "country": "Китай",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Moyle horse": {
+  "ru": "",
+  "en": "Moyle horse",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "New Zealand Warmblood Horse Association": {
+  "ru": "",
+  "en": "New Zealand Warmblood Horse Association",
+  "country": "",
+  "kinds": [
+   "ассоциация"
+  ]
+ },
+ "Monterufolino": {
+  "ru": "",
+  "en": "Monterufolino",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Navarrin horse": {
+  "ru": "",
+  "en": "Navarrin horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Nivernais horse": {
+  "ru": "",
+  "en": "Nivernais horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Norman Cob": {
+  "ru": "",
+  "en": "Norman Cob",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "North American Sportpony": {
+  "ru": "",
+  "en": "NorthAmerican Sportpony",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Murakoz horse": {
+  "ru": "маракози",
+  "en": "Međimurje horse",
+  "country": "Хорватия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Mountain Pleasure Horse": {
+  "ru": "",
+  "en": "Mountain Pleasure Horse",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "North American Single-footing Horse": {
+  "ru": "",
+  "en": "list of North American horse breeds",
+  "country": "",
+  "kinds": [
+   "статья-список в проекте Викимедиа"
+  ]
+ },
+ "Novoolexandrian Draught": {
+  "ru": "",
+  "en": "Novoolexandrian Draught",
+  "country": "Украина",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Namaqua Pony": {
+  "ru": "",
+  "en": "Namaqua Pony",
+  "country": "ЮАР",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Nordestino (horse)": {
+  "ru": "",
+  "en": "Northeastern horse",
+  "country": "Бразилия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "New Altai": {
+  "ru": "Новоалтайская лошадь",
+  "en": "Chara",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Moravian Warmblood": {
+  "ru": "",
+  "en": "Moravian Warmblood",
+  "country": "",
+  "kinds": []
+ },
+ "Przewalski's horse": {
+  "ru": "лошадь Пржевальского",
+  "en": "Przewalski's horse",
+  "country": "",
+  "kinds": [
+   "таксон"
+  ]
+ },
+ "Peruvian Paso": {
+  "ru": "Перуанский пасо",
+  "en": "Peruvian Paso",
+  "country": "Перу",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Paso Fino": {
+  "ru": "Пасо-фино",
+  "en": "Paso Fino",
+  "country": "Пуэрто-Рико",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Percheron": {
+  "ru": "Першерон",
+  "en": "Percheron",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Palfrey": {
+  "ru": "",
+  "en": "palfrey",
+  "country": "",
+  "kinds": []
+ },
+ "Pozan": {
+  "ru": "Великопольская лошадь",
+  "en": "Wielkopolski",
+  "country": "Польша",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Riding Pony": {
+  "ru": "",
+  "en": "Riding Pony",
+  "country": "Великобритания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Pony of the Americas": {
+  "ru": "",
+  "en": "Pony of the Americas",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Quarab": {
+  "ru": "",
+  "en": "Quarab",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Qatgani": {
+  "ru": "",
+  "en": "Qatgani",
+  "country": "Афганистан",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Priob": {
+  "ru": "Приобская лошадь",
+  "en": "Ob pony",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Polo pony": {
+  "ru": "",
+  "en": "Polo pony",
+  "country": "",
+  "kinds": []
+ },
+ "Pottok": {
+  "ru": "",
+  "en": "Pottok",
+  "country": "Испания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Peneia Pony": {
+  "ru": "",
+  "en": "Peneia Pony",
+  "country": "Греция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Pindos Pony": {
+  "ru": "Пиндос",
+  "en": "Pindos Pony",
+  "country": "Греция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Racking horse": {
+  "ru": "",
+  "en": "Racking horse",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Poney du Logone": {
+  "ru": "",
+  "en": "Poney du Logone",
+  "country": "Чад",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Rhenish German Coldblood": {
+  "ru": "",
+  "en": "Rhenish-German Cold-Blood",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей",
+   "тяжеловозы"
+  ]
+ },
+ "Pleven horse": {
+  "ru": "",
+  "en": "Pleven horse",
+  "country": "Болгария",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Puerto Rican Paso Fino": {
+  "ru": "",
+  "en": "Puerto Rican Paso Fino",
+  "country": "",
+  "kinds": []
+ },
+ "Poitevin horse": {
+  "ru": "",
+  "en": "Poitevin horse",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Ostfriesen and Alt-Oldenburger": {
+  "ru": "",
+  "en": "Ostfriesen and Alt-Oldenburger",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Petiso Argentino": {
+  "ru": "",
+  "en": "Petiso Argentino",
+  "country": "Аргентина",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Riding horse": {
+  "ru": "ездовая лошадь",
+  "en": "riding horse",
+  "country": "",
+  "kinds": [
+   "роль животного",
+   "группа лошадей"
+  ]
+ },
+ "Rhinelander horse": {
+  "ru": "",
+  "en": "Rhinelander horse",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Quarter pony": {
+  "ru": "",
+  "en": "Quarter pony",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Purosangue Orientale": {
+  "ru": "",
+  "en": "Purosangue Orientale",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Persano horse": {
+  "ru": "",
+  "en": "Persano horse",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Pintabian": {
+  "ru": "",
+  "en": "Pintabian",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Retuerta horse": {
+  "ru": "",
+  "en": "Retuerta horse",
+  "country": "Испания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Pentro horse": {
+  "ru": "",
+  "en": "Pentro horse",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Pryor Mountain Mustang": {
+  "ru": "",
+  "en": "Pryor Mountain Mustang",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Part-Arabian": {
+  "ru": "Arabisches Halbblut",
+  "en": "partbred Arabian",
+  "country": "",
+  "kinds": [
+   "type of horse"
+  ]
+ },
+ "Posavac": {
+  "ru": "",
+  "en": "Posavac horse",
+  "country": "Хорватия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Pampa horse": {
+  "ru": "",
+  "en": "Pampa Horse",
+  "country": "Бразилия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Polish Half-bred": {
+  "ru": "",
+  "en": "Polish Halfbred Horse",
+  "country": "Польша",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Pfalz-ardenner": {
+  "ru": "",
+  "en": "Palatinate-Ardennes",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Orlov-Rostopchin": {
+  "ru": "Русская верховая",
+  "en": "Orlov-Rostopchin Sport Horse",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Pónei da Terceira": {
+  "ru": "",
+  "en": "Pónei da Terceira",
+  "country": "Португалия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Polish Coldblood": {
+  "ru": "",
+  "en": "Polish Coldblood",
+  "country": "Польша",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Pirinenc Català": {
+  "ru": "",
+  "en": "Pirenenc Català",
+  "country": "Испания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Pantaneiro (horse breed)": {
+  "ru": "",
+  "en": "Pantaneiro",
+  "country": "Бразилия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Puruca": {
+  "ru": "",
+  "en": "Puruca",
+  "country": "Бразилия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Piquira": {
+  "ru": "",
+  "en": "",
+  "country": "Бразилия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Shetland pony": {
+  "ru": "Шетландский пони",
+  "en": "Shetland pony",
+  "country": "Шотландия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Shire horse": {
+  "ru": "шайр",
+  "en": "Shire horse",
+  "country": "Англия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Selle Français": {
+  "ru": "Французский сель",
+  "en": "Selle Français",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей",
+   "Племенная книга"
+  ]
+ },
+ "Russian Don": {
+  "ru": "Донская лошадь",
+  "en": "Russian Don",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Sorraia": {
+  "ru": "",
+  "en": "Sorraia",
+  "country": "Португалия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Rocky Mountain Horse": {
+  "ru": "Лошадь Скалистых гор",
+  "en": "Rocky Mountain Horse",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Spanish Mustang": {
+  "ru": "Испанский мустанг",
+  "en": "Spanish Mustang",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Russian Trotter": {
+  "ru": "русский рысак",
+  "en": "Russian Trotter",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Skyros Pony": {
+  "ru": "",
+  "en": "Skyros Pony",
+  "country": "Греция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Sandalwood Pony": {
+  "ru": "",
+  "en": "Sandalwood Pony",
+  "country": "Индонезия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Sport horse": {
+  "ru": "",
+  "en": "sport horse",
+  "country": "",
+  "kinds": [
+   "workhorse"
+  ]
+ },
+ "Shagya Arabian": {
+  "ru": "",
+  "en": "Shagya Arabian",
+  "country": "Венгрия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Rouncey": {
+  "ru": "",
+  "en": "Rouncey",
+  "country": "",
+  "kinds": []
+ },
+ "Soviet Heavy Draft": {
+  "ru": "советский тяжеловоз",
+  "en": "Soviet Heavy Draft",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Sokolski horse": {
+  "ru": "",
+  "en": "Sokolsky horse",
+  "country": "Польша",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Sable Island Pony": {
+  "ru": "",
+  "en": "Sable Island Pony",
+  "country": "Канада",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Salernitano": {
+  "ru": "",
+  "en": "Salerno horse",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Russian Heavy Draft": {
+  "ru": "Русский тяжеловоз",
+  "en": "Russian Heavy Draft",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Sanfratellano": {
+  "ru": "",
+  "en": "San Fratello horse",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Sardinian Anglo-Arab": {
+  "ru": "",
+  "en": "Sardinian Anglo-Arab",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Rottaler": {
+  "ru": "",
+  "en": "Rottaler",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Spanish Jennet Horse": {
+  "ru": "",
+  "en": "Spanish Jennet Horse",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Riwoche horse": {
+  "ru": "",
+  "en": "Riwoche horse",
+  "country": "Тибет",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Siciliano indigeno": {
+  "ru": "",
+  "en": "Siciliano indigeno",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Sella Italiano": {
+  "ru": "",
+  "en": "Sella Italiano",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Spanish Norman": {
+  "ru": "",
+  "en": "Spanish-Norman horse",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Sarcidano horse": {
+  "ru": "",
+  "en": "Sarcidano horse",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Romanian Sporthorse": {
+  "ru": "",
+  "en": "Romanian Sporthorse",
+  "country": "Румыния",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Samolaco horse": {
+  "ru": "",
+  "en": "Samolaco horse",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Scandinavian Coldblood Trotter": {
+  "ru": "",
+  "en": "Coldblood trotter",
+  "country": "Швеция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Silesian horse": {
+  "ru": "",
+  "en": "Silesian horse",
+  "country": "Польша",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Schleswig Coldblood": {
+  "ru": "",
+  "en": "Schleswig horse",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "South German Coldblood": {
+  "ru": "",
+  "en": "Oberlander horse",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Spiti Horse": {
+  "ru": "Лошадь Спити",
+  "en": "Spiti Horse",
+  "country": "Индия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Senner": {
+  "ru": "",
+  "en": "Senner",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Shan Horse": {
+  "ru": "",
+  "en": "Shan Horse",
+  "country": "Мьянма",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Santa Cruz Island horse": {
+  "ru": "",
+  "en": "Santa Cruz Island horse",
+  "country": "",
+  "kinds": [
+   "Цимаррон"
+  ]
+ },
+ "Spanish Barb": {
+  "ru": "",
+  "en": "list of North American horse breeds",
+  "country": "",
+  "kinds": [
+   "статья-список в проекте Викимедиа"
+  ]
+ },
+ "Spanish Trotter": {
+  "ru": "",
+  "en": "Spanish Trotter",
+  "country": "Испания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Sindhi horse": {
+  "ru": "",
+  "en": "Sindhi horse",
+  "country": "",
+  "kinds": []
+ },
+ "Slovenian Cold-blood": {
+  "ru": "",
+  "en": "Slovenian Cold-blood",
+  "country": "Словения",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Saklawi horse": {
+  "ru": "сиглави",
+  "en": "Saklawi",
+  "country": "",
+  "kinds": []
+ },
+ "Shandan horse": {
+  "ru": "",
+  "en": "Shandan horse",
+  "country": "Китай",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Spanish Sport Horse": {
+  "ru": "",
+  "en": "Spanish Sport Horse",
+  "country": "Испания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Trakehner": {
+  "ru": "Тракененская лошадь",
+  "en": "Trakehner",
+  "country": "Пруссия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Warmblood": {
+  "ru": "Теплокровная порода",
+  "en": "warmblood",
+  "country": "",
+  "kinds": []
+ },
+ "Standardbred": {
+  "ru": "Стандартбредная лошадь",
+  "en": "Standardbred",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Waler": {
+  "ru": "",
+  "en": "Waler horse",
+  "country": "Австралия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Tennessee Walking Horse": {
+  "ru": "Теннессийская прогулочная лошадь",
+  "en": "Tennessee Walking Horse",
+  "country": "Теннесси",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Suffolk Punch": {
+  "ru": "Суффолькская лошадь",
+  "en": "Suffolk Punch",
+  "country": "Англия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Turkoman Horse": {
+  "ru": "",
+  "en": "Turkoman horse",
+  "country": "Турция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Tersk horse": {
+  "ru": "Терская лошадь",
+  "en": "Tersk horse",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Vyatka horse": {
+  "ru": "Вятская лошадь",
+  "en": "Vyatka horse",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Ukrainian Riding Horse": {
+  "ru": "украинская верховая",
+  "en": "Ukrainian Riding Horse",
+  "country": "Украина",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Tibetan Pony": {
+  "ru": "",
+  "en": "Tibetan pony",
+  "country": "Тибет",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Sumba and Sumbawa Pony": {
+  "ru": "",
+  "en": "Sumbawa Pony",
+  "country": "Индонезия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Timor Pony": {
+  "ru": "",
+  "en": "Timor Pony",
+  "country": "Восточный Тимор",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Swedish Warmblood": {
+  "ru": "",
+  "en": "Swedish Warmblood",
+  "country": "Швеция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Swiss Warmblood": {
+  "ru": "",
+  "en": "Swiss Warmblood",
+  "country": "Швейцария",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Trait Du Nord": {
+  "ru": "",
+  "en": "Trait du Nord",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Swedish Ardennes": {
+  "ru": "",
+  "en": "Swedish Ardennes",
+  "country": "Швеция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Spotted Saddle Horse": {
+  "ru": "",
+  "en": "Spotted Saddle horse",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Vladimir Heavy Draft": {
+  "ru": "Владимирский тяжеловоз",
+  "en": "Vladimir Heavy Draft",
+  "country": "Россия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Tori horse": {
+  "ru": "",
+  "en": "Tori horse",
+  "country": "Эстония",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Stock horse": {
+  "ru": "",
+  "en": "stock horse",
+  "country": "",
+  "kinds": []
+ },
+ "Tawleed": {
+  "ru": "",
+  "en": "Tawleed",
+  "country": "Судан",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Virginia highlander": {
+  "ru": "",
+  "en": "Virginia Highlander",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Unmol Horse": {
+  "ru": "",
+  "en": "Unmol Horse",
+  "country": "Пакистан",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Uzunyayla": {
+  "ru": "",
+  "en": "Uzunyayla",
+  "country": "Турция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Ventasso horse": {
+  "ru": "",
+  "en": "Ventasso horse",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Taishū horse": {
+  "ru": "",
+  "en": "Taishuh",
+  "country": "Япония",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Steppe horse (disambiguation)": {
+  "ru": "",
+  "en": "Steppe horse",
+  "country": "",
+  "kinds": [
+   "страница значений в проекте Викимедиа"
+  ]
+ },
+ "Thoroughbred": {
+  "ru": "чистокровная верховая",
+  "en": "Thoroughbred",
+  "country": "Великобритания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Vlaamperd": {
+  "ru": "",
+  "en": "Vlaamperd",
+  "country": "ЮАР",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Tolfetano": {
+  "ru": "",
+  "en": "Tolfetano",
+  "country": "Италия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Tokara horse": {
+  "ru": "",
+  "en": "Tokara horse",
+  "country": "Япония",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Warlander": {
+  "ru": "",
+  "en": "Warlander",
+  "country": "Австралия",
+  "kinds": [
+   "порода лошадей",
+   "порода"
+  ]
+ },
+ "Tiger Horse": {
+  "ru": "",
+  "en": "list of North American horse breeds",
+  "country": "",
+  "kinds": [
+   "статья-список в проекте Викимедиа"
+  ]
+ },
+ "Strelets Arab": {
+  "ru": "",
+  "en": "Strelets",
+  "country": "Украина",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Tswana (horse)": {
+  "ru": "",
+  "en": "Horses in Botswana",
+  "country": "",
+  "kinds": [
+   "аспект в географическом регионе"
+  ]
+ },
+ "Tuva horse": {
+  "ru": "",
+  "en": "Tuva",
+  "country": "Тыва",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Tushetian horse": {
+  "ru": "",
+  "en": "Tusheti horse",
+  "country": "Грузия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Sudanese Country-Bred": {
+  "ru": "",
+  "en": "Sudan Country-Bred",
+  "country": "Судан",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Ujumqin horse": {
+  "ru": "",
+  "en": "Ujumqin",
+  "country": "Китай",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Venezuelan Criollo horse": {
+  "ru": "",
+  "en": "Venezuelan Criollo",
+  "country": "Венесуэла",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Trait du Maine": {
+  "ru": "",
+  "en": "Maine",
+  "country": "Франция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Yorkshire Coach Horse": {
+  "ru": "Кливлендская гнедая",
+  "en": "Cleveland Bay",
+  "country": "Англия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Wielkopolski": {
+  "ru": "Великопольская лошадь",
+  "en": "Wielkopolski",
+  "country": "Польша",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Yili horse": {
+  "ru": "",
+  "en": "Yili horse",
+  "country": "Китай",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Württemberger": {
+  "ru": "",
+  "en": "Württemberger",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Welsh Pony and Cob": {
+  "ru": "Уэльский пони",
+  "en": "Welsh Pony and Cob",
+  "country": "Уэльс",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Žemaitukas": {
+  "ru": "жемайтская лошадь",
+  "en": "Žemaitukas",
+  "country": "Литва",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Welara": {
+  "ru": "",
+  "en": "Welara",
+  "country": "США",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Zaniskari": {
+  "ru": "Пони Занскари",
+  "en": "Zaniskari",
+  "country": "Индия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Öland horse": {
+  "ru": "Готландский пони",
+  "en": "Gotland Pony",
+  "country": "Швеция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Yonaguni horse": {
+  "ru": "",
+  "en": "Yonaguni horse",
+  "country": "Япония",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Westphalian horse": {
+  "ru": "",
+  "en": "Westphalian horse",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Xilingol horse": {
+  "ru": "",
+  "en": "Xilingol horse",
+  "country": "Китай",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Windsor Grey": {
+  "ru": "",
+  "en": "Windsor Grey",
+  "country": "Великобритания",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Zweibrücker": {
+  "ru": "",
+  "en": "Zweibrücker",
+  "country": "Германия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Yakutian horse": {
+  "ru": "Якутская лошадь",
+  "en": "Yakutian horse",
+  "country": "Якутия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Western Sudan pony": {
+  "ru": "",
+  "en": "Western Sudan pony",
+  "country": "Судан",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Zangersheide": {
+  "ru": "",
+  "en": "Zangersheide",
+  "country": "Бельгия",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Yushu horse": {
+  "ru": "",
+  "en": "Yushu",
+  "country": "Китай",
+  "kinds": [
+   "порода лошадей"
+  ]
+ },
+ "Zakynthos horse": {
+  "ru": "",
+  "en": "Zanthe horse",
+  "country": "Греция",
+  "kinds": [
+   "порода лошадей"
+  ]
+ }
+}

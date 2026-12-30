@@ -30,6 +30,8 @@ def plural(n: int, one: str, few: str, many: str) -> str:
 
 
 def total_label(total: int) -> str:
+    if total >= 100:
+        return f'{total} пород и видов'
     return (f'{total} {plural(total, "порода", "породы", "пород")} и '
             f'{plural(total, "вид", "вида", "видов")}')
 
