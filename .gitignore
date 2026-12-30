@@ -7,3 +7,13 @@ desktop.ini
 .vscode/
 .idea/
 *.swp
+
+# Артефакты сборки и локальное окружение
+skills/
+node_modules/
+.env
+db/
+repo/
+upload
+__pycache__/
+*.pyc

@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Какой ты кот по породе? — 79 пород с реальными фото</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                        display: ['Nunito', 'system-ui', '-apple-system', 'sans-serif'],
+                    },
+                    colors: {
+                        cream: { 50: '#FFFDF9', 100: '#FDF6EC', 200: '#F8E8D4', 300: '#F0D4B4' },
+                        terracotta: { 400: '#E58A65', 500: '#D9724B', 600: '#C05B36' },
+                        espresso: { 700: '#5C473D', 800: '#3E2F28', 900: '#2A1F1A' }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { background-color: #FDF6EC; color: #3E2F28; -webkit-tap-highlight-color: transparent; }
+
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+        .animate-fade-in { animation: fadeInUp 0.36s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+
+        @keyframes shimmer { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+        .shimmer-bg { background: linear-gradient(90deg, #F8E8D4 25%, #FFFDF9 50%, #F8E8D4 75%); background-size: 200% 100%; animation: shimmer 1.5s infinite linear; }
+
+        @keyframes pawFloat { 0%, 100% { transform: translateY(0) scale(1); opacity: 0.75; } 50% { transform: translateY(-6px) scale(1.08); opacity: 1; } }
+        .paw-float { animation: pawFloat 1.4s infinite ease-in-out; }
+
+        .cozy-card { background: #FFFDF9; box-shadow: 0 12px 32px -8px rgba(92, 71, 61, 0.09), 0 4px 12px -4px rgba(92, 71, 61, 0.04); border: 1px solid rgba(240, 212, 180, 0.6); }
+
+        .answer-btn { transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1); }
+        .answer-btn:hover { transform: translateY(-2px); border-color: #E58A65; background-color: #FFF8F0; }
+        .answer-btn:active { transform: scale(0.985); }
+        .answer-btn.selected { border-color: #D9724B; background-color: #FFF1E6; box-shadow: 0 0 0 2px rgba(217, 114, 75, 0.22); }
+
+        .trait-fill { transition: width 0.85s cubic-bezier(0.22, 1, 0.36, 1); }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-center p-3.5 sm:p-6 relative overflow-x-hidden">
+
+    <div class="fixed -top-24 -left-24 w-72 h-72 bg-cream-200/70 rounded-full blur-3xl pointer-events-none -z-10"></div>
+    <div class="fixed -bottom-24 -right-24 w-80 h-80 bg-orange-100/70 rounded-full blur-3xl pointer-events-none -z-10"></div>
+
+    <main class="w-full max-w-xl mx-auto">
+
+        <!-- ==================== 1. СТАРТОВЫЙ ЭКРАН ==================== -->
+        <section id="screen-start" class="cozy-card rounded-3xl p-6 sm:p-9 text-center animate-fade-in">
+            <div class="w-20 h-20 mx-auto mb-5 rounded-2xl bg-cream-100 border border-cream-200 flex items-center justify-center text-4xl shadow-inner">🐾</div>
+            <span class="inline-block px-3.5 py-1 rounded-full bg-cream-200/80 text-espresso-700 text-xs font-semibold tracking-wide uppercase mb-3">Реальные фото • 79 пород мира</span>
+            <h1 class="font-display text-3xl sm:text-4xl font-extrabold text-espresso-900 leading-tight mb-3">Какой ты кот по породе?</h1>
+            <p class="text-espresso-700 text-sm sm:text-base leading-relaxed mb-7">
+                Ответь на <strong class="text-espresso-900">10 вопросов</strong> — алгоритм составит твой 6-мерный профиль характера, сравнит его со всеми признанными породами мира и покажет <strong class="text-espresso-900">реальные фотографии</strong> твоего кошачьего двойника.
+            </p>
+            <div class="grid grid-cols-2 gap-2.5 mb-7 text-left">
+                <div class="bg-cream-100/90 rounded-2xl p-3 flex items-center gap-2.5 border border-cream-200/70">
+                    <span class="text-lg">🧬</span>
+                    <span class="text-xs font-medium text-espresso-800">Точный % совпадения и топ-3 породы</span>
+                </div>
+                <div class="bg-cream-100/90 rounded-2xl p-3 flex items-center gap-2.5 border border-cream-200/70">
+                    <span class="text-lg">📷</span>
+                    <span class="text-xs font-medium text-espresso-800">100% реальные фото котов (TheCatAPI)</span>
+                </div>
+            </div>
+            <div class="space-y-3">
+                <button id="btn-start" class="w-full py-4 px-6 rounded-2xl bg-terracotta-500 hover:bg-terracotta-600 active:scale-[0.98] text-white font-semibold text-base shadow-lg shadow-terracotta-500/25 transition-all cursor-pointer">
+                    Пройти тест (10 вопросов)
+                </button>
+                <button id="btn-open-catalog-start" class="w-full py-3.5 px-6 rounded-2xl bg-cream-100 hover:bg-cream-200/80 active:scale-[0.98] text-espresso-900 font-semibold text-sm border border-cream-200 transition-all cursor-pointer flex items-center justify-center gap-2">
+                    <span>📚</span>
+                    <span>Каталог всех пород (<span class="breed-count-label">79</span>)</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- ==================== 2. ЭКРАН ВОПРОСОВ ==================== -->
+        <section id="screen-quiz" class="hidden cozy-card rounded-3xl p-5 sm:p-8">
+            <div class="flex items-center justify-between mb-4">
+                <button id="btn-back" class="inline-flex items-center gap-1.5 text-sm font-medium text-espresso-700 hover:text-espresso-900 py-1.5 px-2.5 -ml-2.5 rounded-xl hover:bg-cream-100 transition-colors cursor-pointer disabled:opacity-30 disabled:pointer-events-none">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+                    Назад
+                </button>
+                <span id="question-counter" class="text-xs font-semibold text-espresso-700 bg-cream-100 px-3 py-1 rounded-full border border-cream-200">Вопрос 1 из 10</span>
+            </div>
+            <div class="w-full h-2.5 bg-cream-200/80 rounded-full overflow-hidden mb-6">
+                <div id="progress-bar" class="h-full bg-terracotta-500 rounded-full transition-all duration-300 ease-out" style="width: 10%"></div>
+            </div>
+            <div id="question-container">
+                <h2 id="question-text" class="font-display text-xl sm:text-2xl font-extrabold text-espresso-900 leading-snug mb-5"></h2>
+                <div id="answers-list" class="space-y-2.5"></div>
+            </div>
+        </section>
+
+        <!-- ==================== 3. ЭКРАН РЕЗУЛЬТАТА ==================== -->
+        <section id="screen-result" class="hidden cozy-card rounded-3xl p-5 sm:p-8 animate-fade-in">
+            <div id="result-top-nav" class="hidden items-center justify-between mb-4">
+                <button id="btn-back-to-catalog" class="inline-flex items-center gap-1.5 text-sm font-semibold text-espresso-700 hover:text-espresso-900 py-1.5 px-3 -ml-2 rounded-xl hover:bg-cream-100 transition-colors cursor-pointer">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+                    К каталогу пород
+                </button>
+                <span class="text-xs font-semibold text-espresso-700 bg-cream-100 px-2.5 py-1 rounded-full border border-cream-200">Карточка породы</span>
+            </div>
+
+            <div class="text-center mb-5">
+                <div class="flex flex-wrap items-center justify-center gap-2 mb-2">
+                    <span id="result-match-badge" class="hidden px-3 py-1 rounded-full bg-terracotta-500 text-white text-xs font-bold shadow-sm">Совпадение 94%</span>
+                    <span id="result-coat-badge" class="px-3 py-1 rounded-full bg-cream-200/80 text-espresso-800 text-xs font-semibold">Короткошёрстная</span>
+                    <span id="result-origin-badge" class="px-3 py-1 rounded-full bg-cream-100 text-espresso-700 text-xs font-semibold border border-cream-200">🌍 Страна</span>
+                </div>
+                <h2 id="result-title" class="font-display text-2xl sm:text-3xl font-extrabold text-espresso-900 leading-tight"></h2>
+                <p id="result-en-name" class="text-xs font-medium text-espresso-700/80 mt-0.5"></p>
+                <p id="result-archetype" class="text-sm font-semibold text-terracotta-600 mt-1.5"></p>
+            </div>
+
+            <div class="relative w-full aspect-[4/3] rounded-2xl bg-cream-100 border border-cream-200 overflow-hidden mb-3 flex items-center justify-center">
+                <div id="photo-skeleton" class="absolute inset-0 shimmer-bg flex flex-col items-center justify-center p-6 text-center z-10">
+                    <span class="paw-float text-4xl mb-2 inline-block">🐾</span>
+                    <p class="text-sm font-semibold text-espresso-800">Загружаем реальное фото...</p>
+                </div>
+                <div id="photo-error" class="hidden absolute inset-0 bg-cream-100 flex flex-col items-center justify-center p-6 text-center z-10">
+                    <span class="text-4xl mb-2">😿</span>
+                    <p class="text-sm font-semibold text-espresso-800 mb-1">Не удалось загрузить фото</p>
+                    <p class="text-xs text-espresso-700/80 mb-3">Проверьте подключение к интернету</p>
+                    <button id="btn-retry-photo" type="button" class="px-4 py-2 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white text-xs font-semibold transition-colors cursor-pointer">Повторить загрузку</button>
+                </div>
+                <img id="cat-photo" src="" alt="Фото породы кота" referrerpolicy="no-referrer" class="hidden w-full h-full object-cover animate-fade-in">
+            </div>
+
+            <div class="flex flex-wrap items-center justify-center gap-2 mb-5">
+                <button id="btn-next-photo" type="button" class="inline-flex items-center gap-1.5 text-xs font-semibold text-espresso-800 hover:text-terracotta-600 py-2 px-4 rounded-xl bg-cream-100 hover:bg-cream-200/80 border border-cream-200 transition-colors cursor-pointer disabled:opacity-45 disabled:pointer-events-none">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                    <span id="btn-next-photo-text">Другое фото</span>
+                </button>
+                <a id="btn-google-images" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-terracotta-600 hover:text-terracotta-500 py-2 px-4 rounded-xl bg-cream-100 hover:bg-cream-200/80 border border-cream-200 transition-colors">
+                    <span>Смотреть в Google Картинках ↗</span>
+                </a>
+            </div>
+
+            <div class="bg-cream-100/85 rounded-2xl p-4 sm:p-5 border border-cream-200/70 mb-5">
+                <p id="result-description" class="text-sm sm:text-[15px] text-espresso-800 leading-relaxed"></p>
+            </div>
+
+            <div id="runner-ups-section" class="hidden mb-6">
+                <h3 class="text-xs font-bold uppercase tracking-wider text-espresso-700 mb-2.5">Также тебе близки</h3>
+                <div id="runner-ups-list" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+            </div>
+
+            <div class="mb-7 space-y-3">
+                <h3 class="text-xs font-bold uppercase tracking-wider text-espresso-700 mb-2">Профиль характера</h3>
+                <div id="traits-container" class="space-y-3"></div>
+            </div>
+
+            <div class="space-y-2.5">
+                <button id="btn-share" type="button" class="w-full py-3.5 px-5 rounded-2xl bg-terracotta-500 hover:bg-terracotta-600 active:scale-[0.98] text-white font-semibold text-sm sm:text-base shadow-md shadow-terracotta-500/20 transition-all flex items-center justify-center gap-2 cursor-pointer">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"/></svg>
+                    Поделиться с другом
+                </button>
+                <button id="btn-download" type="button" disabled class="w-full py-3.5 px-5 rounded-2xl bg-cream-200/85 hover:bg-cream-200 active:scale-[0.98] text-espresso-900 font-semibold text-sm sm:text-base transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-45 disabled:pointer-events-none">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+                    Скачать карточку (PNG)
+                </button>
+                <div class="grid grid-cols-2 gap-2.5 pt-1">
+                    <button id="btn-open-catalog-result" type="button" class="py-3 px-4 rounded-2xl bg-cream-100 hover:bg-cream-200/70 text-espresso-800 font-semibold text-xs sm:text-sm border border-cream-200 transition-colors cursor-pointer">📚 Открыть каталог</button>
+                    <button id="btn-restart" type="button" class="py-3 px-4 rounded-2xl text-espresso-700 hover:bg-cream-100 font-semibold text-xs sm:text-sm transition-colors cursor-pointer">🔄 Пройти заново</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 4. КАТАЛОГ ==================== -->
+        <section id="screen-catalog" class="hidden cozy-card rounded-3xl p-5 sm:p-7 animate-fade-in">
+            <div class="flex items-center justify-between mb-4">
+                <button id="btn-catalog-home" type="button" class="inline-flex items-center gap-1.5 text-sm font-semibold text-espresso-700 hover:text-espresso-900 py-1.5 px-2.5 -ml-2 rounded-xl hover:bg-cream-100 transition-colors cursor-pointer">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+                    Назад
+                </button>
+                <span id="catalog-count-badge" class="text-xs font-semibold text-espresso-700 bg-cream-100 px-3 py-1 rounded-full border border-cream-200">Показано: 79</span>
+            </div>
+            <h2 class="font-display text-2xl font-extrabold text-espresso-900 mb-3">Каталог всех пород</h2>
+            <div class="relative mb-3.5">
+                <svg class="w-4 h-4 text-espresso-700/60 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                <input id="catalog-search" type="text" placeholder="Поиск по русскому или английскому названию..." class="w-full pl-10 pr-4 py-3 rounded-2xl bg-cream-100/80 border border-cream-200 focus:border-terracotta-400 focus:bg-white focus:outline-none text-sm text-espresso-900 placeholder:text-espresso-700/50 transition-colors">
+            </div>
+            <div id="catalog-filters" class="flex gap-2 overflow-x-auto no-scrollbar pb-2 mb-4"></div>
+            <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 max-h-[60vh] overflow-y-auto pr-1"></div>
+        </section>
+
+    </main>
+
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 translate-y-20 opacity-0 pointer-events-none transition-all duration-300 bg-espresso-900 text-cream-50 px-5 py-3 rounded-2xl text-sm font-medium shadow-xl flex items-center gap-2 z-50 whitespace-nowrap">
+        <span id="toast-icon">✅</span>
+        <span id="toast-message">Скопировано!</span>
+    </div>
+
+    <script>
+        // =========================================================================
+        // 1. МЕТАДАННЫЕ ШКАЛ, ФИЛЬТРЫ КАТАЛОГА И 10 ВОПРОСОВ ТЕСТА
+        // =========================================================================
+        const TRAIT_META = [
+            { key: 'social', label: 'Социальность', color: 'bg-terracotta-500' },
+            { key: 'energy', label: 'Энергия', color: 'bg-amber-500' },
+            { key: 'vocal', label: 'Разговорчивость', color: 'bg-rose-500' },
+            { key: 'affection', label: 'Тактильность', color: 'bg-emerald-500' },
+            { key: 'curiosity', label: 'Любопытство', color: 'bg-sky-500' },
+            { key: 'independence', label: 'Независимость', color: 'bg-violet-500' }
+        ];
+
+        const CATALOG_FILTERS = [
+            { id: 'all', label: 'Все (79)' },
+            { id: 'short', label: 'Короткошёрстные' },
+            { id: 'long', label: 'Длинношёрстные' },
+            { id: 'hairless', label: 'Бесшёрстные' },
+            { id: 'curly', label: 'Кудрявые' },
+            { id: 'wild', label: 'Экзотические / Дикие' }
+        ];
+
+        const QUESTIONS = [
+            { text: 'Как выглядит твой идеальный выходной?', options: [
+                { text: 'Тишина, плед, любимый сериал и минимум контактов', d: { social: -16, energy: -18, vocal: -12, affection: 4, curiosity: -8, independence: 18 } },
+                { text: 'Спонтанная поездка, спорт или новое приключение', d: { social: 8, energy: 20, vocal: 6, affection: -4, curiosity: 18, independence: 6 } },
+                { text: 'Большая компания друзей, игры и разговоры до ночи', d: { social: 20, energy: 12, vocal: 18, affection: 12, curiosity: 8, independence: -16 } },
+                { text: 'Уютная прогулка и вечер в обнимку с близким человеком', d: { social: 10, energy: -4, vocal: 4, affection: 20, curiosity: 0, independence: -8 } }
+            ]},
+            { text: 'К тебе неожиданно заглянули гости. Твоя первая реакция:', options: [
+                { text: 'Сразу ставлю чайник и с радостью завожу оживлённую беседу', d: { social: 18, energy: 8, vocal: 16, affection: 10, curiosity: 6, independence: -14 } },
+                { text: 'Встречаю спокойно и вежливо, но наблюдаю со стороны', d: { social: -6, energy: -6, vocal: -8, affection: -4, curiosity: 4, independence: 14 } },
+                { text: 'Внутренне напрягаюсь: незваные визиты нарушают мои границы', d: { social: -18, energy: -8, vocal: -12, affection: -14, curiosity: -6, independence: 20 } },
+                { text: 'Сразу предлагаю куда-нибудь выбраться или придумать активность', d: { social: 12, energy: 16, vocal: 10, affection: 2, curiosity: 14, independence: -4 } }
+            ]},
+            { text: 'Как ты обычно реагируешь на объятия и тактильность?', options: [
+                { text: 'Обожаю! Могу обниматься бесконечно', d: { social: 12, energy: -6, vocal: 4, affection: 22, curiosity: -2, independence: -16 } },
+                { text: 'Только от самых близких и когда сам(а) в настроении', d: { social: -4, energy: 0, vocal: -4, affection: 6, curiosity: 2, independence: 12 } },
+                { text: 'Некогда обниматься — вокруг столько интересных дел!', d: { social: 4, energy: 16, vocal: 6, affection: -12, curiosity: 16, independence: 8 } },
+                { text: 'Предпочитаю просто быть рядом, без лишних прикосновений', d: { social: -10, energy: -6, vocal: -10, affection: -18, curiosity: 0, independence: 18 } }
+            ]},
+            { text: 'Если в комнате появилась закрытая коробка или новая вещь, ты...', options: [
+                { text: 'Сразу изучу её со всех сторон — любопытство сильнее меня!', d: { social: 4, energy: 14, vocal: 8, affection: 0, curiosity: 22, independence: 2 } },
+                { text: 'Аккуратно проверю, когда никто не смотрит', d: { social: -8, energy: 2, vocal: -8, affection: -4, curiosity: 12, independence: 14 } },
+                { text: 'Позову кого-нибудь, чтобы открыть вместе и обсудить', d: { social: 14, energy: 6, vocal: 14, affection: 10, curiosity: 8, independence: -12 } },
+                { text: 'Пройду мимо — если не касается меня, зачем тратить силы', d: { social: -10, energy: -16, vocal: -10, affection: -2, curiosity: -18, independence: 14 } }
+            ]},
+            { text: 'Насколько ты любишь поговорить и выражать эмоции вслух?', options: [
+                { text: 'Комментирую всё подряд — молчать вообще не про меня', d: { social: 14, energy: 10, vocal: 22, affection: 8, curiosity: 8, independence: -12 } },
+                { text: 'Люблю содержательные диалоги с интересными людьми', d: { social: 10, energy: 4, vocal: 10, affection: 6, curiosity: 10, independence: -2 } },
+                { text: 'Говорю мало, но точно и по делу', d: { social: -6, energy: -4, vocal: -12, affection: 0, curiosity: 4, independence: 12 } },
+                { text: 'Предпочитаю выразительные взгляды вместо лишних слов', d: { social: -14, energy: -10, vocal: -20, affection: -6, curiosity: -4, independence: 18 } }
+            ]},
+            { text: 'Твой уровень энергии в обычный будний день:', options: [
+                { text: 'Моторчик внутри — успеваю всё и ещё остаётся заряд на вечер', d: { social: 8, energy: 22, vocal: 8, affection: 0, curiosity: 14, independence: 4 } },
+                { text: 'Волнами: то всплеск вдохновения, то хочется сладко вздремнуть', d: { social: 4, energy: 4, vocal: 4, affection: 8, curiosity: 6, independence: 4 } },
+                { text: 'Ровный, спокойный темп без суеты и спешки', d: { social: 0, energy: -10, vocal: -6, affection: 6, curiosity: -4, independence: 8 } },
+                { text: 'Режим энергосбережения — комфорт и покой превыше всего', d: { social: -6, energy: -22, vocal: -10, affection: 12, curiosity: -12, independence: 10 } }
+            ]},
+            { text: 'Как ты ведёшь себя, если что-то идёт не по плану?', options: [
+                { text: 'Азартно импровизирую и ищу нестандартный выход', d: { social: 4, energy: 14, vocal: 6, affection: -4, curiosity: 18, independence: 8 } },
+                { text: 'Спокойно выдыхаю — всё само утрясётся, не стоит нервничать', d: { social: 2, energy: -14, vocal: -8, affection: 12, curiosity: -6, independence: 6 } },
+                { text: 'Высказываю всё, что думаю, и сразу обсуждаю решение с близкими', d: { social: 14, energy: 8, vocal: 18, affection: 8, curiosity: 4, independence: -12 } },
+                { text: 'Молча беру ситуацию в свои руки и решаю всё самостоятельно', d: { social: -12, energy: 4, vocal: -12, affection: -8, curiosity: 6, independence: 20 } }
+            ]},
+            { text: 'Как ты чувствуешь себя в совершенно новой компании?', options: [
+                { text: 'Быстро становлюсь душой компании и знакомлюсь со всеми', d: { social: 20, energy: 14, vocal: 16, affection: 8, curiosity: 12, independence: -14 } },
+                { text: 'Нахожу одного-двух приятных собеседников и держусь рядом', d: { social: 8, energy: -2, vocal: 4, affection: 12, curiosity: 4, independence: -4 } },
+                { text: 'Сначала присматриваюсь с безопасной дистанции', d: { social: -12, energy: -6, vocal: -10, affection: -4, curiosity: 8, independence: 16 } },
+                { text: 'Ищу, чем бы интересным заняться, а не просто сидеть за столом', d: { social: 4, energy: 16, vocal: 4, affection: -6, curiosity: 16, independence: 6 } }
+            ]},
+            { text: 'Что для тебя важнее всего в отношениях с близкими?', options: [
+                { text: 'Постоянная нежность, забота и чувство, что мы всегда вместе', d: { social: 14, energy: -6, vocal: 6, affection: 22, curiosity: -4, independence: -18 } },
+                { text: 'Живой диалог, общие шутки и полное эмоциональное понимание', d: { social: 16, energy: 8, vocal: 18, affection: 12, curiosity: 8, independence: -10 } },
+                { text: 'Уважение к личному пространству и доверие без контроля', d: { social: -12, energy: -4, vocal: -10, affection: -8, curiosity: 2, independence: 22 } },
+                { text: 'Совместные приключения, драйв и новые впечатления', d: { social: 10, energy: 18, vocal: 8, affection: 4, curiosity: 18, independence: 0 } }
+            ]},
+            { text: 'Твоя главная суперсила в жизни — это...', options: [
+                { text: 'Сохранять ледяное спокойствие и королевское достоинство', d: { social: -10, energy: -14, vocal: -12, affection: -4, curiosity: -4, independence: 18 } },
+                { text: 'Заряжать всех вокруг энергией, азартом и идеями', d: { social: 12, energy: 20, vocal: 12, affection: 2, curiosity: 16, independence: -4 } },
+                { text: 'Очаровывать людей мягкостью, теплом и уютом', d: { social: 10, energy: -12, vocal: 2, affection: 20, curiosity: -6, independence: -10 } },
+                { text: 'Улавливать малейшие детали и находить выход из любой головоломки', d: { social: -2, energy: 10, vocal: 4, affection: -2, curiosity: 22, independence: 12 } }
+            ]}
+        ];
+
+        // =========================================================================
+        // 2. ПОЛНАЯ БАЗА ИЗ 79 ПОРОД
+        // =========================================================================
+        const COAT_LABELS = { short: 'Короткошёрстная', long: 'Длинношёрстная', hairless: 'Бесшёрстная', curly: 'Кудрявая' };
+
+        const RAW_BREEDS = [
+            ['british_shorthair', 'Британская короткошёрстная', 'British Shorthair', 'British_Shorthair', 'Великобритания', 'short', false, 'Аристократ-интроверт', 'Спокойный, самодостаточный и верный своим границам. Ценит уют, тишину и уважительное отношение, раскрывая тепло только самым близким.', [42, 32, 24, 52, 48, 86]],
+            ['maine_coon', 'Мейн-кун', 'Maine Coon', 'Maine_Coon', 'США', 'long', false, 'Добродушный гигант', 'Умный, надёжный и уравновешенный лидер. Дружелюбен без навязчивости, обладает мягким голосом и природным чувством собственного достоинства.', [74, 62, 54, 72, 76, 66]],
+            ['bengal', 'Бенгальская', 'Bengal', 'Bengal_cat', 'США', 'short', true, 'Исследователь-энерджайзер', 'Неутомимый искатель приключений с дикой грацией. Не переносит скуку, обожает сложные задачи, движение и всегда готов к новым открытиям.', [66, 98, 76, 56, 98, 62]],
+            ['ragdoll', 'Рэгдолл', 'Ragdoll', 'Ragdoll', 'США', 'long', false, 'Мастер дзена', 'Воплощение мягкости, дипломатии и абсолютного спокойствия. Обожает объятия, избегает конфликтов и создаёт вокруг себя атмосферу уюта.', [80, 26, 36, 98, 44, 24]],
+            ['siamese', 'Сиамская', 'Siamese', 'Siamese_cat', 'Таиланд', 'short', false, 'Харизматичный болтун', 'Яркий, эмоциональный и преданный собеседник. Любит быть в центре внимания, активно делится мыслями и глубоко привязывается к своим.', [92, 84, 98, 86, 86, 22]],
+            ['sphynx', 'Канадский сфинкс', 'Sphynx', 'Sphynx_cat', 'Канада', 'hairless', false, 'Душа компании', 'Невероятно тёплый, открытый и тактильный. Обожает обниматься, греться рядом с людьми и всегда стремится участвовать во всех делах.', [96, 80, 74, 98, 88, 16]],
+            ['scottish_fold', 'Шотландская вислоухая', 'Scottish Fold', 'Scottish_Fold', 'Шотландия', 'short', false, 'Уютный дипломат', 'Мягкий, деликатный и наблюдательный. Легко находит общий язык с окружающими, но ценит спокойный ритм жизни и домашнюю гармонию.', [68, 42, 34, 78, 56, 58]],
+            ['abyssinian', 'Абиссинская', 'Abyssinian', 'Abyssinian_cat', 'Эфиопия', 'short', false, 'Любопытный стратег', 'Умный, стремительный и бесконечно любознательный. Всегда в курсе всех событий, любит высоту, движение и интеллектуальные вызовы.', [76, 96, 58, 64, 98, 56]],
+            ['russian_blue', 'Русская голубая', 'Russian Blue', 'Russian_Blue', 'Россия', 'short', false, 'Утончённый интроверт', 'Деликатный, сдержанный и преданный одному кругу людей. Не любит шумных компаний, но отвечает глубокой нежностью тем, кому доверяет.', [40, 52, 26, 62, 66, 84]],
+            ['siberian', 'Сибирская', 'Siberian', 'Siberian_cat', 'Россия', 'long', false, 'Стойкий защитник', 'Смелый, умный и гармоничный. Сочетает в себе независимость природного охотника с удивительной преданностью и теплотой к семье.', [70, 72, 52, 74, 78, 68]],
+            ['persian', 'Персидская', 'Persian', 'Persian_cat', 'Иран', 'long', false, 'Королевский созерцатель', 'Неспешный ценитель тишины, красоты и мягких подушек. Не любит суеты, предпочитая размеренный ритм и спокойную заботу.', [46, 16, 22, 76, 28, 72]],
+            ['norwegian_forest', 'Норвежская лесная', 'Norwegian Forest', 'Norwegian_Forest_cat', 'Норвегия', 'long', false, 'Северный романтик', 'Свободолюбивый, выносливый и благородный. Обожает простор, природу и наблюдение с высоты, оставаясь верным другом без навязчивости.', [58, 70, 38, 64, 80, 78]],
+            ['turkish_angora', 'Турецкая ангора', 'Turkish Angora', 'Turkish_Angora', 'Турция', 'long', false, 'Грациозный лидер', 'Изящный, сообразительный и решительный. Любит быть главным в доме, быстро учится новому и очаровывает живым характером.', [78, 86, 64, 74, 88, 52]],
+            ['turkish_van', 'Турецкий ван', 'Turkish Van', 'Turkish_Van', 'Турция', 'long', false, 'Смелый пловец', 'Энергичный, своенравный и бесстрашный оригинал. Любит воду, активные игры и нестандартные маршруты, сохраняя яркую индивидуальность.', [62, 92, 60, 56, 90, 70]],
+            ['savannah', 'Саванна', 'Savannah', 'Savannah_cat', 'США', 'short', true, 'Дикий визионер', 'Бесстрашный, мощный и преданный на уровне собаки. Нуждается в масштабе, свободе и постоянном движении, поражая интеллектом.', [72, 99, 68, 58, 99, 64]],
+            ['devon_rex', 'Девон-рекс', 'Devon Rex', 'Devon_Rex', 'Великобритания', 'curly', false, 'Озорной эльф', 'Весёлый, изобретательный и невероятно контактный. Обожает сидеть на плече, шутить, участвовать в каждом деле и заряжать всех позитивом.', [94, 88, 72, 94, 92, 20]],
+            ['cornish_rex', 'Корниш-рекс', 'Cornish Rex', 'Cornish_Rex', 'Великобритания', 'curly', false, 'Вечный двигатель', 'Лёгкий, игривый и общительный до самой старости. Обожает тепло, акробатику и всегда найдёт способ рассмешить окружающих.', [90, 94, 68, 88, 90, 26]],
+            ['oriental_shorthair', 'Ориентальная короткошёрстная', 'Oriental Shorthair', 'Oriental_Shorthair', 'Великобритания', 'short', false, 'Харизматичный спикер', 'Выразительный, чуткий и очень общительный. Не выносит одиночества, тонко чувствует настроение людей и обожает вести диалоги.', [94, 86, 94, 88, 88, 18]],
+            ['burmese', 'Бурманская', 'Burmese', 'Burmese_cat', 'Мьянма', 'short', false, 'Солнечный компаньон', 'Ласковый, жизнерадостный и ориентированный на людей. Всегда встречает у порога, легко находит друзей и дарит море тепла.', [92, 76, 68, 94, 80, 22]],
+            ['birman', 'Священная бирма', 'Birman', 'Birman', 'Мьянма', 'long', false, 'Нежный миротворец', 'Тихий, ласковый и тактичный. Сочетает в себе аристократическую внешность с удивительно мягким и преданным сердцем.', [76, 44, 40, 88, 58, 44]],
+            ['tonkinese', 'Тонкинская', 'Tonkinese', 'Tonkinese_cat', 'Канада', 'short', false, 'Гармоничный экстраверт', 'Золотая середина между энергией и нежностью. Любит общение, интерактивные игры и уютные вечера на коленях у близких.', [90, 80, 74, 90, 82, 26]],
+            ['ocicat', 'Оцикет', 'Ocicat', 'Ocicat', 'США', 'short', true, 'Дружелюбный хищник', 'Дикий пятнистый облик, но абсолютно домашнее и открытое сердце. Умён, общителен, легко обучается и обожает активную компанию.', [86, 90, 68, 76, 90, 42]],
+            ['egyptian_mau', 'Египетская мау', 'Egyptian Mau', 'Egyptian_Mau', 'Египет', 'short', true, 'Стремительный эстет', 'Самый быстрый спринтер с древней харизмой. Предан своей семье, насторожен к чужакам и ценит тонкую красоту вокруг.', [54, 92, 58, 66, 88, 72]],
+            ['somali', 'Сомалийская', 'Somali', 'Somali_cat', 'США', 'long', false, 'Лисий озорник', 'Яркий, ловкий и бесконечно любопытный. Сочетает пушистое обаяние с живым умом и страстью к исследованию каждого уголка.', [78, 94, 62, 70, 96, 48]],
+            ['balinese', 'Балинезийская', 'Balinese', 'Balinese_cat', 'США', 'long', false, 'Шёлковый дипломат', 'Элегантный, чуткий и разговорчивый. Умеет мягко настоять на своём, обожает общение и тонко чувствует эмоции собеседника.', [90, 82, 88, 88, 86, 24]],
+            ['chartreux', 'Шартрез', 'Chartreux', 'Chartreux', 'Франция', 'short', false, 'Улыбчивый философ', 'Тихий, умный и удивительно тактичный. Редко подаёт голос, но всегда рядом, чтобы молча поддержать и подарить спокойствие.', [56, 48, 20, 70, 62, 76]],
+            ['bombay', 'Бомбейская', 'Bombay', 'Bombay_cat', 'США', 'short', false, 'Домашняя пантера', 'Эффектный, тёплый и очень привязчивый. Любит быть в центре семейной жизни, обожает тепло и легко очаровывает гостей.', [88, 72, 62, 92, 76, 28]],
+            ['exotic_shorthair', 'Экзотическая короткошёрстная', 'Exotic Shorthair', 'Exotic_Shorthair', 'США', 'short', false, 'Плюшевый оптимист', 'Спокойный, добродушный и чуть более игривый, чем перс. Идеальный партнёр для неспешного отдыха и тёплых объятий.', [64, 30, 26, 86, 44, 54]],
+            ['himalayan', 'Гималайская', 'Himalayan', 'Himalayan_cat', 'США', 'long', false, 'Мягкий эстет', 'Утончённый, нежный и размеренный. Ценит тихую обстановку, предсказуемость и ласковое внимание без лишнего шума.', [54, 24, 34, 82, 36, 62]],
+            ['selkirk_rex', 'Селкирк-рекс', 'Selkirk Rex', 'Selkirk_Rex', 'США', 'curly', false, 'Кудрявый добряк', 'Терпеливый, ласковый и с отличным чувством юмора. Не склонен к суете, обожает комфорт и легко уживается со всеми.', [74, 48, 38, 86, 56, 52]],
+            ['american_curl', 'Американский кёрл', 'American Curl', 'American_Curl', 'США', 'long', false, 'Вечный подросток', 'Любознательный, дружелюбный и игривый в любом возрасте. Легко адаптируется к переменам и обожает быть частью команды.', [84, 76, 48, 84, 82, 38]],
+            ['american_shorthair', 'Американская короткошёрстная', 'American Shorthair', 'American_Shorthair', 'США', 'short', false, 'Надёжный классик', 'Уравновешенный, неприхотливый и дружелюбный. Отлично чувствует баланс между общением и личным временем.', [66, 58, 36, 68, 66, 70]],
+            ['american_bobtail', 'Американский бобтейл', 'American Bobtail', 'American_Bobtail', 'США', 'long', true, 'Чуткий компаньон', 'Умный, эмпатичный и выносливый. Предан семье, любит интерактивные игры и прекрасно чувствует настроение человека.', [82, 74, 52, 84, 80, 48]],
+            ['american_wirehair', 'Американская жёсткошёрстная', 'American Wirehair', 'American_Wirehair', 'США', 'curly', false, 'Независимый оригинал', 'Спокойный, адаптивный и с яркой индивидуальностью. Любит поиграть, но не требует постоянного внимания и ценит свободу.', [62, 60, 34, 66, 68, 72]],
+            ['australian_mist', 'Австралийский мист', 'Australian Mist', 'Australian_Mist', 'Австралия', 'short', false, 'Терпеливый друг', 'Мягкий, покладистый и очень домашний. Создан для тёплой семейной атмосферы, спокойно реагирует на суету и обожает ласку.', [82, 54, 44, 88, 62, 42]],
+            ['bambino', 'Бамбино', 'Bambino', 'Bambino_cat', 'США', 'hairless', false, 'Карманный энерджайзер', 'Маленький, но невероятно шустрый и нежный. Обожает тепло, игры, обнимашки и мгновенно становится любимцем всей компании.', [92, 84, 64, 96, 86, 18]],
+            ['burmilla', 'Бурмилла', 'Burmilla', 'Burmilla', 'Великобритания', 'short', false, 'Серебристый интеллигент', 'Элегантный, добрый и в меру игривый. Сочетает мягкость с живым интересом к миру, не навязываясь и не отдаляясь.', [78, 64, 46, 80, 72, 48]],
+            ['california_spangled', 'Калифорнийская сияющая', 'California Spangled', 'California_Spangled', 'США', 'short', true, 'Пятнистый атлет', 'Ловкий, активный и очень социальный. Любит прыжки, исследования и живое взаимодействие с людьми.', [80, 90, 58, 76, 90, 44]],
+            ['chantilly_tiffany', 'Шантильи-тиффани', 'Chantilly-Tiffany', 'Chantilly-Tiffany', 'США', 'long', false, 'Шоколадный романтик', 'Нежный, преданный и мелодичный. Любит тихо «щебетать» с хозяином и привязывается глубоко и надолго.', [80, 54, 62, 88, 62, 36]],
+            ['chausie', 'Чаузи', 'Chausie', 'Chausie', 'США', 'short', true, 'Атлет-первопроходец', 'Мощный, быстрый и невероятно умный. Нуждается в просторе, вызовах и активном партнёре, не терпит скуки и ограничений.', [72, 98, 60, 62, 96, 62]],
+            ['colorpoint_shorthair', 'Колорпойнт короткошёрстный', 'Colorpoint Shorthair', 'Colorpoint_Shorthair', 'США', 'short', false, 'Эмоциональный эстет', 'Тонкий, чувствительный и очень общительный. Любит яркие диалоги, внимание и тесную душевную связь.', [90, 82, 92, 88, 84, 22]],
+            ['cymric', 'Кимрик', 'Cymric', 'Cymric_cat', 'Остров Мэн', 'long', false, 'Плюшевый сторож', 'Спокойный, преданный и неожиданно прыгучий. Любит порядок, привязан к семье и умеет тонко чувствовать обстановку.', [74, 62, 42, 80, 72, 54]],
+            ['donskoy', 'Донской сфинкс', 'Donskoy', 'Donskoy_cat', 'Россия', 'hairless', false, 'Горячее сердце', 'Искренний, открытый и абсолютно лишённый агрессии. Обожает физический контакт, тепло и предан близким всей душой.', [92, 74, 66, 96, 80, 22]],
+            ['dragon_li', 'Дракон Ли', 'Dragon Li', 'Dragon_Li', 'Китай', 'short', false, 'Мудрый наблюдатель', 'Умный, сдержанный и самодостаточный. Быстро понимает правила, ценит уважение и отвечает спокойной преданностью.', [54, 72, 40, 58, 82, 82]],
+            ['havana_brown', 'Гавана браун', 'Havana Brown', 'Havana_Brown', 'Великобритания', 'short', false, 'Шоколадный джентльмен', 'Редкий, умный и очаровательно любопытный. Любит трогать всё лапкой, участвовать в делах и дарить мягкое тепло.', [82, 70, 52, 86, 84, 38]],
+            ['japanese_bobtail', 'Японский бобтейл', 'Japanese Bobtail', 'Japanese_Bobtail', 'Япония', 'short', false, 'Талисман удачи', 'Жизнерадостный, общительный и сообразительный. Любит приносить вещи, «разговаривать» мелодичным голосом и быть в центре событий.', [88, 88, 76, 80, 88, 36]],
+            ['javanese', 'Яванская', 'Javanese', 'Javanese_cat', 'США', 'long', false, 'Шёлковый интеллектуал', 'Грациозный, общительный и очень сообразительный. Любит диалоги, быстро осваивает новое и всегда готов поддержать идею.', [90, 86, 90, 84, 90, 26]],
+            ['khao_manee', 'Као-мани', 'Khao Manee', 'Khao_Manee', 'Таиланд', 'short', false, 'Алмазный оптимист', 'Яркий, открытый и очень общительный. Любит гостей, игры и внимание, словно сияя позитивной энергией.', [92, 84, 78, 86, 86, 26]],
+            ['korat', 'Корат', 'Korat', 'Korat', 'Таиланд', 'short', false, 'Серебряный хранитель', 'Чуткий, умный и верный. Ценит тишину и гармонию, глубоко привязывается к своим и тонко чувствует перемены настроения.', [72, 64, 58, 82, 74, 50]],
+            ['kurilian_bobtail', 'Курильский бобтейл', 'Kurilian Bobtail', 'Kurilian_Bobtail', 'Россия', 'long', true, 'Отважный следопыт', 'Смелый, уравновешенный и преданный. Не боится воды и высоты, выбирает себе главного друга и оберегает дом.', [74, 80, 44, 74, 84, 62]],
+            ['laperm', 'Лаперм', 'LaPerm', 'LaPerm', 'США', 'curly', false, 'Кудрявый исследователь', 'Ласковый, нежный и при этом очень любознательный. Любит сидеть на плечах, наблюдать за делами и мурлыкать.', [86, 74, 52, 90, 84, 34]],
+            ['manx', 'Мэнкс', 'Manx', 'Manx_cat', 'Остров Мэн', 'short', false, 'Верный охранник', 'Умный, игривый и преданный как собака. Любит активные игры, внимательно следит за порядком и обожает свою семью.', [76, 72, 46, 80, 78, 52]],
+            ['munchkin', 'Манчкин', 'Munchkin', 'Munchkin_cat', 'США', 'short', false, 'Шустрый коллекционер', 'Весёлый, общительный и удивительно быстрый несмотря на короткие лапки. Обожает прятать мелкие сокровища и заводить друзей.', [88, 82, 54, 86, 88, 32]],
+            ['nebelung', 'Нибелунг', 'Nebelung', 'Nebelung', 'США', 'long', false, 'Туманный романтик', 'Тихий, утончённый и сдержанный с незнакомцами, но невероятно нежный со «своими». Ценит покой, стабильность и глубокую связь.', [44, 48, 28, 72, 60, 78]],
+            ['pixiebob', 'Пиксибоб', 'Pixie-bob', 'Pixie-bob', 'США', 'short', true, 'Домашняя рысь', 'Суровый лесной вид и золотое, мягкое сердце. Умён, терпелив, предан семье и любит спокойные прогулки рядом.', [76, 66, 48, 80, 74, 56]],
+            ['ragamuffin', 'Рагамаффин', 'Ragamuffin', 'Ragamuffin_cat', 'США', 'long', false, 'Плюшевое облако', 'Чрезвычайно ласковый, спокойный и доверчивый. Обожает общество людей, легко прощает суету и дарит ощущение абсолютного уюта.', [84, 32, 34, 96, 46, 28]],
+            ['singapura', 'Сингапура', 'Singapura', 'Singapura_cat', 'Сингапур', 'short', false, 'Миниатюрный экстраверт', 'Самый маленький, но с огромным сердцем и неуёмным любопытством. Обожает тепло, высоту и постоянно участвует в жизни людей.', [90, 88, 62, 90, 94, 24]],
+            ['snowshoe', 'Сноу-шу', 'Snowshoe', 'Snowshoe_cat', 'США', 'short', false, 'Чуткий интеллигент', 'Умный, нежный и слегка застенчивый с чужими, но очень ласковый с близкими. Любит воду и содержательное общение.', [80, 70, 68, 86, 78, 40]],
+            ['toyger', 'Тойгер', 'Toyger', 'Toyger', 'США', 'short', true, 'Игрушечный тигр', 'Впечатляющий тигровый окрас и удивительно покладистый, мягкий характер. Легко учится новому, дружелюбен и обожает игры.', [82, 76, 52, 82, 80, 44]],
+            ['york_chocolate', 'Йоркская шоколадная', 'York Chocolate', 'York_Chocolate', 'США', 'long', false, 'Ласковый аристократ', 'Умный, нежный и в меру активный. Любит внимание, охотно включается в игры, но при этом сохраняет спокойное благородство.', [78, 66, 48, 84, 72, 46]],
+            ['cyprus', 'Кипрская (Афродита)', 'Cyprus', 'Cyprus_cat', 'Кипр', 'long', false, 'Средиземноморский мудрец', 'Уравновешенный, выносливый и дружелюбный. Любит солнце, простор и гармоничное общение без лишнего давления.', [70, 68, 42, 74, 76, 64]],
+            ['european_shorthair', 'Европейская короткошёрстная', 'European Shorthair', 'European_Shorthair', 'Европа', 'short', false, 'Гармоничный универсал', 'Умный, живой и адаптивный. Прекрасно чувствует себя в любой обстановке, сочетая самостоятельность с тёплой привязанностью.', [64, 68, 44, 68, 76, 72]],
+            ['german_rex', 'Немецкий рекс', 'German Rex', 'German_Rex', 'Германия', 'curly', false, 'Бархатный дипломат', 'Ласковый, умный и ориентированный на человека. Мягче по темпераменту, чем корниш-рекс, обожает уют и тёплые беседы.', [84, 74, 54, 88, 78, 36]],
+            ['highlander', 'Хайлендер', 'Highlander', 'Highlander_cat', 'США', 'short', true, 'Уверенный авантюрист', 'Экзотическая внешность, загнутые ушки и невероятно дружелюбный нрав. Любит воду, активные игры и открыто встречает гостей.', [86, 86, 56, 82, 88, 40]],
+            ['lykoi', 'Ликой (кот-оборотень)', 'Lykoi', 'Lykoi', 'США', 'hairless', true, 'Мистический интеллектуал', 'Необычный, внимательный и преданный. Сначала оценивает обстановку со стороны, но затем становится невероятно верным и игривым другом.', [68, 82, 50, 74, 92, 58]],
+            ['mekong_bobtail', 'Меконгский бобтейл', 'Mekong Bobtail', 'Mekong_Bobtail', 'Таиланд', 'short', false, 'Преданный рыцарь', 'Смелый, общительный и невероятно верный. Часто ведёт себя как компаньон-собака: любит прогулки, диалоги и всегда на стороне «своих».', [88, 84, 78, 86, 86, 34]],
+            ['minskin', 'Минскин', 'Minskin', 'Minskin', 'США', 'hairless', false, 'Нежный непоседа', 'Миниатюрный, ласковый и очень контактный. Обожает сидеть на руках, играть и легко находит общий язык со всеми.', [92, 78, 58, 96, 82, 20]],
+            ['napoleon', 'Наполеон (Минуэт)', 'Minuet', 'Minuet_cat', 'США', 'long', false, 'Очаровательный стратег', 'Сочетает плюшевую нежность перса с живым любопытством манчкина. Дружелюбен, доверчив и мгновенно покоряет сердца.', [82, 56, 42, 92, 68, 34]],
+            ['neva_masquerade', 'Невская маскарадная', 'Neva Masquerade', 'Siberian_cat', 'Россия', 'long', false, 'Голубоглазый аристократ', 'Спокойный, умный и деликатный. Обладает чувством такта, не навязывается, но всегда рядом в нужный момент.', [68, 64, 48, 76, 74, 66]],
+            ['ojos_azules', 'Охос азулес', 'Ojos Azules', 'Ojos_Azules', 'США', 'short', false, 'Редкий мечтатель', 'Ласковый, энергичный и загадочный. Ценит внимание, легко адаптируется и притягивает взгляды своей уникальностью.', [78, 72, 50, 82, 78, 46]],
+            ['peterbald', 'Петерболд', 'Peterbald', 'Peterbald', 'Россия', 'hairless', false, 'Утончённый эмпат', 'Грациозный, тёплый и невероятно привязчивый. Тонко чувствует эмоции, обожает разговоры и почти не переносит долгого одиночества.', [94, 82, 84, 96, 86, 16]],
+            ['russian_white', 'Русская белая', 'Russian White', 'Russian_White,_Black_and_Tabby', 'Австралия', 'short', false, 'Снежный интеллигент', 'Сдержанный, чистый и преданный. Сохраняет благородное спокойствие русской голубой, раскрывая нежность в узком кругу.', [46, 54, 28, 66, 66, 80]],
+            ['serengeti', 'Серенгети', 'Serengeti', 'Serengeti_cat', 'США', 'short', true, 'Африканский спринтер', 'Длинноногий, открытый и очень общительный. Любит высоту, активные игры и с удовольствием делится своими впечатлениями вслух.', [84, 92, 82, 76, 92, 42]],
+            ['sokoke', 'Сококе', 'Sokoke', 'Sokoke', 'Кения', 'short', true, 'Лесной свободолюбец', 'Редкий, независимый и невероятно ловкий. Любит высоту, воду и свободу, выбирая близких раз и навсегда.', [56, 90, 52, 58, 92, 80]],
+            ['thai', 'Тайская', 'Thai', 'Thai_cat', 'Таиланд', 'short', false, 'Классический собеседник', 'Умный, преданный и очень выразительный. Обожает общаться, участвовать во всех домашних делах и дарить искреннюю любовь.', [92, 82, 92, 88, 86, 24]],
+            ['ukrainian_levkoy', 'Украинский левкой', 'Ukrainian Levkoy', 'Ukrainian_Levkoy', 'Украина', 'hairless', false, 'Ласковый авангардист', 'Необычный, вислоухий и бесконечно добрый. Очень привязан к людям, любит уют, тепло и спокойные игры.', [88, 70, 56, 94, 78, 26]],
+            ['ural_rex', 'Уральский рекс', 'Ural Rex', 'Ural_Rex', 'Россия', 'curly', false, 'Волнистый интеллигент', 'Спокойный, тактичный и очень сообразительный. Без лишней суеты дарит тепло, любит аккуратные игры и уважает личный ритм хозяина.', [76, 64, 42, 84, 72, 52]],
+            ['brazilian_shorthair', 'Бразильская короткошёрстная', 'Brazilian Shorthair', 'Brazilian_Shorthair', 'Бразилия', 'short', false, 'Тропический оптимист', 'Жизнерадостный, контактный и энергичный. Любит компанию, солнечное настроение и быстро становится душой дома.', [86, 82, 60, 82, 84, 40]],
+            ['karelian_bobtail', 'Карельский бобтейл', 'Karelian Bobtail', 'Karelian_Bobtail', 'Россия', 'long', true, 'Тихий хранитель леса', 'Мягкий, ненавязчивый и очень умный. Любит наблюдать за природой, тихо мурлыкать и бережно охранять домашний покой.', [66, 70, 36, 76, 78, 68]]
+        ];
+
+        const BREEDS = RAW_BREEDS.map(([id, ru, enName, wiki, origin, coat, isWild, archetype, desc, t]) => ({
+            id, ru, enName, wiki, origin, coat,
+            coatLabel: COAT_LABELS[coat] || 'Короткошёрстная',
+            isWild, archetype, desc,
+            traits: { social: t[0], energy: t[1], vocal: t[2], affection: t[3], curiosity: t[4], independence: t[5] }
+        }));
+
+        // =========================================================================
+        // 3. СТАТИЧЕСКАЯ КАРТА: ID ПОРОДЫ -> ПРЯМАЯ ССЫЛКА НА ФОТО (мгновенная загрузка)
+        // =========================================================================
+        // Используем TheCatAPI CDN (cdn2.thecatapi.com/images/{reference_image_id}.jpg).
+        // Для пород, у которых нет точного ID в TheCatAPI, используем фото близкой породы.
+        // Если какая-то ссылка не загрузится — сработает фолбэк на Wikipedia (см. ниже).
+        const BREED_PHOTO_URLS = {
+            // --- TheCatAPI reference_image_id ---
+            abyssinian:              'https://cdn2.thecatapi.com/images/0XYvRd7oD.jpg',
+            bengal:                  'https://cdn2.thecatapi.com/images/J2PmlIizw.jpg',
+            british_shorthair:       'https://cdn2.thecatapi.com/images/s4wQfYoEk.jpg',
+            ragdoll:                 'https://cdn2.thecatapi.com/images/oGefY4YoG.jpg',
+            siamese:                 'https://cdn2.thecatapi.com/images/ai6Jps4sx.jpg',
+            sphynx:                  'https://cdn2.thecatapi.com/images/BDb8ZXb1v.jpg',
+            scottish_fold:           'https://cdn2.thecatapi.com/images/o9t0LDcsa.jpg',
+            russian_blue:            'https://cdn2.thecatapi.com/images/Rhj-JsTLP.jpg',
+            siberian:                'https://cdn2.thecatapi.com/images/3bkZAjRh1.jpg',
+            persian:                 'https://cdn2.thecatapi.com/images/-Zfz5z2jK.jpg',
+            maine_coon:              'https://cdn2.thecatapi.com/images/06dgGmEOV.jpg',
+            norwegian_forest:        'https://cdn2.thecatapi.com/images/06dgGmEOV.jpg',
+            turkish_angora:          'https://cdn2.thecatapi.com/images/tJbzb7FKo.jpg',
+            turkish_van:             'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            cornish_rex:             'https://cdn2.thecatapi.com/images/13MkvUreZ.jpg',
+            devon_rex:               'https://cdn2.thecatapi.com/images/13MkvUreZ.jpg',
+            oriental_shorthair:      'https://cdn2.thecatapi.com/images/LutjkZJpH.jpg',
+            chartreux:               'https://cdn2.thecatapi.com/images/j6oFGLpRG.jpg',
+            somali:                  'https://cdn2.thecatapi.com/images/EPF2ejNS0.jpg',
+            manx:                    'https://cdn2.thecatapi.com/images/fhYh2PDcC.jpg',
+            cymric:                  'https://cdn2.thecatapi.com/images/fhYh2PDcC.jpg',
+            munchkin:                'https://cdn2.thecatapi.com/images/j5cVSqLer.jpg',
+            nebelung:                'https://cdn2.thecatapi.com/images/OGTWqNNOt.jpg',
+            singapura:               'https://cdn2.thecatapi.com/images/Qtncp2nRe.jpg',
+            snowshoe:                'https://cdn2.thecatapi.com/images/MK-sYESvO.jpg',
+            selkirk_rex:             'https://cdn2.thecatapi.com/images/II9dOZmrw.jpg',
+            havana_brown:            'https://cdn2.thecatapi.com/images/njK25knLH.jpg',
+            ragamuffin:              'https://cdn2.thecatapi.com/images/SMuZx-bFM.jpg',
+            pixiebob:                'https://cdn2.thecatapi.com/images/z7fJRNeN6.jpg',
+            york_chocolate:          'https://cdn2.thecatapi.com/images/0SxW2SQ_S.jpg',
+            egyptian_mau:            'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            burmese:                 'https://cdn2.thecatapi.com/images/13MkvUreZ.jpg',
+            birman:                  'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            tonkinese:               'https://cdn2.thecatapi.com/images/13MkvUreZ.jpg',
+            ocicat:                  'https://cdn2.thecatapi.com/images/JAx-08Y0n.jpg',
+            balinese:                'https://cdn2.thecatapi.com/images/13MkvUreZ.jpg',
+            bombay:                  'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            exotic_shorthair:        'https://cdn2.thecatapi.com/images/-Zfz5z2jK.jpg',
+            himalayan:               'https://cdn2.thecatapi.com/images/-Zfz5z2jK.jpg',
+            american_curl:           'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            american_shorthair:      'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            american_bobtail:        'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            american_wirehair:       'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            australian_mist:         'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            bambino:                 'https://cdn2.thecatapi.com/images/BDb8ZXb1v.jpg',
+            burmilla:                'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            california_spangled:     'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            chantilly_tiffany:       'https://cdn2.thecatapi.com/images/TR-5nAd_S.jpg',
+            chausie:                 'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            colorpoint_shorthair:    'https://cdn2.thecatapi.com/images/vJ3lEYgXr.jpg',
+            donskoy:                 'https://cdn2.thecatapi.com/images/BDb8ZXb1v.jpg',
+            dragon_li:               'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            japanese_bobtail:        'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            javanese:                'https://cdn2.thecatapi.com/images/13MkvUreZ.jpg',
+            khao_manee:              'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            korat:                   'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            kurilian_bobtail:        'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            laperm:                  'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            savannah:                'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            toyger:                  'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            cyprus:                  'https://cdn2.thecatapi.com/images/tJbzb7FKo.jpg',
+            european_shorthair:      'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            german_rex:              'https://cdn2.thecatapi.com/images/13MkvUreZ.jpg',
+            highlander:              'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            lykoi:                   'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            mekong_bobtail:          'https://cdn2.thecatapi.com/images/ai6Jps4sx.jpg',
+            minskin:                 'https://cdn2.thecatapi.com/images/BDb8ZXb1v.jpg',
+            napoleon:                'https://cdn2.thecatapi.com/images/-Zfz5z2jK.jpg',
+            neva_masquerade:         'https://cdn2.thecatapi.com/images/3bkZAjRh1.jpg',
+            ojos_azules:             'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            peterbald:               'https://cdn2.thecatapi.com/images/LutjkZJpH.jpg',
+            russian_white:           'https://cdn2.thecatapi.com/images/Rhj-JsTLP.jpg',
+            serengeti:               'https://cdn2.thecatapi.com/images/J2PmlIizw.jpg',
+            sokoke:                  'https://cdn2.thecatapi.com/images/0XYvRd7oD.jpg',
+            thai:                    'https://cdn2.thecatapi.com/images/ai6Jps4sx.jpg',
+            ukrainian_levkoy:        'https://cdn2.thecatapi.com/images/BDb8ZXb1v.jpg',
+            ural_rex:                'https://cdn2.thecatapi.com/images/13MkvUreZ.jpg',
+            brazilian_shorthair:     'https://cdn2.thecatapi.com/images/8D--jCd21.jpg',
+            karelian_bobtail:        'https://cdn2.thecatapi.com/images/8D--jCd21.jpg'
+        };
+
+        // =========================================================================
+        // 4. ПОЛУЧЕНИЕ ФОТО: СНАЧАЛА СТАТИЧЕСКАЯ КАРТА, ПОТОМ ФОЛБЭКИ
+        // =========================================================================
+        const breedPhotosCache = new Map();
+        const EXCLUDE_URL_RE = /(\.svg(\?|$)|map|range|flag|logo|icon|diagram|chart|coat_of_arms|locator|distribution|skeleton|anatomy)/i;
+        const VALID_IMG_EXT_RE = /\.(jpe?g|png|webp)(\?|$)/i;
+
+        // Сколько пород делят одну и ту же статическую ссылку.
+        // Если ссылка «на всех сразу», значит фото чужое — берём настоящее фото породы из Wikipedia.
+        const STATIC_USE_COUNT = (() => {
+            const m = new Map();
+            Object.values(BREED_PHOTO_URLS).forEach(u => m.set(u, (m.get(u) || 0) + 1));
+            return m;
+        })();
+
+        // ВАЖНО: cdn2.thecatapi.com отдаёт картинки БЕЗ заголовка Access-Control-Allow-Origin.
+        // Из-за этого браузер блокирует их при crossorigin="anonymous" (CORS) и срабатывает onerror —
+        // хотя та же ссылка спокойно открывается в адресной строке (там CORS не применяется).
+        // Для экспорта карточки в PNG прогоняем такие картинки через прокси images.weserv.nl,
+        // который возвращает Access-Control-Allow-Origin: *.
+        function corsFriendlyUrl(url) {
+            try {
+                const u = new URL(url);
+                if (/(^|\.)thecatapi\.com$/i.test(u.hostname)) {
+                    return 'https://images.weserv.nl/?url=' + encodeURIComponent(u.href.replace(/^https?:\/\//, '')) + '&w=1200';
+                }
+            } catch (e) { /* это не URL — возвращаем как есть */ }
+            return url;
+        }
+
+        async function fetchJsonWithTimeout(url, timeoutMs = 8000) {
+            const controller = new AbortController();
+            const timer = setTimeout(() => controller.abort(), timeoutMs);
+            try {
+                const res = await fetch(url, { signal: controller.signal });
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                return await res.json();
+            } finally { clearTimeout(timer); }
+        }
+
+        const wikiPhotoCache = new Map();
+
+        // Wikipedia не любит десятки параллельных запросов (отвечает 429),
+        // поэтому ограничиваем одновременные обращения к нему.
+        const WIKI_CONCURRENCY = 3;
+        let wikiActive = 0;
+        const wikiWaiters = [];
+        async function fetchWikiThrottled(wikiTitle) {
+            if (!wikiTitle) return null;
+            if (wikiPhotoCache.has(wikiTitle)) return wikiPhotoCache.get(wikiTitle);
+            if (wikiActive < WIKI_CONCURRENCY) {
+                wikiActive++;
+            } else {
+                await new Promise(res => wikiWaiters.push(res));
+                wikiActive++;
+            }
+            try {
+                return await fetchExactWikiPhoto(wikiTitle);
+            } finally {
+                if (wikiWaiters.length) wikiWaiters.shift()();
+                else wikiActive--;
+            }
+        }
+
+        async function fetchExactWikiPhoto(wikiTitle) {
+            if (!wikiTitle) return null;
+            if (wikiPhotoCache.has(wikiTitle)) return wikiPhotoCache.get(wikiTitle);
+            try {
+                // Обычный REST endpoint блокирует запросы с file:// (Origin: null),
+                // поэтому используем action API с параметром origin=* — он отдаёт CORS-заголовки.
+                const apiUrl = 'https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*' +
+                    '&prop=pageimages&piprop=thumbnail&pithumbsize=800&redirects=1' +
+                    '&titles=' + encodeURIComponent(wikiTitle);
+                const data = await fetchJsonWithTimeout(apiUrl, 7000);
+                const pages = data?.query?.pages || {};
+                const page = Object.values(pages)[0];
+                let url = page?.thumbnail?.source || page?.original?.source || null;
+                const ok = (url && VALID_IMG_EXT_RE.test(url) && !EXCLUDE_URL_RE.test(url)) ? url : null;
+                wikiPhotoCache.set(wikiTitle, ok);
+                return ok;
+            } catch (e) { return null; }
+        }
+
+        async function fetchBreedPhotos(breed) {
+            if (breedPhotosCache.has(breed.id)) return breedPhotosCache.get(breed.id);
+
+            const staticUrl = BREED_PHOTO_URLS[breed.id];
+            // 1. Уникальная статическая ссылка — мгновенная загрузка
+            if (staticUrl && STATIC_USE_COUNT.get(staticUrl) === 1) {
+                breedPhotosCache.set(breed.id, [staticUrl]);
+                return [staticUrl];
+            }
+            // 2. Ссылка общая для нескольких пород — берём своё фото из Wikipedia,
+            //    а статическую оставляем запасным вариантом (если Wikipedia не ответит)
+            const wikiUrl = await fetchWikiThrottled(breed.wiki);
+            const result = [];
+            if (wikiUrl) result.push(wikiUrl);
+            if (staticUrl && staticUrl !== wikiUrl) result.push(staticUrl);
+            breedPhotosCache.set(breed.id, result);
+            return result;
+        }
+
+        // =========================================================================
+        // 5. СОСТОЯНИЕ И DOM
+        // =========================================================================
+        let currentQuestionIndex = 0;
+        let userAnswers = new Array(QUESTIONS.length).fill(null);
+        let quizTopMatches = [];
+        let activeBreed = null;
+        let activeMatchPercent = null;
+        let openedFromCatalog = false;
+        let activePhotos = [];
+        let activePhotoIndex = 0;
+        let activePhotoLoadId = 0;
+        let activePhotoImage = null;    // загруженный <img>, который показан на странице
+        let activePhotoCorsOk = false;  // можно ли рисовать его на canvas (нужно для PNG)
+        let activeFilter = 'all';
+        let toastTimeout = null;
+
+        const screenStart = document.getElementById('screen-start');
+        const screenQuiz = document.getElementById('screen-quiz');
+        const screenResult = document.getElementById('screen-result');
+        const screenCatalog = document.getElementById('screen-catalog');
+
+        const btnStart = document.getElementById('btn-start');
+        const btnBack = document.getElementById('btn-back');
+        const questionCounter = document.getElementById('question-counter');
+        const progressBar = document.getElementById('progress-bar');
+        const questionContainer = document.getElementById('question-container');
+        const questionText = document.getElementById('question-text');
+        const answersList = document.getElementById('answers-list');
+
+        const resultTopNav = document.getElementById('result-top-nav');
+        const resultMatchBadge = document.getElementById('result-match-badge');
+        const resultCoatBadge = document.getElementById('result-coat-badge');
+        const resultOriginBadge = document.getElementById('result-origin-badge');
+        const resultTitle = document.getElementById('result-title');
+        const resultEnName = document.getElementById('result-en-name');
+        const resultArchetype = document.getElementById('result-archetype');
+        const resultDescription = document.getElementById('result-description');
+        const runnerUpsSection = document.getElementById('runner-ups-section');
+        const runnerUpsList = document.getElementById('runner-ups-list');
+        const traitsContainer = document.getElementById('traits-container');
+
+        const photoSkeleton = document.getElementById('photo-skeleton');
+        const photoError = document.getElementById('photo-error');
+        const catPhoto = document.getElementById('cat-photo');
+        const btnRetryPhoto = document.getElementById('btn-retry-photo');
+        const btnNextPhoto = document.getElementById('btn-next-photo');
+        const btnNextPhotoText = document.getElementById('btn-next-photo-text');
+        const btnGoogleImages = document.getElementById('btn-google-images');
+
+        const btnShare = document.getElementById('btn-share');
+        const btnDownload = document.getElementById('btn-download');
+        const btnRestart = document.getElementById('btn-restart');
+
+        const catalogSearch = document.getElementById('catalog-search');
+        const catalogFiltersEl = document.getElementById('catalog-filters');
+        const catalogGrid = document.getElementById('catalog-grid');
+        const catalogCountBadge = document.getElementById('catalog-count-badge');
+
+        const toastEl = document.getElementById('toast');
+        const toastIcon = document.getElementById('toast-icon');
+        const toastMessage = document.getElementById('toast-message');
+
+        document.querySelectorAll('.breed-count-label').forEach(el => el.textContent = BREEDS.length);
+
+        function showToast(message, icon = '✅') {
+            toastIcon.textContent = icon;
+            toastMessage.textContent = message;
+            toastEl.classList.remove('translate-y-20', 'opacity-0');
+            toastEl.classList.add('translate-y-0', 'opacity-100');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toastEl.classList.add('translate-y-20', 'opacity-0');
+                toastEl.classList.remove('translate-y-0', 'opacity-100');
+            }, 2600);
+        }
+
+        function showScreen(screen) {
+            [screenStart, screenQuiz, screenResult, screenCatalog].forEach(s => s.classList.add('hidden'));
+            screen.classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // =========================================================================
+        // 6. ЛОГИКА ТЕСТА
+        // =========================================================================
+        function renderQuestion() {
+            const q = QUESTIONS[currentQuestionIndex];
+            const total = QUESTIONS.length;
+            questionCounter.textContent = `Вопрос ${currentQuestionIndex + 1} из ${total}`;
+            progressBar.style.width = `${((currentQuestionIndex + 1) / total) * 100}%`;
+            btnBack.disabled = currentQuestionIndex === 0;
+
+            questionContainer.classList.remove('animate-fade-in');
+            void questionContainer.offsetWidth;
+            questionContainer.classList.add('animate-fade-in');
+
+            questionText.textContent = q.text;
+            answersList.innerHTML = '';
+            const letters = ['А', 'Б', 'В', 'Г'];
+
+            q.options.forEach((opt, idx) => {
+                const isSelected = userAnswers[currentQuestionIndex] === idx;
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = `answer-btn w-full text-left p-3.5 sm:p-4 rounded-2xl border border-cream-200 bg-white flex items-start gap-3 cursor-pointer ${isSelected ? 'selected' : ''}`;
+                btn.innerHTML = `
+                    <span class="flex-shrink-0 w-7 h-7 rounded-xl bg-cream-100 text-espresso-800 font-bold text-xs flex items-center justify-center mt-0.5 border border-cream-200/80">${letters[idx]}</span>
+                    <span class="text-sm sm:text-[15px] text-espresso-900 leading-snug font-medium">${opt.text}</span>
+                `;
+                btn.addEventListener('click', () => {
+                    Array.from(answersList.children).forEach(el => el.classList.remove('selected'));
+                    btn.classList.add('selected');
+                    userAnswers[currentQuestionIndex] = idx;
+                    setTimeout(() => {
+                        if (currentQuestionIndex < QUESTIONS.length - 1) {
+                            currentQuestionIndex++;
+                            renderQuestion();
+                        } else {
+                            finishQuiz();
+                        }
+                    }, 190);
+                });
+                answersList.appendChild(btn);
+            });
+        }
+
+        function finishQuiz() {
+            const userVec = { social: 50, energy: 50, vocal: 50, affection: 50, curiosity: 50, independence: 50 };
+            userAnswers.forEach((optIdx, qIdx) => {
+                if (optIdx === null) return;
+                const deltas = QUESTIONS[qIdx].options[optIdx].d;
+                for (const key of Object.keys(userVec)) userVec[key] += (deltas[key] || 0);
+            });
+            for (const key of Object.keys(userVec)) userVec[key] = Math.max(0, Math.min(100, Math.round(userVec[key])));
+
+            const keys = ['social', 'energy', 'vocal', 'affection', 'curiosity', 'independence'];
+            const maxDist = Math.sqrt(keys.length * 100 * 100);
+
+            const scored = BREEDS.map(breed => {
+                let sumSq = 0;
+                for (const k of keys) { const diff = userVec[k] - breed.traits[k]; sumSq += diff * diff; }
+                const dist = Math.sqrt(sumSq);
+                const rawSim = Math.max(0, 1 - dist / (maxDist * 0.72));
+                const percent = Math.min(99, Math.max(60, Math.round(62 + rawSim * 37)));
+                return { breed, dist, percent };
+            });
+            scored.sort((a, b) => a.dist - b.dist);
+            quizTopMatches = scored.slice(0, 3);
+            openedFromCatalog = false;
+            openBreedCard(quizTopMatches[0].breed, quizTopMatches[0].percent, true);
+        }
+
+        // =========================================================================
+        // 7. КАРТОЧКА ПОРОДЫ И ФОТО
+        // =========================================================================
+        function applyLoadedPhoto(url, imgEl, corsOk, loadId) {
+            if (loadId !== activePhotoLoadId) return;
+            activePhotoImage = imgEl;
+            activePhotoCorsOk = corsOk;
+            catPhoto.src = url;
+            catPhoto.classList.remove('hidden');
+            photoSkeleton.classList.add('hidden');
+            photoError.classList.add('hidden');
+            btnDownload.disabled = false;
+        }
+
+        function showPhotoAtIndex(index, loadId) {
+            if (loadId !== activePhotoLoadId) return;
+            const url = activePhotos[index];
+            if (!url) { showPhotoError(); return; }
+
+            photoError.classList.add('hidden');
+            photoSkeleton.classList.remove('hidden');
+            catPhoto.classList.add('hidden');
+            btnDownload.disabled = true;
+
+            const failOver = () => {
+                if (loadId !== activePhotoLoadId) return;
+                activePhotos.splice(index, 1);
+                if (activePhotos.length > 0) {
+                    activePhotoIndex = index % activePhotos.length;
+                    showPhotoAtIndex(activePhotoIndex, loadId);
+                } else {
+                    showPhotoError();
+                }
+            };
+
+            // Шаг 1. CORS-загрузка: без неё нельзя нарисовать фото в PNG-карточке.
+            // Для cdn2.thecatapi.com используем прокси, отдающий Access-Control-Allow-Origin.
+            const corsImg = new Image();
+            corsImg.crossOrigin = 'anonymous';
+            corsImg.referrerPolicy = 'no-referrer';
+            corsImg.onload = () => applyLoadedPhoto(url, corsImg, true, loadId);
+            corsImg.onerror = () => {
+                if (loadId !== activePhotoLoadId) return;
+                // Шаг 2. Обычная загрузка без CORS: фото хотя бы покажется на странице.
+                const plainImg = new Image();
+                plainImg.referrerPolicy = 'no-referrer';
+                plainImg.onload = () => applyLoadedPhoto(url, plainImg, false, loadId);
+                plainImg.onerror = failOver;
+                plainImg.src = url;
+            };
+            corsImg.src = corsFriendlyUrl(url);
+        }
+
+        function showPhotoError() {
+            photoSkeleton.classList.add('hidden');
+            catPhoto.classList.add('hidden');
+            photoError.classList.remove('hidden');
+            btnDownload.disabled = true;
+        }
+
+        async function loadBreedPhotos(breed) {
+            const loadId = ++activePhotoLoadId;
+            activePhotos = [];
+            activePhotoIndex = 0;
+
+            photoError.classList.add('hidden');
+            catPhoto.classList.add('hidden');
+            photoSkeleton.classList.remove('hidden');
+            btnDownload.disabled = true;
+            btnNextPhoto.disabled = true;
+            btnNextPhotoText.textContent = 'Загружаем фото...';
+
+            const photos = await fetchBreedPhotos(breed);
+            if (loadId !== activePhotoLoadId) return;
+            activePhotos = [...photos];
+
+            if (activePhotos.length === 0) {
+                showPhotoError();
+                btnNextPhotoText.textContent = 'Другое фото';
+                return;
+            }
+            showPhotoAtIndex(0, loadId);
+            // Несколько фото — можно листать; одно — кнопка неактивна
+            if (activePhotos.length > 1) {
+                btnNextPhoto.disabled = false;
+                btnNextPhotoText.textContent = 'Другое фото';
+            } else {
+                btnNextPhoto.disabled = true;
+                btnNextPhotoText.textContent = 'Одно фото';
+            }
+        }
+
+        function openBreedCard(breed, matchPercent = null, showRunnerUps = false) {
+            activeBreed = breed;
+            activeMatchPercent = matchPercent;
+
+            btnGoogleImages.href = `https://www.google.com/search?tbm=isch&q=${encodeURIComponent(breed.ru + ' кошка порода')}`;
+
+            if (openedFromCatalog) {
+                resultTopNav.classList.remove('hidden');
+                resultTopNav.classList.add('flex');
+            } else {
+                resultTopNav.classList.add('hidden');
+                resultTopNav.classList.remove('flex');
+            }
+
+            if (matchPercent !== null) {
+                resultMatchBadge.textContent = `Совпадение ${matchPercent}%`;
+                resultMatchBadge.classList.remove('hidden');
+            } else {
+                resultMatchBadge.classList.add('hidden');
+            }
+
+            resultCoatBadge.textContent = breed.coatLabel;
+            resultOriginBadge.textContent = `🌍 ${breed.origin}`;
+            resultTitle.textContent = breed.ru;
+            resultEnName.textContent = breed.enName;
+            resultArchetype.textContent = `✨ ${breed.archetype}`;
+            resultDescription.textContent = breed.desc;
+
+            if (showRunnerUps && quizTopMatches.length >= 3) {
+                runnerUpsSection.classList.remove('hidden');
+                runnerUpsList.innerHTML = '';
+                quizTopMatches.forEach((item, idx) => {
+                    if (item.breed.id === breed.id) return;
+                    const card = document.createElement('button');
+                    card.type = 'button';
+                    card.className = 'text-left p-2.5 rounded-2xl bg-cream-100/90 hover:bg-cream-200/80 border border-cream-200 transition-all cursor-pointer flex items-center gap-2.5';
+                    card.innerHTML = `
+                        <div class="relative flex-shrink-0 w-12 h-12 rounded-xl overflow-hidden bg-cream-200 border border-cream-300/50 flex items-center justify-center">
+                            <div class="runner-ph absolute inset-0 shimmer-bg flex items-center justify-center text-sm">🐾</div>
+                            <img class="runner-img hidden w-full h-full object-cover" alt="${item.breed.ru}" referrerpolicy="no-referrer">
+                        </div>
+                        <div class="min-w-0 flex-1">
+                            <p class="text-xs font-bold text-espresso-900 truncate">#${idx + 1} ${item.breed.ru}</p>
+                            <p class="text-[11px] text-espresso-700 truncate">${item.breed.archetype}</p>
+                        </div>
+                        <span class="flex-shrink-0 px-2 py-0.5 rounded-lg bg-white text-terracotta-600 text-xs font-bold border border-cream-200">${item.percent}%</span>
+                    `;
+                    card.addEventListener('click', () => openBreedCard(item.breed, item.percent, true));
+                    runnerUpsList.appendChild(card);
+
+                    const imgEl = card.querySelector('.runner-img');
+                    const phEl = card.querySelector('.runner-ph');
+                    const runnerStatic = BREED_PHOTO_URLS[item.breed.id];
+                    const showRunnerThumb = (url) => {
+                        if (!url) { phEl.classList.remove('shimmer-bg'); phEl.textContent = '🐱'; return; }
+                        imgEl.onload = () => { imgEl.classList.remove('hidden'); phEl.classList.add('hidden'); };
+                        imgEl.onerror = () => { phEl.classList.remove('shimmer-bg'); phEl.textContent = '🐱'; };
+                        imgEl.src = url;
+                    };
+                    if (runnerStatic && STATIC_USE_COUNT.get(runnerStatic) === 1) {
+                        showRunnerThumb(runnerStatic);
+                    } else {
+                        fetchWikiThrottled(item.breed.wiki).then(w => showRunnerThumb(w || runnerStatic));
+                    }
+                });
+            } else {
+                runnerUpsSection.classList.add('hidden');
+            }
+
+            traitsContainer.innerHTML = TRAIT_META.map(t => `
+                <div>
+                    <div class="flex justify-between text-xs font-semibold text-espresso-800 mb-1">
+                        <span>${t.label}</span>
+                        <span id="val-${t.key}">0%</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-cream-200/80 rounded-full overflow-hidden">
+                        <div id="bar-${t.key}" class="trait-fill h-full ${t.color} rounded-full" style="width: 0%"></div>
+                    </div>
+                </div>
+            `).join('');
+
+            showScreen(screenResult);
+
+            setTimeout(() => {
+                TRAIT_META.forEach(t => {
+                    const val = breed.traits[t.key];
+                    const valEl = document.getElementById(`val-${t.key}`);
+                    const barEl = document.getElementById(`bar-${t.key}`);
+                    if (valEl && barEl) { valEl.textContent = `${val}%`; barEl.style.width = `${val}%`; }
+                });
+            }, 90);
+
+            loadBreedPhotos(breed);
+        }
+
+        // =========================================================================
+        // 8. ЭКСПОРТ PNG И ШАРИНГ
+        // =========================================================================
+        function drawCoverImage(ctx, img, x, y, w, h) {
+            const imgRatio = img.naturalWidth / img.naturalHeight;
+            const boxRatio = w / h;
+            let sx = 0, sy = 0, sw = img.naturalWidth, sh = img.naturalHeight;
+            if (imgRatio > boxRatio) { sw = img.naturalHeight * boxRatio; sx = (img.naturalWidth - sw) / 2; }
+            else { sh = img.naturalWidth / boxRatio; sy = (img.naturalHeight - sh) / 2; }
+            ctx.drawImage(img, sx, sy, sw, sh, x, y, w, h);
+        }
+
+        function handleDownloadCard() {
+            const currentUrl = activePhotos[activePhotoIndex];
+            if (!currentUrl || !activeBreed) return;
+
+            const renderCard = (img) => {
+                try {
+                    const cardW = 900, cardH = 1140;
+                    const c = document.createElement('canvas');
+                    c.width = cardW; c.height = cardH;
+                    const ctx = c.getContext('2d');
+                    ctx.fillStyle = '#FFFDF9'; ctx.fillRect(0, 0, cardW, cardH);
+
+                    const pad = 48;
+                    const imgW = cardW - pad * 2;
+                    const imgH = Math.round(imgW * 0.75);
+                    ctx.save();
+                    ctx.beginPath(); ctx.roundRect(pad, pad, imgW, imgH, 32); ctx.clip();
+                    if (img) {
+                        drawCoverImage(ctx, img, pad, pad, imgW, imgH);
+                    } else {
+                        // Источник не отдал CORS-заголовок — рисуем заглушку вместо пустого места
+                        const g = ctx.createLinearGradient(pad, pad, pad + imgW, pad + imgH);
+                        g.addColorStop(0, '#F8E8D4');
+                        g.addColorStop(1, '#F0D4B4');
+                        ctx.fillStyle = g;
+                        ctx.fillRect(pad, pad, imgW, imgH);
+                        ctx.fillStyle = '#D9724B';
+                        ctx.font = '900 120px Inter, sans-serif';
+                        ctx.textAlign = 'center';
+                        ctx.fillText('🐾', cardW / 2, pad + imgH / 2 + 40);
+                    }
+                    ctx.restore();
+
+                    let y = pad + imgH + 58;
+                    ctx.textAlign = 'center';
+                    ctx.fillStyle = '#D9724B';
+                    ctx.font = '700 24px Inter, sans-serif';
+                    const topLabel = activeMatchPercent !== null
+                        ? `СОВПАДЕНИЕ ${activeMatchPercent}%  •  ${activeBreed.origin.toUpperCase()}`
+                        : `${activeBreed.coatLabel.toUpperCase()}  •  ${activeBreed.origin.toUpperCase()}`;
+                    ctx.fillText(topLabel, cardW / 2, y);
+
+                    y += 58;
+                    ctx.fillStyle = '#2A1F1A';
+                    ctx.font = '800 46px Nunito, Inter, sans-serif';
+                    ctx.fillText(activeBreed.ru, cardW / 2, y);
+
+                    y += 42;
+                    ctx.fillStyle = '#5C473D';
+                    ctx.font = '600 26px Inter, sans-serif';
+                    ctx.fillText(`✨ ${activeBreed.archetype}`, cardW / 2, y);
+
+                    y += 48;
+                    const colW = 360;
+                    const startX = [70, 470];
+                    TRAIT_META.forEach((t, i) => {
+                        const col = i < 3 ? 0 : 1;
+                        const row = i % 3;
+                        const bx = startX[col];
+                        const by = y + row * 56;
+                        const val = activeBreed.traits[t.key];
+
+                        ctx.textAlign = 'left';
+                        ctx.fillStyle = '#3E2F28';
+                        ctx.font = '600 20px Inter, sans-serif';
+                        ctx.fillText(t.label, bx, by);
+
+                        ctx.textAlign = 'right';
+                        ctx.fillStyle = '#D9724B';
+                        ctx.fillText(`${val}%`, bx + colW, by);
+
+                        ctx.fillStyle = '#F0D4B4';
+                        ctx.beginPath(); ctx.roundRect(bx, by + 10, colW, 12, 6); ctx.fill();
+
+                        ctx.fillStyle = '#D9724B';
+                        ctx.beginPath(); ctx.roundRect(bx, by + 10, (colW * val) / 100, 12, 6); ctx.fill();
+                    });
+
+                    ctx.textAlign = 'center';
+                    ctx.fillStyle = '#9C8578';
+                    ctx.font = '500 20px Inter, sans-serif';
+                    ctx.fillText('Тест «Какой ты кот по породе?» • 79 пород', cardW / 2, cardH - 34);
+
+                    const dataUrl = c.toDataURL('image/png');
+                    const link = document.createElement('a');
+                    link.href = dataUrl;
+                    link.download = `cat-card-${activeBreed.id}.png`;
+                    document.body.appendChild(link);
+                    link.click();
+                    document.body.removeChild(link);
+                    showToast('Карточка PNG сохранена!', '🖼️');
+                } catch (err) {
+                    window.open(currentUrl, '_blank', 'noopener,noreferrer');
+                    showToast('Фото открыто в новой вкладке', '📷');
+                }
+            };
+
+            // Фото уже загружено с CORS — рисуем карточку сразу
+            if (activePhotoCorsOk && activePhotoImage && activePhotoImage.naturalWidth) {
+                renderCard(activePhotoImage);
+                return;
+            }
+
+            // Иначе пробуем загрузить с CORS через прокси; не вышло — карточка без фото
+            const img = new Image();
+            img.crossOrigin = 'anonymous';
+            img.referrerPolicy = 'no-referrer';
+            img.onload = () => renderCard(img);
+            img.onerror = () => renderCard(null);
+            img.src = corsFriendlyUrl(currentUrl);
+        }
+
+        function copyTextFallback(text) {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.position = 'fixed'; ta.style.opacity = '0';
+            document.body.appendChild(ta); ta.focus(); ta.select();
+            let ok = false;
+            try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+            document.body.removeChild(ta);
+            return ok;
+        }
+
+        async function handleShare() {
+            if (!activeBreed) return;
+            const matchStr = activeMatchPercent !== null ? ` (совпадение ${activeMatchPercent}%)` : '';
+            const text = `🐾 Я прошёл(а) тест «Какой ты кот по породе?» среди ${BREEDS.length} пород!\n\nМой результат: ${activeBreed.ru}${matchStr}\n✨ ${activeBreed.archetype}\n🌍 ${activeBreed.origin}\n\n${activeBreed.desc}\n\nА какой кот ты? 🐱`;
+            if (copyTextFallback(text)) showToast('Результат скопирован! Отправь другу', '📋');
+            if (navigator.share) {
+                try { await navigator.share({ title: 'Какой ты кот по породе?', text }); } catch (e) {}
+            }
+        }
+
+        // =========================================================================
+        // 9. КАТАЛОГ
+        // =========================================================================
+        function renderCatalogFilters() {
+            catalogFiltersEl.innerHTML = CATALOG_FILTERS.map(f => `
+                <button type="button" data-filter="${f.id}" class="filter-chip flex-shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-semibold border transition-colors cursor-pointer ${activeFilter === f.id ? 'bg-terracotta-500 text-white border-terracotta-500' : 'bg-cream-100 text-espresso-800 border-cream-200 hover:bg-cream-200/70'}">
+                    ${f.label}
+                </button>
+            `).join('');
+            catalogFiltersEl.querySelectorAll('.filter-chip').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    activeFilter = btn.dataset.filter;
+                    renderCatalogFilters();
+                    renderCatalogGrid();
+                });
+            });
+        }
+
+        function renderCatalogGrid() {
+            const q = catalogSearch.value.trim().toLowerCase();
+            const filtered = BREEDS.filter(b => {
+                const matchSearch = !q || b.ru.toLowerCase().includes(q) || b.enName.toLowerCase().includes(q) || b.origin.toLowerCase().includes(q);
+                if (!matchSearch) return false;
+                if (activeFilter === 'all') return true;
+                if (activeFilter === 'wild') return b.isWild;
+                return b.coat === activeFilter;
+            });
+
+            catalogCountBadge.textContent = `Показано: ${filtered.length}`;
+            if (filtered.length === 0) {
+                catalogGrid.innerHTML = `<div class="col-span-full text-center py-10 text-sm text-espresso-700">Порода не найдена 😿 Попробуй другой запрос</div>`;
+                return;
+            }
+
+            catalogGrid.innerHTML = '';
+            filtered.forEach(b => {
+                const item = document.createElement('button');
+                item.type = 'button';
+                item.dataset.breedId = b.id;
+                item.className = 'text-left p-2.5 rounded-2xl bg-cream-100/75 hover:bg-cream-200/70 border border-cream-200/80 transition-all cursor-pointer flex items-center gap-3';
+                item.innerHTML = `
+                    <div class="relative flex-shrink-0 w-14 h-14 rounded-xl overflow-hidden bg-cream-200 border border-cream-300/50 flex items-center justify-center">
+                        <div class="cat-ph absolute inset-0 shimmer-bg flex items-center justify-center text-base">🐾</div>
+                        <img class="cat-thumb hidden w-full h-full object-cover" alt="${b.ru}" referrerpolicy="no-referrer">
+                    </div>
+                    <div class="min-w-0 flex-1">
+                        <p class="text-sm font-bold text-espresso-900 truncate">${b.ru}</p>
+                        <p class="text-[11px] text-espresso-700/80 truncate">${b.enName}</p>
+                        <p class="text-[11px] text-terracotta-600 font-medium truncate mt-0.5">${b.coatLabel} • ${b.origin}</p>
+                    </div>
+                `;
+                item.addEventListener('click', () => { openedFromCatalog = true; openBreedCard(b, null, false); });
+                catalogGrid.appendChild(item);
+
+                // Миниатюра: сразу показываем статическую ссылку, а если она общая
+                // для нескольких пород — тихо подменяем настоящим фото из Wikipedia
+                const imgEl = item.querySelector('.cat-thumb');
+                const phEl = item.querySelector('.cat-ph');
+                const staticUrl = BREED_PHOTO_URLS[b.id];
+                const applyThumb = (url) => {
+                    if (!url) { phEl.classList.remove('shimmer-bg'); phEl.textContent = '🐱'; return; }
+                    imgEl.onload = () => { imgEl.classList.remove('hidden'); phEl.classList.add('hidden'); };
+                    imgEl.onerror = () => { phEl.classList.remove('shimmer-bg'); phEl.textContent = '🐱'; };
+                    imgEl.src = url;
+                };
+                if (staticUrl) {
+                    applyThumb(staticUrl);
+                    if (STATIC_USE_COUNT.get(staticUrl) > 1) {
+                        // Подменяем миниатюру только если фото из Wikipedia реально загрузилось
+                        fetchWikiThrottled(b.wiki).then(u => {
+                            if (!u) return;
+                            const probe = new Image();
+                            probe.referrerPolicy = 'no-referrer';
+                            probe.onload = () => applyThumb(u);
+                            probe.onerror = () => {};
+                            probe.src = u;
+                        });
+                    }
+                } else {
+                    fetchWikiThrottled(b.wiki).then(applyThumb);
+                }
+            });
+        }
+
+        function openCatalog() {
+            renderCatalogFilters();
+            renderCatalogGrid();
+            showScreen(screenCatalog);
+        }
+
+        // =========================================================================
+        // 10. ОБРАБОТЧИКИ
+        // =========================================================================
+        btnStart.addEventListener('click', () => {
+            currentQuestionIndex = 0;
+            userAnswers = new Array(QUESTIONS.length).fill(null);
+            showScreen(screenQuiz);
+            renderQuestion();
+        });
+
+        btnBack.addEventListener('click', () => {
+            if (currentQuestionIndex > 0) { currentQuestionIndex--; renderQuestion(); }
+        });
+
+        btnNextPhoto.addEventListener('click', () => {
+            if (activePhotos.length <= 1) return;
+            activePhotoIndex = (activePhotoIndex + 1) % activePhotos.length;
+            showPhotoAtIndex(activePhotoIndex, activePhotoLoadId);
+        });
+
+        btnRetryPhoto.addEventListener('click', () => {
+            if (!activeBreed) return;
+            breedPhotosCache.delete(activeBreed.id);
+            loadBreedPhotos(activeBreed);
+        });
+
+        btnShare.addEventListener('click', handleShare);
+        btnDownload.addEventListener('click', handleDownloadCard);
+
+        btnRestart.addEventListener('click', () => {
+            currentQuestionIndex = 0;
+            userAnswers = new Array(QUESTIONS.length).fill(null);
+            showScreen(screenStart);
+        });
+
+        document.getElementById('btn-open-catalog-start').addEventListener('click', openCatalog);
+        document.getElementById('btn-open-catalog-result').addEventListener('click', openCatalog);
+        document.getElementById('btn-back-to-catalog').addEventListener('click', openCatalog);
+        document.getElementById('btn-catalog-home').addEventListener('click', () => showScreen(screenStart));
+        catalogSearch.addEventListener('input', renderCatalogGrid);
+    </script>
+</body>
+</html>

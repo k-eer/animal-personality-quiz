@@ -1,0 +1,2851 @@
+[
+ {
+  "ru": "Австралийская овчарка",
+  "en": "Australian Shepherd",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Группа 1",
+  "year": "1996 2007"
+ },
+ {
+  "ru": "Австралийский келпи",
+  "en": "Australian Kelpie",
+  "origin": "Австралия",
+  "group": "Группа 1",
+  "year": "1973"
+ },
+ {
+  "ru": "Белая швейцарская овчарка",
+  "en": "White Swiss Shepherd Dog",
+  "origin": "Швейцария",
+  "group": "Группа 1",
+  "year": "2002 2011"
+ },
+ {
+  "ru": "Бельгийская овчарка",
+  "en": "Belgian Shepherd",
+  "origin": "Бельгия",
+  "group": "Группа 1",
+  "year": "1956"
+ },
+ {
+  "ru": "Бергамская овчарка",
+  "en": "Bergamasco Shepherd",
+  "origin": "Италия",
+  "group": "Группа 1",
+  "year": "1956"
+ },
+ {
+  "ru": "Бобтейл",
+  "en": "Old English Sheepdog (Bobtail)",
+  "origin": "Великобритания",
+  "group": "Группа 1",
+  "year": "1963"
+ },
+ {
+  "ru": "Бордер-колли",
+  "en": "Border Collie",
+  "origin": "Великобритания",
+  "group": "Группа 1",
+  "year": "1977"
+ },
+ {
+  "ru": "Бородатый колли",
+  "en": "Bearded Collie",
+  "origin": "Великобритания",
+  "group": "Группа 1",
+  "year": "1967"
+ },
+ {
+  "ru": "Босерон",
+  "en": "Beauceron",
+  "origin": "Франция",
+  "group": "Группа 1",
+  "year": "1963"
+ },
+ {
+  "ru": "Бриар",
+  "en": "Briard",
+  "origin": "Франция",
+  "group": "Группа 1",
+  "year": "1954"
+ },
+ {
+  "ru": "Волчья собака Сарлоса",
+  "en": "Saarloos Wolfdog",
+  "origin": "Нидерланды",
+  "group": "Группа 1",
+  "year": "1981"
+ },
+ {
+  "ru": "Голландская овчарка",
+  "en": "Dutch Shepherd Dog",
+  "origin": "Нидерланды",
+  "group": "Группа 1",
+  "year": "1955"
+ },
+ {
+  "ru": "Каталонская овчарка",
+  "en": "Catalan Sheepdog",
+  "origin": "Испания",
+  "group": "Группа 1",
+  "year": "1954"
+ },
+ {
+  "ru": "Колли длинношёрстный",
+  "en": "Collie Rough",
+  "origin": "Великобритания",
+  "group": "Группа 1",
+  "year": "1955"
+ },
+ {
+  "ru": "Колли короткошёрстный",
+  "en": "Collie Smooth",
+  "origin": "Великобритания",
+  "group": "Группа 1",
+  "year": "1974"
+ },
+ {
+  "ru": "Комондор",
+  "en": "Komondor",
+  "origin": "Венгрия",
+  "group": "Группа 1",
+  "year": "1954"
+ },
+ {
+  "ru": "Кувас",
+  "en": "Kuvasz",
+  "origin": "Венгрия",
+  "group": "Группа 1",
+  "year": "1954"
+ },
+ {
+  "ru": "Ланкаширский хилер",
+  "en": "Lancashire Heeler",
+  "origin": "Великобритания",
+  "group": "Группа 1",
+  "year": "2016"
+ },
+ {
+  "ru": "Майоркская овчарка",
+  "en": "Majorca Shepherd Dog",
+  "origin": "Испания",
+  "group": "Группа 1",
+  "year": "1982"
+ },
+ {
+  "ru": "Мареммо-абруццкая овчарка",
+  "en": "Maremma Sheepdog",
+  "origin": "Италия",
+  "group": "Группа 1",
+  "year": "1956"
+ },
+ {
+  "ru": "Миниатюрная американская овчарка",
+  "en": "Miniature American Shepherd",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Группа 1",
+  "year": "2019"
+ },
+ {
+  "ru": "Муди",
+  "en": "Mudi",
+  "origin": "Венгрия",
+  "group": "Группа 1",
+  "year": "1963"
+ },
+ {
+  "ru": "Немецкая овчарка",
+  "en": "German Shepherd",
+  "origin": "Германия",
+  "group": "Группа 1",
+  "year": "1955"
+ },
+ {
+  "ru": "Пикардийская овчарка",
+  "en": "Picardy Sheepdog",
+  "origin": "Франция",
+  "group": "Группа 1",
+  "year": "1955"
+ },
+ {
+  "ru": "Пиренейская овчарка",
+  "en": "Pyrenean Shepherd",
+  "origin": "Франция",
+  "group": "Группа 1",
+  "year": "1955"
+ },
+ {
+  "ru": "Польская низинная овчарка",
+  "en": "Polish Lowland Sheepdog",
+  "origin": "Польша",
+  "group": "Группа 1",
+  "year": "1963"
+ },
+ {
+  "ru": "Польская подгалянская овчарка",
+  "en": "Tatra Shepherd Dog",
+  "origin": "Польша",
+  "group": "Группа 1",
+  "year": "1963"
+ },
+ {
+  "ru": "Португальская овчарка",
+  "en": "Portuguese Sheepdog",
+  "origin": "Португалия",
+  "group": "Группа 1",
+  "year": "1954"
+ },
+ {
+  "ru": "Пули",
+  "en": "Puli",
+  "origin": "Венгрия",
+  "group": "Группа 1",
+  "year": "1954"
+ },
+ {
+  "ru": "Пуми",
+  "en": "Pumi",
+  "origin": "Венгрия",
+  "group": "Группа 1",
+  "year": "1954"
+ },
+ {
+  "ru": "Румынская карпатская овчарка",
+  "en": "Carpathian Shepherd Dog",
+  "origin": "Румыния",
+  "group": "Группа 1",
+  "year": "2005 2015"
+ },
+ {
+  "ru": "Румынская миоритская овчарка",
+  "en": "Romanian Mioritic Shepherd Dog",
+  "origin": "Румыния",
+  "group": "Группа 1",
+  "year": "2005 2015"
+ },
+ {
+  "ru": "Словацкий чувач",
+  "en": "Slovakian Chuvach",
+  "origin": "Словакия",
+  "group": "Группа 1",
+  "year": "1966"
+ },
+ {
+  "ru": "Схипперке",
+  "en": "Schipperke",
+  "origin": "Бельгия",
+  "group": "Группа 1",
+  "year": "1954"
+ },
+ {
+  "ru": "Хорватская овчарка",
+  "en": "Croatian Sheepdog",
+  "origin": "Хорватия",
+  "group": "Группа 1",
+  "year": "1967"
+ },
+ {
+  "ru": "Чехословацкая волчья собака",
+  "en": "Czechoslovakian Wolfdog",
+  "origin": "Словакия",
+  "group": "Группа 1",
+  "year": "1999"
+ },
+ {
+  "ru": "Чешская пастушья собака",
+  "en": "Bohemian Shepherd Dog",
+  "origin": "Чехия",
+  "group": "Группа 1",
+  "year": "2019"
+ },
+ {
+  "ru": "Шапендуа",
+  "en": "Dutch Schapendoes",
+  "origin": "Нидерланды",
+  "group": "Группа 1",
+  "year": "1991"
+ },
+ {
+  "ru": "Шелти",
+  "en": "Shetland Sheepdog",
+  "origin": "Великобритания",
+  "group": "Группа 1",
+  "year": "1954"
+ },
+ {
+  "ru": "Южнорусская овчарка",
+  "en": "South Russian Shepherd Dog",
+  "origin": "Россия",
+  "group": "Группа 1",
+  "year": "1983"
+ },
+ {
+  "ru": "Австралийская короткохвостая пастушья собака",
+  "en": "Australian Stumpy Tail Cattle Dog",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Группа 1",
+  "year": "2005"
+ },
+ {
+  "ru": "Австралийский хилер",
+  "en": "Australian Cattle Dog",
+  "origin": "Австралия",
+  "group": "Группа 1",
+  "year": "1972"
+ },
+ {
+  "ru": "Арденнский бувье",
+  "en": "Bouvier des Ardennes",
+  "origin": "Бельгия",
+  "group": "Группа 1",
+  "year": "1955"
+ },
+ {
+  "ru": "Вельш-корги-кардиган",
+  "en": "Welsh Corgi Cardigan",
+  "origin": "Великобритания",
+  "group": "Группа 1",
+  "year": "1963"
+ },
+ {
+  "ru": "Вельш-корги-пемброк",
+  "en": "Welsh Corgi Pembroke",
+  "origin": "Великобритания",
+  "group": "Группа 1",
+  "year": "1963"
+ },
+ {
+  "ru": "Фландрский бувье",
+  "en": "Bouvier des Flandres",
+  "origin": "Бельгия",
+  "group": "Группа 1",
+  "year": "1955"
+ },
+ {
+  "ru": "Австрийский пинчер",
+  "en": "Austrian Pinscher",
+  "origin": "Австрия",
+  "group": "Группа 2",
+  "year": "1954"
+ },
+ {
+  "ru": "Аффенпинчер",
+  "en": "Affenpinscher",
+  "origin": "Германия",
+  "group": "Группа 2",
+  "year": "1955"
+ },
+ {
+  "ru": "Голландский смоусхонд",
+  "en": "Dutch Smoushond",
+  "origin": "Нидерланды",
+  "group": "Группа 2",
+  "year": "1981"
+ },
+ {
+  "ru": "Датско-шведская фермерская собака",
+  "en": "Danish-Swedish Farmdog",
+  "origin": "Дания",
+  "group": "Группа 2",
+  "year": "2008 2019"
+ },
+ {
+  "ru": "Доберман",
+  "en": "Dobermann",
+  "origin": "Германия",
+  "group": "Группа 2",
+  "year": "1955"
+ },
+ {
+  "ru": "Миттельшнауцер",
+  "en": "Schnauzer",
+  "origin": "Германия",
+  "group": "Группа 2",
+  "year": "1955"
+ },
+ {
+  "ru": "Немецкий пинчер",
+  "en": "German Pinscher",
+  "origin": "Германия",
+  "group": "Группа 2",
+  "year": "1955"
+ },
+ {
+  "ru": "Ризеншнауцер",
+  "en": "Giant Schnauzer",
+  "origin": "Германия",
+  "group": "Группа 2",
+  "year": "1955"
+ },
+ {
+  "ru": "Русский чёрный терьер",
+  "en": "Russian Black Terrier",
+  "origin": "Россия",
+  "group": "Группа 2",
+  "year": "1983"
+ },
+ {
+  "ru": "Цвергпинчер",
+  "en": "Miniature Pinscher",
+  "origin": "Германия",
+  "group": "Группа 2",
+  "year": "1955"
+ },
+ {
+  "ru": "Цвергшнауцер",
+  "en": "Miniature Schnauzer",
+  "origin": "Германия",
+  "group": "Группа 2",
+  "year": "1955"
+ },
+ {
+  "ru": "Азорская пастушья собака",
+  "en": "Saint Miguel Cattle Dog",
+  "origin": "Португалия",
+  "group": "Группа 2",
+  "year": "1995 2007"
+ },
+ {
+  "ru": "Аиди",
+  "en": "Atlas Mountain Dog — Aidi",
+  "origin": "Марокко",
+  "group": "Группа 2",
+  "year": "1963"
+ },
+ {
+  "ru": "Анатолийская овчарка",
+  "en": "Anatolian Shepherd Dog",
+  "origin": "Турция",
+  "group": "Группа 2",
+  "year": "1989"
+ },
+ {
+  "ru": "Английский бульдог",
+  "en": "Bulldog",
+  "origin": "Великобритания",
+  "group": "Группа 2",
+  "year": "1955"
+ },
+ {
+  "ru": "Английский мастиф",
+  "en": "Mastiff",
+  "origin": "Великобритания",
+  "group": "Группа 2",
+  "year": "1964"
+ },
+ {
+  "ru": "Аргентинский дог",
+  "en": "Dogo Argentino",
+  "origin": "Аргентина",
+  "group": "Группа 2",
+  "year": "1973"
+ },
+ {
+  "ru": "Бордоский дог",
+  "en": "Dogue de Bordeaux",
+  "origin": "Франция",
+  "group": "Группа 2",
+  "year": "1954"
+ },
+ {
+  "ru": "Бразильский фила",
+  "en": "Fila Brasileiro",
+  "origin": "Бразилия",
+  "group": "Группа 2",
+  "year": "1960"
+ },
+ {
+  "ru": "Брохольмер",
+  "en": "Broholmer",
+  "origin": "Дания",
+  "group": "Группа 2",
+  "year": "1982"
+ },
+ {
+  "ru": "Буковинская овчарка",
+  "en": "Southeastern European Shepherd (Bucovina Shepherd Dog)",
+  "origin": "Румыния",
+  "group": "Группа 2",
+  "year": "2009 2019"
+ },
+ {
+  "ru": "Бульмастиф",
+  "en": "Bullmastiff",
+  "origin": "Великобритания",
+  "group": "Группа 2",
+  "year": "1955"
+ },
+ {
+  "ru": "Испанский мастиф",
+  "en": "Spanish Mastiff",
+  "origin": "Испания",
+  "group": "Группа 2",
+  "year": "1954"
+ },
+ {
+  "ru": "Ка-де-бо",
+  "en": "Majorca Mastiff",
+  "origin": "Испания",
+  "group": "Группа 2",
+  "year": "1963"
+ },
+ {
+  "ru": "Кавказская овчарка",
+  "en": "Caucasian Shepherd Dog",
+  "origin": "Россия",
+  "group": "Группа 2",
+  "year": "1984"
+ },
+ {
+  "ru": "Канарский дог",
+  "en": "Dogo Canario",
+  "origin": "Испания",
+  "group": "Группа 2",
+  "year": "2001 2011"
+ },
+ {
+  "ru": "Кане-корсо",
+  "en": "Italian Corso Dog",
+  "origin": "Италия",
+  "group": "Группа 2",
+  "year": "1996 2007"
+ },
+ {
+  "ru": "Као де кастро-лаборейро",
+  "en": "Castro Laboreiro Dog",
+  "origin": "Португалия",
+  "group": "Группа 2",
+  "year": "1955"
+ },
+ {
+  "ru": "Континентальный бульдог",
+  "en": "Continental bulldog",
+  "origin": "Швейцария",
+  "group": "Группа 2",
+  "year": "2022"
+ },
+ {
+  "ru": "Крашская овчарка",
+  "en": "Karst Shepherd Dog",
+  "origin": "Словения",
+  "group": "Группа 2",
+  "year": "1969"
+ },
+ {
+  "ru": "Ландсир",
+  "en": "Landseer",
+  "origin": "Германия",
+  "group": "Группа 2",
+  "year": "1960"
+ },
+ {
+  "ru": "Леонбергер",
+  "en": "Leonberger",
+  "origin": "Германия",
+  "group": "Группа 2",
+  "year": "1955"
+ },
+ {
+  "ru": "Неаполитанский мастиф",
+  "en": "Neapolitan Mastiff",
+  "origin": "Италия",
+  "group": "Группа 2",
+  "year": "1956"
+ },
+ {
+  "ru": "Немецкий боксёр",
+  "en": "Boxer",
+  "origin": "Германия",
+  "group": "Группа 2",
+  "year": "1955"
+ },
+ {
+  "ru": "Немецкий дог",
+  "en": "Great Dane",
+  "origin": "Германия",
+  "group": "Группа 2",
+  "year": "1961"
+ },
+ {
+  "ru": "Ньюфаундленд",
+  "en": "Newfoundland",
+  "origin": "Канада",
+  "group": "Группа 2",
+  "year": "1954"
+ },
+ {
+  "ru": "Пиренейская горная собака",
+  "en": "Pyrenean Mountain Dog",
+  "origin": "Франция",
+  "group": "Группа 2",
+  "year": "1955"
+ },
+ {
+  "ru": "Пиренейский мастиф",
+  "en": "Pyrenean Mastiff",
+  "origin": "Испания",
+  "group": "Группа 2",
+  "year": "1954"
+ },
+ {
+  "ru": "Рафейру ду Алентежу",
+  "en": "Rafeiro of Alentejo",
+  "origin": "Португалия",
+  "group": "Группа 2",
+  "year": "1954"
+ },
+ {
+  "ru": "Ротвейлер",
+  "en": "Rottweiler",
+  "origin": "Германия",
+  "group": "Группа 2",
+  "year": "1955"
+ },
+ {
+  "ru": "Сенбернар",
+  "en": "St. Bernard",
+  "origin": "Швейцария",
+  "group": "Группа 2",
+  "year": "1954"
+ },
+ {
+  "ru": "Среднеазиатская овчарка",
+  "en": "Central Asia Shepherd Dog",
+  "origin": "Россия",
+  "group": "Группа 2",
+  "year": "1989"
+ },
+ {
+  "ru": "Тибетский мастиф",
+  "en": "Tibetan Mastiff",
+  "origin": "Тибет (1912—1951)",
+  "group": "Группа 2",
+  "year": "1961"
+ },
+ {
+  "ru": "Торньяк",
+  "en": "Bosnian-Herzegovinian-Croatian Shepherd Dog",
+  "origin": "Босния и Герцеговина",
+  "group": "Группа 2",
+  "year": "2007"
+ },
+ {
+  "ru": "Тоса-ину",
+  "en": "Tosa",
+  "origin": "Япония",
+  "group": "Группа 2",
+  "year": "1964"
+ },
+ {
+  "ru": "Уругвайский симаррон",
+  "en": "Uruguayan Cimarron",
+  "origin": "Уругвай",
+  "group": "Группа 2",
+  "year": "2006"
+ },
+ {
+  "ru": "Ховаварт",
+  "en": "Hovawart",
+  "origin": "Германия",
+  "group": "Группа 2",
+  "year": "1955"
+ },
+ {
+  "ru": "Шарпей",
+  "en": "Shar Pei",
+  "origin": "Китай",
+  "group": "Группа 2",
+  "year": "1981"
+ },
+ {
+  "ru": "Шарпланинская овчарка",
+  "en": "Yugoslavian Shepherd Dog - Sharplaninac",
+  "origin": "Сербия",
+  "group": "Группа 2",
+  "year": "1957"
+ },
+ {
+  "ru": "Эштрельская овчарка",
+  "en": "Estrela Mountain Dog",
+  "origin": "Португалия",
+  "group": "Группа 2",
+  "year": "1955"
+ },
+ {
+  "ru": "Аппенцеллер зенненхунд",
+  "en": "Appenzell Cattle Dog",
+  "origin": "Швейцария",
+  "group": "Группа 2",
+  "year": "1954"
+ },
+ {
+  "ru": "Бернский зенненхунд",
+  "en": "Bernese Mountain Dog",
+  "origin": "Швейцария",
+  "group": "Группа 2",
+  "year": "1954"
+ },
+ {
+  "ru": "Большой швейцарский зенненхунд",
+  "en": "Great Swiss Mountain Dog",
+  "origin": "Швейцария",
+  "group": "Группа 2",
+  "year": "1954"
+ },
+ {
+  "ru": "Энтлебухер зенненхунд",
+  "en": "Entlebuch Cattle Dog",
+  "origin": "Швейцария",
+  "group": "Группа 2",
+  "year": "1954"
+ },
+ {
+  "ru": "Бедлингтон-терьер",
+  "en": "Bedlington Terrier",
+  "origin": "Великобритания",
+  "group": "Группа 3",
+  "year": "1963"
+ },
+ {
+  "ru": "Бордер-терьер",
+  "en": "Border Terrier",
+  "origin": "Великобритания",
+  "group": "Группа 3",
+  "year": "1963"
+ },
+ {
+  "ru": "Бразильский терьер",
+  "en": "Brazilian Terrier",
+  "origin": "Бразилия",
+  "group": "Группа 3",
+  "year": "1995 2007"
+ },
+ {
+  "ru": "Валенсийский ратер",
+  "en": "Valencian Terrier",
+  "origin": "Испания",
+  "group": "Группа 3",
+  "year": "2022"
+ },
+ {
+  "ru": "Вельштерьер",
+  "en": "Welsh Terrier",
+  "origin": "Великобритания",
+  "group": "Группа 3",
+  "year": "1954"
+ },
+ {
+  "ru": "Глен оф Имаал терьер",
+  "en": "Irish Glen of Imaal Terrier",
+  "origin": "Ирландия",
+  "group": "Группа 3",
+  "year": "1975"
+ },
+ {
+  "ru": "Ирландский мягкошёрстный пшеничный терьер",
+  "en": "Irish Soft Coated Wheaten Terrier",
+  "origin": "Ирландия",
+  "group": "Группа 3",
+  "year": "1957"
+ },
+ {
+  "ru": "Ирландский терьер",
+  "en": "Irish Terrier",
+  "origin": "Ирландия",
+  "group": "Группа 3",
+  "year": "1955"
+ },
+ {
+  "ru": "Керри-блю-терьер",
+  "en": "Kerry Blue Terrier",
+  "origin": "Ирландия",
+  "group": "Группа 3",
+  "year": "1963"
+ },
+ {
+  "ru": "Лейкленд-терьер",
+  "en": "Lakeland Terrier",
+  "origin": "Великобритания",
+  "group": "Группа 3",
+  "year": "1954"
+ },
+ {
+  "ru": "Манчестер-терьер",
+  "en": "Manchester Terrier",
+  "origin": "Великобритания",
+  "group": "Группа 3",
+  "year": "1954"
+ },
+ {
+  "ru": "Немецкий ягдтерьер",
+  "en": "German Hunting Terrier",
+  "origin": "Германия",
+  "group": "Группа 3",
+  "year": "1954"
+ },
+ {
+  "ru": "Парсон-рассел-терьер",
+  "en": "Parson Russell Terrier",
+  "origin": "Великобритания",
+  "group": "Группа 3",
+  "year": "1990 2001"
+ },
+ {
+  "ru": "Фокстерьер гладкошёрстный",
+  "en": "Fox Terrier (Smooth)",
+  "origin": "Великобритания",
+  "group": "Группа 3",
+  "year": "1993"
+ },
+ {
+  "ru": "Фокстерьер жесткошёрстный",
+  "en": "Fox Terrier (Wire)",
+  "origin": "Великобритания",
+  "group": "Группа 3",
+  "year": "1955"
+ },
+ {
+  "ru": "Эрдельтерьер",
+  "en": "Airedale Terrier",
+  "origin": "Великобритания",
+  "group": "Группа 3",
+  "year": "1963"
+ },
+ {
+  "ru": "Австралийский терьер",
+  "en": "Australian Terrier",
+  "origin": "Австралия",
+  "group": "Группа 3",
+  "year": "1963"
+ },
+ {
+  "ru": "Вест-хайленд-уайт-терьер",
+  "en": "West Highland White Terrier",
+  "origin": "Великобритания",
+  "group": "Группа 3",
+  "year": "1954"
+ },
+ {
+  "ru": "Джек-рассел-терьер",
+  "en": "Jack Russell Terrier",
+  "origin": "Австралия",
+  "group": "Группа 3",
+  "year": "2000 2003"
+ },
+ {
+  "ru": "Денди-динмонт-терьер",
+  "en": "Dandie Dinmont Terrier",
+  "origin": "Великобритания",
+  "group": "Группа 3",
+  "year": "1955"
+ },
+ {
+  "ru": "Керн-терьер",
+  "en": "Cairn Terrier",
+  "origin": "Великобритания",
+  "group": "Группа 3",
+  "year": "1963"
+ },
+ {
+  "ru": "Норфолк-терьер",
+  "en": "Norfolk Terrier",
+  "origin": "Великобритания",
+  "group": "Группа 3",
+  "year": "1966"
+ },
+ {
+  "ru": "Норвич-терьер",
+  "en": "Norwich Terrier",
+  "origin": "Великобритания",
+  "group": "Группа 3",
+  "year": "1954"
+ },
+ {
+  "ru": "Силихем-терьер",
+  "en": "Sealyham Terrier",
+  "origin": "Великобритания",
+  "group": "Группа 3",
+  "year": "1954"
+ },
+ {
+  "ru": "Скайтерьер",
+  "en": "Skye Terrier",
+  "origin": "Великобритания",
+  "group": "Группа 3",
+  "year": "1954"
+ },
+ {
+  "ru": "Чешский терьер",
+  "en": "Cesky Terrier",
+  "origin": "Чехия",
+  "group": "Группа 3",
+  "year": "1963"
+ },
+ {
+  "ru": "Шотландский терьер",
+  "en": "Scottish Terrier",
+  "origin": "Великобритания",
+  "group": "Группа 3",
+  "year": "1954"
+ },
+ {
+  "ru": "Японский терьер",
+  "en": "Japanese Terrier",
+  "origin": "Япония",
+  "group": "Группа 3",
+  "year": "1964"
+ },
+ {
+  "ru": "Американский стаффордширский терьер",
+  "en": "American Staffordshire Terrier",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Группа 3",
+  "year": "1963"
+ },
+ {
+  "ru": "Бультерьер",
+  "en": "Bull Terrier",
+  "origin": "Великобритания",
+  "group": "Группа 3",
+  "year": "1993"
+ },
+ {
+  "ru": "Миниатюрный бультерьер",
+  "en": "Miniature Bull Terrier",
+  "origin": "Великобритания",
+  "group": "Группа 3",
+  "year": "2011 2011"
+ },
+ {
+  "ru": "Стаффордширский бультерьер",
+  "en": "Staffordshire Bull Terrier",
+  "origin": "Великобритания",
+  "group": "Группа 3",
+  "year": "1954"
+ },
+ {
+  "ru": "Австралийский шелковистый терьер",
+  "en": "Australian Silky Terrier",
+  "origin": "Австралия",
+  "group": "Группа 3",
+  "year": "1962"
+ },
+ {
+  "ru": "Английский тойтерьер",
+  "en": "English Toy Terrier (Black & Tan)",
+  "origin": "Великобритания",
+  "group": "Группа 3",
+  "year": "1963"
+ },
+ {
+  "ru": "Йоркширский терьер",
+  "en": "Yorkshire Terrier",
+  "origin": "Великобритания",
+  "group": "Группа 3",
+  "year": "1954"
+ },
+ {
+  "ru": "Такса",
+  "en": "Dachshund",
+  "origin": "Германия",
+  "group": "Группа 4",
+  "year": "1955"
+ },
+ {
+  "ru": "англ.",
+  "en": "Miniature Dachshund:",
+  "origin": "",
+  "group": "Группа 4",
+  "year": ""
+ },
+ {
+  "ru": "Аляскинский маламут",
+  "en": "Alaskan Malamute",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Группа 5",
+  "year": "1963"
+ },
+ {
+  "ru": "Гренландская собака",
+  "en": "Greenland Dog",
+  "origin": "Дания",
+  "group": "Группа 5",
+  "year": "1967"
+ },
+ {
+  "ru": "Самоедская собака",
+  "en": "Samoyed",
+  "origin": "Россия",
+  "group": "Группа 5",
+  "year": "1959"
+ },
+ {
+  "ru": "Сибирский хаски",
+  "en": "Siberian Husky",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Группа 5",
+  "year": "1966"
+ },
+ {
+  "ru": "Якутская лайка",
+  "en": "Yakutian Laika",
+  "origin": "Россия",
+  "group": "Группа 5",
+  "year": "2019"
+ },
+ {
+  "ru": "Восточно-сибирская лайка",
+  "en": "East-Siberian Laika",
+  "origin": "Россия",
+  "group": "Группа 5",
+  "year": "1980"
+ },
+ {
+  "ru": "Западно-сибирская лайка",
+  "en": "West-Siberian Laika",
+  "origin": "Россия",
+  "group": "Группа 5",
+  "year": "1980"
+ },
+ {
+  "ru": "Карельская медвежья собака",
+  "en": "Karelian Bear Dog",
+  "origin": "Финляндия",
+  "group": "Группа 5",
+  "year": "1954"
+ },
+ {
+  "ru": "Норботтен шпиц",
+  "en": "Norrbottenspets",
+  "origin": "Швеция",
+  "group": "Группа 5",
+  "year": "1968"
+ },
+ {
+  "ru": "Норвежский лундехунд",
+  "en": "Norwegian Lundehund",
+  "origin": "Норвегия",
+  "group": "Группа 5",
+  "year": "1965"
+ },
+ {
+  "ru": "Норвежский серый элкхунд",
+  "en": "Norwegian Elkhound",
+  "origin": "Норвегия",
+  "group": "Группа 5",
+  "year": "1963"
+ },
+ {
+  "ru": "Норвежский чёрный элкхунд",
+  "en": "Black Norwegian Elkhound",
+  "origin": "Норвегия",
+  "group": "Группа 5",
+  "year": "1965"
+ },
+ {
+  "ru": "Русско-европейская лайка",
+  "en": "Russian-European Laika",
+  "origin": "Россия",
+  "group": "Группа 5",
+  "year": "1980"
+ },
+ {
+  "ru": "Финский шпиц",
+  "en": "Finnish Spitz",
+  "origin": "Финляндия",
+  "group": "Группа 5",
+  "year": "1954"
+ },
+ {
+  "ru": "Ямтхунд",
+  "en": "Swedish Elkhound",
+  "origin": "Швеция",
+  "group": "Группа 5",
+  "year": "1954"
+ },
+ {
+  "ru": "Исландская собака",
+  "en": "Icelandic Sheepdog",
+  "origin": "Исландия",
+  "group": "Группа 5",
+  "year": "1972"
+ },
+ {
+  "ru": "Лопарская оленегонная собака",
+  "en": "Lapponian Herder",
+  "origin": "Финляндия",
+  "group": "Группа 5",
+  "year": "1970"
+ },
+ {
+  "ru": "Норвежский бухунд",
+  "en": "Norwegian Buhund",
+  "origin": "Норвегия",
+  "group": "Группа 5",
+  "year": "1963"
+ },
+ {
+  "ru": "Финский лаппхунд",
+  "en": "Finnish Lapphund",
+  "origin": "Финляндия",
+  "group": "Группа 5",
+  "year": "1955"
+ },
+ {
+  "ru": "Шведский лаппхунд",
+  "en": "Swedish Lapphund",
+  "origin": "Швеция",
+  "group": "Группа 5",
+  "year": "1955"
+ },
+ {
+  "ru": "Шведский вальхунд",
+  "en": "Swedish Vallhund",
+  "origin": "Швеция",
+  "group": "Группа 5",
+  "year": "1954"
+ },
+ {
+  "ru": "Вольпино итальяно",
+  "en": "Italian Volpino",
+  "origin": "Италия",
+  "group": "Группа 5",
+  "year": "1956"
+ },
+ {
+  "ru": "Немецкий шпиц",
+  "en": "German Spitz",
+  "origin": "Германия",
+  "group": "Группа 5",
+  "year": "1957"
+ },
+ {
+  "ru": "англ.",
+  "en": "Medium size Spitz:",
+  "origin": "",
+  "group": "Группа 5",
+  "year": ""
+ },
+ {
+  "ru": "Акита",
+  "en": "Akita",
+  "origin": "Япония",
+  "group": "Группа 5",
+  "year": "1964"
+ },
+ {
+  "ru": "Американская акита",
+  "en": "American Akita",
+  "origin": "Япония",
+  "group": "Группа 5",
+  "year": "1999"
+ },
+ {
+  "ru": "Евразиер",
+  "en": "Eurasier",
+  "origin": "Германия",
+  "group": "Группа 5",
+  "year": "1973"
+ },
+ {
+  "ru": "Каи",
+  "en": "Kai Ken",
+  "origin": "Япония",
+  "group": "Группа 5",
+  "year": "1982"
+ },
+ {
+  "ru": "Кинтамани",
+  "en": "Kintamani-Bali Dog",
+  "origin": "Индонезия",
+  "group": "Группа 5",
+  "year": "2019"
+ },
+ {
+  "ru": "Кисю",
+  "en": "Kishu",
+  "origin": "Япония",
+  "group": "Группа 5",
+  "year": "1982"
+ },
+ {
+  "ru": "Корейский чиндо",
+  "en": "Korea Jindo Dog",
+  "origin": "Республика Корея",
+  "group": "Группа 5",
+  "year": "1995 2005"
+ },
+ {
+  "ru": "Сиба",
+  "en": "Shiba",
+  "origin": "Япония",
+  "group": "Группа 5",
+  "year": "1964"
+ },
+ {
+  "ru": "Сикоку",
+  "en": "Shikoku",
+  "origin": "Япония",
+  "group": "Группа 5",
+  "year": "1982"
+ },
+ {
+  "ru": "Тайский бангку",
+  "en": "Thai Bangkaew Dog",
+  "origin": "Таиланд",
+  "group": "Группа 5",
+  "year": "2011"
+ },
+ {
+  "ru": "Хоккайдо",
+  "en": "Hokkaido",
+  "origin": "Япония",
+  "group": "Группа 5",
+  "year": "1964"
+ },
+ {
+  "ru": "Чау-чау",
+  "en": "Chow Chow",
+  "origin": "Китай",
+  "group": "Группа 5",
+  "year": "1957"
+ },
+ {
+  "ru": "Японский шпиц",
+  "en": "Japanese Spitz",
+  "origin": "Япония",
+  "group": "Группа 5",
+  "year": "1964"
+ },
+ {
+  "ru": "Басенджи",
+  "en": "Basenji",
+  "origin": "Великобритания",
+  "group": "Группа 5",
+  "year": "1964"
+ },
+ {
+  "ru": "Ксолоитцкуинтли",
+  "en": "Mexican Hairless Dog",
+  "origin": "Мексика",
+  "group": "Группа 5",
+  "year": "1961"
+ },
+ {
+  "ru": "Перуанская голая собака",
+  "en": "Peruvian Hairless Dog",
+  "origin": "Перу",
+  "group": "Группа 5",
+  "year": "1981"
+ },
+ {
+  "ru": "Фараонова собака",
+  "en": "Pharaoh Hound",
+  "origin": "Мальта",
+  "group": "Группа 5",
+  "year": "1963"
+ },
+ {
+  "ru": "Ханаанская собака",
+  "en": "Canaan Dog",
+  "origin": "Израиль",
+  "group": "Группа 5",
+  "year": "1966"
+ },
+ {
+  "ru": "Поденко ибиценко",
+  "en": "Ibizan Hound",
+  "origin": "Испания",
+  "group": "Группа 5",
+  "year": "1954"
+ },
+ {
+  "ru": "Поденко канарио",
+  "en": "Canarian Warren Hound",
+  "origin": "Испания",
+  "group": "Группа 5",
+  "year": "1987"
+ },
+ {
+  "ru": "Португальский поденгу",
+  "en": "Portuguese Warren Hound",
+  "origin": "Португалия",
+  "group": "Группа 5",
+  "year": "1954"
+ },
+ {
+  "ru": "англ.",
+  "en": "Medium-sized",
+  "origin": "",
+  "group": "Группа 5",
+  "year": ""
+ },
+ {
+  "ru": "англ.",
+  "en": "Small",
+  "origin": "",
+  "group": "Группа 5",
+  "year": ""
+ },
+ {
+  "ru": "Тайваньская собака",
+  "en": "Taiwan Dog",
+  "origin": "Китайская Республика (Тайвань)",
+  "group": "Группа 5",
+  "year": "2004 2015"
+ },
+ {
+  "ru": "Тайский риджбек",
+  "en": "Thai Ridgeback Dog",
+  "origin": "Таиланд",
+  "group": "Группа 5",
+  "year": "1993 2003"
+ },
+ {
+  "ru": "Чирнеко дель Этна",
+  "en": "Cirneco dell'Etna",
+  "origin": "Италия",
+  "group": "Группа 5",
+  "year": "1956"
+ },
+ {
+  "ru": "Американский фоксхаунд",
+  "en": "American Foxhound",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Группа 6",
+  "year": "1979"
+ },
+ {
+  "ru": "Английский фоксхаунд",
+  "en": "English Foxhound",
+  "origin": "Великобритания",
+  "group": "Группа 6",
+  "year": "1955"
+ },
+ {
+  "ru": "Билли",
+  "en": "Billy",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1963"
+ },
+ {
+  "ru": "Бладхаунд",
+  "en": "Bloodhound",
+  "origin": "Бельгия",
+  "group": "Группа 6",
+  "year": "1960"
+ },
+ {
+  "ru": "Большая англо-французская бело-рыжая гончая",
+  "en": "Great Anglo-French White and Orange Hound",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1983"
+ },
+ {
+  "ru": "Большая англо-французская бело-чёрная гончая",
+  "en": "Great Anglo-French White and Black Hound",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1983"
+ },
+ {
+  "ru": "Большая англо-французская трёхцветная гончая",
+  "en": "Great Anglo-French Tricolour Hound",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1983"
+ },
+ {
+  "ru": "Большая голубая гасконская гончая",
+  "en": "Great Gascony Blue",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1963"
+ },
+ {
+  "ru": "Большой вандейский гриффон",
+  "en": "Grand Griffon Vendeen",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1969"
+ },
+ {
+  "ru": "Гасконская сэнтожская гончая (большая)",
+  "en": "Great Gascon Saintongeois",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1963"
+ },
+ {
+  "ru": "Оттерхаунд",
+  "en": "Otterhound",
+  "origin": "Великобритания",
+  "group": "Группа 6",
+  "year": "1974"
+ },
+ {
+  "ru": "Польский огар",
+  "en": "Polish Hound",
+  "origin": "Польша",
+  "group": "Группа 6",
+  "year": "1965"
+ },
+ {
+  "ru": "Пуатевин",
+  "en": "Poitevin",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1963"
+ },
+ {
+  "ru": "Французская бело-рыжая гончая",
+  "en": "French White and Orange Hound",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1982"
+ },
+ {
+  "ru": "Французская бело-чёрная гончая",
+  "en": "French White and Black Hound",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1959"
+ },
+ {
+  "ru": "Французская трёхцветная гончая",
+  "en": "French Tricolour Hound",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1959"
+ },
+ {
+  "ru": "Чёрно-подпалый кунхаунд",
+  "en": "Black and Tan Coonhound",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Группа 6",
+  "year": "1975"
+ },
+ {
+  "ru": "Австрийский гладкошёрстный бракк",
+  "en": "Austrian Black and Tan Hound",
+  "origin": "Австрия",
+  "group": "Группа 6",
+  "year": "1954"
+ },
+ {
+  "ru": "Австрийский брудастый бракк",
+  "en": "Coarse-haired Styrian Hound",
+  "origin": "Австрия",
+  "group": "Группа 6",
+  "year": "1954"
+ },
+ {
+  "ru": "Англо-французский малый венери",
+  "en": "Medium-sized Anglo-French Hound",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1983"
+ },
+ {
+  "ru": "Артуазская гончая",
+  "en": "Artois Hound",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1963"
+ },
+ {
+  "ru": "Арьежская гончая",
+  "en": "Ariège-Hound",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1954"
+ },
+ {
+  "ru": "Бигль-харьер",
+  "en": "Beagle-Harrier",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1972"
+ },
+ {
+  "ru": "Боснийская жесткошёрстная гончая",
+  "en": "Bosnian coarse-haired Hound — Barak",
+  "origin": "Босния и Герцеговина",
+  "group": "Группа 6",
+  "year": "1955"
+ },
+ {
+  "ru": "Гасконская сэнтожская гончая (малая)",
+  "en": "Small Gascon saintongeois",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1963"
+ },
+ {
+  "ru": "Голубой гасконский гриффон",
+  "en": "Blue Gascony Griffon",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1963"
+ },
+ {
+  "ru": "Гончая Гамильтона",
+  "en": "Hamiltonstövare",
+  "origin": "Швеция",
+  "group": "Группа 6",
+  "year": "1955"
+ },
+ {
+  "ru": "Гончая Шиллера",
+  "en": "Schillerstövare",
+  "origin": "Швеция",
+  "group": "Группа 6",
+  "year": "1955"
+ },
+ {
+  "ru": "Дункер",
+  "en": "Norwegian Hound",
+  "origin": "Норвегия",
+  "group": "Группа 6",
+  "year": "1956"
+ },
+ {
+  "ru": "Испанская гончая",
+  "en": "Spanish Hound",
+  "origin": "Испания",
+  "group": "Группа 6",
+  "year": "1957"
+ },
+ {
+  "ru": "Истрийская жесткошёрстная гончая",
+  "en": "Istrian wire-haired Scent Hound",
+  "origin": "Хорватия",
+  "group": "Группа 6",
+  "year": "1955"
+ },
+ {
+  "ru": "Истрийская короткошёрстная гончая",
+  "en": "Istrian short-haired Scent Hound",
+  "origin": "Хорватия",
+  "group": "Группа 6",
+  "year": "1955"
+ },
+ {
+  "ru": "Итальянская гончая",
+  "en": "Italian Hound",
+  "origin": "Италия",
+  "group": "Группа 6",
+  "year": "1993"
+ },
+ {
+  "ru": "Малая голубая гасконская гончая",
+  "en": "Small Gascony Blue",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1963"
+ },
+ {
+  "ru": "Мареммская гончая",
+  "en": "Q1752116",
+  "origin": "Италия",
+  "group": "Группа 6",
+  "year": "2018"
+ },
+ {
+  "ru": "Нивернейский гриффон",
+  "en": "Griffon Nivernais",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1959"
+ },
+ {
+  "ru": "Польская гончая",
+  "en": "Polish Hunting Dog",
+  "origin": "Польша",
+  "group": "Группа 6",
+  "year": "2006 2017"
+ },
+ {
+  "ru": "Посавская гончая",
+  "en": "Scent Hound from the Save Valley",
+  "origin": "Хорватия",
+  "group": "Группа 6",
+  "year": "1955"
+ },
+ {
+  "ru": "Рыжий бретонский гриффон",
+  "en": "Griffon Fauve de Bretagne",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1954"
+ },
+ {
+  "ru": "Сербская гончая",
+  "en": "Serbian Hound",
+  "origin": "Италия",
+  "group": "Группа 6",
+  "year": "1955"
+ },
+ {
+  "ru": "Сербская трёхцветная гончая",
+  "en": "Serbian Tricolour Hound",
+  "origin": "Сербия",
+  "group": "Группа 6",
+  "year": "1961"
+ },
+ {
+  "ru": "Словацкая гончая",
+  "en": "Slovakian Hound",
+  "origin": "Словакия",
+  "group": "Группа 6",
+  "year": "1963"
+ },
+ {
+  "ru": "Смоландская гончая",
+  "en": "Smaland Hound",
+  "origin": "Швеция",
+  "group": "Группа 6",
+  "year": "1955"
+ },
+ {
+  "ru": "Средний вандейский гриффон",
+  "en": "Medium Griffon Vendeen",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1954"
+ },
+ {
+  "ru": "Тирольский бракк",
+  "en": "Tyrolean Hound",
+  "origin": "Австрия",
+  "group": "Группа 6",
+  "year": "1954"
+ },
+ {
+  "ru": "Трансильванская гончая",
+  "en": "Transylvanian Hound",
+  "origin": "Венгрия",
+  "group": "Группа 6",
+  "year": "1963"
+ },
+ {
+  "ru": "Фарфоровая гончая",
+  "en": "Porcelaine",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1964"
+ },
+ {
+  "ru": "Финская гончая",
+  "en": "Finnish Hound",
+  "origin": "Финляндия",
+  "group": "Группа 6",
+  "year": "1954"
+ },
+ {
+  "ru": "Хальденская гончая",
+  "en": "Halden Hound",
+  "origin": "Норвегия",
+  "group": "Группа 6",
+  "year": "1965"
+ },
+ {
+  "ru": "Харьер",
+  "en": "Harrier",
+  "origin": "Великобритания",
+  "group": "Группа 6",
+  "year": "1974"
+ },
+ {
+  "ru": "Хюгенхунд",
+  "en": "Hygen Hound",
+  "origin": "Норвегия",
+  "group": "Группа 6",
+  "year": "1965"
+ },
+ {
+  "ru": "Черногорская горная гончая",
+  "en": "Montenegrin Mountain Hound",
+  "origin": "Черногория",
+  "group": "Группа 6",
+  "year": "1969"
+ },
+ {
+  "ru": "Швейцарская гончая",
+  "en": "Swiss Hound",
+  "origin": "Швейцария",
+  "group": "Группа 6",
+  "year": "1954"
+ },
+ {
+  "ru": "Юрская гончая",
+  "en": "Jura Hound",
+  "origin": "",
+  "group": "Группа 6",
+  "year": ""
+ },
+ {
+  "ru": "Люцернская гончая",
+  "en": "Lucerne Hound",
+  "origin": "",
+  "group": "Группа 6",
+  "year": ""
+ },
+ {
+  "ru": "Швицская гончая",
+  "en": "Schwyz Hound",
+  "origin": "",
+  "group": "Группа 6",
+  "year": ""
+ },
+ {
+  "ru": "Эллинская заячья гончая",
+  "en": "Hellenic Hound",
+  "origin": "Греция",
+  "group": "Группа 6",
+  "year": "1959"
+ },
+ {
+  "ru": "Эстонская гончая",
+  "en": "Estonian Hound",
+  "origin": "Эстония",
+  "group": "Группа 6",
+  "year": "2019"
+ },
+ {
+  "ru": "Артезиано-нормандский бассет",
+  "en": "Artesian-Norman Basset",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1963"
+ },
+ {
+  "ru": "Бассет-хаунд",
+  "en": "Basset Hound",
+  "origin": "Великобритания",
+  "group": "Группа 6",
+  "year": "1955"
+ },
+ {
+  "ru": "Бигль",
+  "en": "Beagle",
+  "origin": "Великобритания",
+  "group": "Группа 6",
+  "year": "1955"
+ },
+ {
+  "ru": "Большой вандейский бассет-гриффон",
+  "en": "Grand Basset griffon vendéen",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1967"
+ },
+ {
+  "ru": "Вестфальский таксообразный бракк",
+  "en": "Westphalian Dachsbracke",
+  "origin": "Германия",
+  "group": "Группа 6",
+  "year": "1954"
+ },
+ {
+  "ru": "Голубой гасконский бассет",
+  "en": "Blue Gascony Basset",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1963"
+ },
+ {
+  "ru": "Древер",
+  "en": "Drever",
+  "origin": "Швеция",
+  "group": "Группа 6",
+  "year": "1955"
+ },
+ {
+  "ru": "Малая швейцарская гончая",
+  "en": "Small Swiss Hound",
+  "origin": "Швейцария",
+  "group": "Группа 6",
+  "year": "1954"
+ },
+ {
+  "ru": "англ.",
+  "en": "Small Jura Hound",
+  "origin": "",
+  "group": "Группа 6",
+  "year": ""
+ },
+ {
+  "ru": "англ.",
+  "en": "Small Lucerne Hound",
+  "origin": "",
+  "group": "Группа 6",
+  "year": ""
+ },
+ {
+  "ru": "англ.",
+  "en": "Small Schwyz Hound",
+  "origin": "",
+  "group": "Группа 6",
+  "year": ""
+ },
+ {
+  "ru": "Малый вандейский бассет-гриффон",
+  "en": "Petit Basset griffon vendéen",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1976"
+ },
+ {
+  "ru": "Немецкий бракк",
+  "en": "German Hound",
+  "origin": "Германия",
+  "group": "Группа 6",
+  "year": "1964"
+ },
+ {
+  "ru": "Рыжий бретонский бассет",
+  "en": "Fawn Brittany Basset",
+  "origin": "Франция",
+  "group": "Группа 6",
+  "year": "1963"
+ },
+ {
+  "ru": "Альпийская таксообразная гончая",
+  "en": "Alpine Dachsbracke",
+  "origin": "Австрия",
+  "group": "Группа 6",
+  "year": "1975"
+ },
+ {
+  "ru": "Баварская горная гончая",
+  "en": "Bavarian Mountain Scenthound",
+  "origin": "Германия",
+  "group": "Группа 6",
+  "year": "1959"
+ },
+ {
+  "ru": "Ганноверская гончая",
+  "en": "Hanoverian Scenthound",
+  "origin": "Германия",
+  "group": "Группа 6",
+  "year": "1959"
+ },
+ {
+  "ru": "Далматин",
+  "en": "Dalmatian",
+  "origin": "Хорватия",
+  "group": "Группа 6",
+  "year": "1955"
+ },
+ {
+  "ru": "Родезийский риджбек",
+  "en": "Rhodesian Ridgeback",
+  "origin": "Зимбабве",
+  "group": "Группа 6",
+  "year": "1955"
+ },
+ {
+  "ru": "Арьежский бракк",
+  "en": "Ariege Pointing Dog",
+  "origin": "Франция",
+  "group": "Группа 7",
+  "year": "1955"
+ },
+ {
+  "ru": "Бурбонский бракк",
+  "en": "Bourbonnais Pointing Dog",
+  "origin": "Франция",
+  "group": "Группа 7",
+  "year": "1955"
+ },
+ {
+  "ru": "Веймаранер",
+  "en": "Weimaraner",
+  "origin": "Германия",
+  "group": "Группа 7",
+  "year": "1954"
+ },
+ {
+  "ru": "англ.",
+  "en": "Long-haired",
+  "origin": "",
+  "group": "Группа 7",
+  "year": ""
+ },
+ {
+  "ru": "Венгерская жесткошёрстная выжла",
+  "en": "Hungarian Wire-haired Pointing Dog",
+  "origin": "Венгрия",
+  "group": "Группа 7",
+  "year": "1963"
+ },
+ {
+  "ru": "Венгерская короткошёрстная выжла",
+  "en": "Hungarian Short-haired Pointing Dog",
+  "origin": "Венгрия",
+  "group": "Группа 7",
+  "year": "1954"
+ },
+ {
+  "ru": "Итальянский бракк",
+  "en": "Italian Pointing Dog",
+  "origin": "Италия",
+  "group": "Группа 7",
+  "year": "1956"
+ },
+ {
+  "ru": "Немецкий дратхаар",
+  "en": "German Wire-haired Pointer",
+  "origin": "Германия",
+  "group": "Группа 7",
+  "year": "1954"
+ },
+ {
+  "ru": "Немецкий курцхаар",
+  "en": "German Short-haired Pointing Dog",
+  "origin": "Германия",
+  "group": "Группа 7",
+  "year": "1954"
+ },
+ {
+  "ru": "Немецкий штихельхаар",
+  "en": "German Rough-haired Pointing Dog",
+  "origin": "Германия",
+  "group": "Группа 7",
+  "year": "1961"
+ },
+ {
+  "ru": "Овернский бракк",
+  "en": "Auvergne Pointer",
+  "origin": "Франция",
+  "group": "Группа 7",
+  "year": "1955"
+ },
+ {
+  "ru": "Пердигуеро де Бургос",
+  "en": "Burgos Pointing Dog",
+  "origin": "Испания",
+  "group": "Группа 7",
+  "year": "1954"
+ },
+ {
+  "ru": "Португальская легавая",
+  "en": "Portuguese Pointing Dog",
+  "origin": "Португалия",
+  "group": "Группа 7",
+  "year": "1955"
+ },
+ {
+  "ru": "Пудельпойнтер",
+  "en": "Pudelpointer",
+  "origin": "Германия",
+  "group": "Группа 7",
+  "year": "1959"
+ },
+ {
+  "ru": "Сен-жерменский бракк",
+  "en": "St.Germain Pointer",
+  "origin": "Франция",
+  "group": "Группа 7",
+  "year": "1954"
+ },
+ {
+  "ru": "Словацкая грубошёрстная легавая",
+  "en": "Wire-haired Slovakian Pointer",
+  "origin": "Словакия",
+  "group": "Группа 7",
+  "year": "1982"
+ },
+ {
+  "ru": "Стародатский пойнтер",
+  "en": "Old Danish Pointing Dog",
+  "origin": "Дания",
+  "group": "Группа 7",
+  "year": "1969"
+ },
+ {
+  "ru": "Французский бракк (гасконский)",
+  "en": "French Pointing Dog — Gascogne type",
+  "origin": "Франция",
+  "group": "Группа 7",
+  "year": "1955"
+ },
+ {
+  "ru": "Французский бракк (пиренейский)",
+  "en": "French Pointing Dog — Pyrenean type",
+  "origin": "Франция",
+  "group": "Группа 7",
+  "year": "1955"
+ },
+ {
+  "ru": "Большой мюнстерлендер",
+  "en": "Large Munsterlander",
+  "origin": "Германия",
+  "group": "Группа 7",
+  "year": "1954"
+ },
+ {
+  "ru": "Бретонский эпаньол",
+  "en": "Brittany Spaniel",
+  "origin": "Франция",
+  "group": "Группа 7",
+  "year": "1954"
+ },
+ {
+  "ru": "Голубой пикардийский спаниель",
+  "en": "Blue Picardy Spaniel",
+  "origin": "Франция",
+  "group": "Группа 7",
+  "year": "1954"
+ },
+ {
+  "ru": "Дрентская куропаточная собака",
+  "en": "Drentsche Partridge Dog",
+  "origin": "Нидерланды",
+  "group": "Группа 7",
+  "year": "1960"
+ },
+ {
+  "ru": "Малый мюнстерлендер",
+  "en": "Small Munsterlander",
+  "origin": "Германия",
+  "group": "Группа 7",
+  "year": "1955"
+ },
+ {
+  "ru": "Немецкий лангхаар",
+  "en": "German long-haired Pointing Dog",
+  "origin": "Германия",
+  "group": "Группа 7",
+  "year": "1954"
+ },
+ {
+  "ru": "Пикардийский спаниель",
+  "en": "Picardy Spaniel",
+  "origin": "Франция",
+  "group": "Группа 7",
+  "year": "1954"
+ },
+ {
+  "ru": "Понт-одемерский спаниель",
+  "en": "Pont-Audemer Spaniel",
+  "origin": "Франция",
+  "group": "Группа 7",
+  "year": "1954"
+ },
+ {
+  "ru": "Стабихун",
+  "en": "Frisian Pointing Dog",
+  "origin": "Нидерланды",
+  "group": "Группа 7",
+  "year": "1960"
+ },
+ {
+  "ru": "Французский спаниель",
+  "en": "French Spaniel",
+  "origin": "Франция",
+  "group": "Группа 7",
+  "year": "1955"
+ },
+ {
+  "ru": "Гриффон Кортальса",
+  "en": "Wire-haired Pointing Griffon Korthals",
+  "origin": "Франция",
+  "group": "Группа 7",
+  "year": "1954"
+ },
+ {
+  "ru": "Итальянский спиноне",
+  "en": "Spinone Italiano",
+  "origin": "Италия",
+  "group": "Группа 7",
+  "year": "1955"
+ },
+ {
+  "ru": "Чешская жесткошёрстная легавая",
+  "en": "Bohemian wire-haired Pointing Griffon",
+  "origin": "Чехия",
+  "group": "Группа 7",
+  "year": "1963"
+ },
+ {
+  "ru": "Английский пойнтер",
+  "en": "English Pointer",
+  "origin": "Великобритания",
+  "group": "Группа 7",
+  "year": "1963"
+ },
+ {
+  "ru": "Английский сеттер",
+  "en": "English Setter",
+  "origin": "Великобритания",
+  "group": "Группа 7",
+  "year": "1963"
+ },
+ {
+  "ru": "Ирландский красно-белый сеттер",
+  "en": "Irish Red and White Setter",
+  "origin": "Ирландия",
+  "group": "Группа 7",
+  "year": "1989"
+ },
+ {
+  "ru": "Ирландский красный сеттер",
+  "en": "Irish Red Setter",
+  "origin": "Ирландия",
+  "group": "Группа 7",
+  "year": "1954"
+ },
+ {
+  "ru": "Сеттер-гордон",
+  "en": "Gordon Setter",
+  "origin": "Великобритания",
+  "group": "Группа 7",
+  "year": "1963"
+ },
+ {
+  "ru": "Золотистый ретривер",
+  "en": "Golden Retriever",
+  "origin": "Великобритания",
+  "group": "Группа 8",
+  "year": "1954"
+ },
+ {
+  "ru": "Курчавошёрстный ретривер",
+  "en": "Curly Coated Retriever",
+  "origin": "Великобритания",
+  "group": "Группа 8",
+  "year": "1954"
+ },
+ {
+  "ru": "Лабрадор-ретривер",
+  "en": "Labrador Retriever",
+  "origin": "Великобритания",
+  "group": "Группа 8",
+  "year": "1954"
+ },
+ {
+  "ru": "Новошотландский ретривер",
+  "en": "Nova Scotia Duck Tolling Retriever",
+  "origin": "Канада",
+  "group": "Группа 8",
+  "year": "1981"
+ },
+ {
+  "ru": "Прямошёрстный ретривер",
+  "en": "Flat Coated Retriever",
+  "origin": "Великобритания",
+  "group": "Группа 8",
+  "year": "1954"
+ },
+ {
+  "ru": "Чесапик-бей-ретривер",
+  "en": "Chesapeake Bay Retriever",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Группа 8",
+  "year": "1964"
+ },
+ {
+  "ru": "Американский кокер-спаниель",
+  "en": "American Cocker Spaniel",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Группа 8",
+  "year": "1965"
+ },
+ {
+  "ru": "Английский кокер-спаниель",
+  "en": "English Cocker Spaniel",
+  "origin": "Великобритания",
+  "group": "Группа 8",
+  "year": "1963"
+ },
+ {
+  "ru": "Английский спрингер-спаниель",
+  "en": "English Springer Spaniel",
+  "origin": "Великобритания",
+  "group": "Группа 8",
+  "year": "1954"
+ },
+ {
+  "ru": "Вельш-спрингер-спаниель",
+  "en": "Welsh Springer Spaniel",
+  "origin": "Великобритания",
+  "group": "Группа 8",
+  "year": "1954"
+ },
+ {
+  "ru": "Кламбер-спаниель",
+  "en": "Clumber Spaniel",
+  "origin": "Великобритания",
+  "group": "Группа 8",
+  "year": "1954"
+ },
+ {
+  "ru": "Коикерхондье",
+  "en": "Kooikerhondje",
+  "origin": "Нидерланды",
+  "group": "Группа 8",
+  "year": "1990"
+ },
+ {
+  "ru": "Немецкий вахтельхунд",
+  "en": "German Spaniel",
+  "origin": "Германия",
+  "group": "Группа 8",
+  "year": "1954"
+ },
+ {
+  "ru": "Суссекс-спаниель",
+  "en": "Sussex Spaniel",
+  "origin": "Великобритания",
+  "group": "Группа 8",
+  "year": "1954"
+ },
+ {
+  "ru": "Филд-спаниель",
+  "en": "Field Spaniel",
+  "origin": "Великобритания",
+  "group": "Группа 8",
+  "year": "1954"
+ },
+ {
+  "ru": "Американский водяной спаниель",
+  "en": "American Water Spaniel",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Группа 8",
+  "year": "1979"
+ },
+ {
+  "ru": "Барбет",
+  "en": "French Water Dog",
+  "origin": "Франция",
+  "group": "Группа 8",
+  "year": "1954"
+ },
+ {
+  "ru": "Веттерхун",
+  "en": "Frisian Water Dog",
+  "origin": "Нидерланды",
+  "group": "Группа 8",
+  "year": "1959"
+ },
+ {
+  "ru": "Ирландский водяной спаниель",
+  "en": "Irish Water Spaniel",
+  "origin": "Ирландия",
+  "group": "Группа 8",
+  "year": "1954"
+ },
+ {
+  "ru": "Испанская водяная собака",
+  "en": "Spanish Waterdog",
+  "origin": "Испания",
+  "group": "Группа 8",
+  "year": "1999"
+ },
+ {
+  "ru": "Лаготто-романьоло",
+  "en": "Romagna Water Dog",
+  "origin": "Италия",
+  "group": "Группа 8",
+  "year": "1995 2005"
+ },
+ {
+  "ru": "Португальская водяная собака",
+  "en": "Portuguese Water Dog",
+  "origin": "Португалия",
+  "group": "Группа 8",
+  "year": "1955"
+ },
+ {
+  "ru": "Бишон фризе",
+  "en": "Bichon Frise",
+  "origin": "Бельгия",
+  "group": "Группа 9",
+  "year": "1959"
+ },
+ {
+  "ru": "Болоньез",
+  "en": "Bolognese",
+  "origin": "Италия",
+  "group": "Группа 9",
+  "year": "1956"
+ },
+ {
+  "ru": "Гаванский бишон",
+  "en": "Havanese",
+  "origin": "Куба",
+  "group": "Группа 9",
+  "year": "1956"
+ },
+ {
+  "ru": "Мальтийская болонка",
+  "en": "Maltese",
+  "origin": "Италия",
+  "group": "Группа 9",
+  "year": "1955"
+ },
+ {
+  "ru": "Котон-де-тулеар",
+  "en": "Coton de Tuléar",
+  "origin": "Мадагаскар",
+  "group": "Группа 9",
+  "year": "1970"
+ },
+ {
+  "ru": "Малая львиная собака",
+  "en": "Little Lion Dog",
+  "origin": "Франция",
+  "group": "Группа 9",
+  "year": "1961"
+ },
+ {
+  "ru": "Пудель",
+  "en": "Poodle",
+  "origin": "Франция",
+  "group": "Группа 9",
+  "year": "1955"
+ },
+ {
+  "ru": "англ.",
+  "en": "Standard:",
+  "origin": "",
+  "group": "Группа 9",
+  "year": ""
+ },
+ {
+  "ru": "англ.",
+  "en": "Medium:",
+  "origin": "",
+  "group": "Группа 9",
+  "year": ""
+ },
+ {
+  "ru": "англ.",
+  "en": "Miniature:",
+  "origin": "",
+  "group": "Группа 9",
+  "year": ""
+ },
+ {
+  "ru": "Бельгийский гриффон",
+  "en": "Griffon belge",
+  "origin": "Бельгия",
+  "group": "Группа 9",
+  "year": "1954"
+ },
+ {
+  "ru": "Брюссельский гриффон",
+  "en": "Griffon bruxellois",
+  "origin": "Бельгия",
+  "group": "Группа 9",
+  "year": "9"
+ },
+ {
+  "ru": "Малый брабансон",
+  "en": "Petit Brabançon",
+  "origin": "Бельгия",
+  "group": "Группа 9",
+  "year": "9"
+ },
+ {
+  "ru": "Китайская хохлатая собака",
+  "en": "Chinese Crested Dog",
+  "origin": "Китай",
+  "group": "Группа 9",
+  "year": "1972"
+ },
+ {
+  "ru": "Лхасский апсо",
+  "en": "Lhasa Apso",
+  "origin": "Тибет (1912—1951)",
+  "group": "Группа 9",
+  "year": "1960"
+ },
+ {
+  "ru": "Тибетский спаниель",
+  "en": "Tibetan Spaniel",
+  "origin": "Тибет (1912—1951)",
+  "group": "Группа 9",
+  "year": "1961"
+ },
+ {
+  "ru": "Тибетский терьер",
+  "en": "Tibetan Terrier",
+  "origin": "Тибет (1912—1951)",
+  "group": "Группа 9",
+  "year": "1957"
+ },
+ {
+  "ru": "Ши-тцу",
+  "en": "Shih Tzu",
+  "origin": "Тибет (1912—1951)",
+  "group": "Группа 9",
+  "year": "1957"
+ },
+ {
+  "ru": "Чихуахуа",
+  "en": "Chihuahua",
+  "origin": "Мексика",
+  "group": "Группа 9",
+  "year": "1959"
+ },
+ {
+  "ru": "Кавалер-кинг-чарльз-спаниель",
+  "en": "Cavalier King Charles Spaniel",
+  "origin": "Великобритания",
+  "group": "Группа 9",
+  "year": "1955"
+ },
+ {
+  "ru": "Кинг-чарльз-спаниель",
+  "en": "King Charles Spaniel",
+  "origin": "Великобритания",
+  "group": "Группа 9",
+  "year": "1955"
+ },
+ {
+  "ru": "Пекинес",
+  "en": "Pekingese",
+  "origin": "Китай",
+  "group": "Группа 9",
+  "year": "1966"
+ },
+ {
+  "ru": "Японский хин",
+  "en": "Japanese Chin",
+  "origin": "Япония",
+  "group": "Группа 9",
+  "year": "1957"
+ },
+ {
+  "ru": "Континентальный тойспаниель",
+  "en": "Continental Toy Spaniel",
+  "origin": "Франция",
+  "group": "Группа 9",
+  "year": "1954"
+ },
+ {
+  "ru": "Пражский крысарик",
+  "en": "Prague Ratter",
+  "origin": "Чехия",
+  "group": "Группа 9",
+  "year": "2019"
+ },
+ {
+  "ru": "Русский той",
+  "en": "Russkiy Toy",
+  "origin": "Россия",
+  "group": "Группа 9",
+  "year": "2006 2017"
+ },
+ {
+  "ru": "Кромфорлендер",
+  "en": "Kromfohrländer",
+  "origin": "Германия",
+  "group": "Группа 9",
+  "year": "1955"
+ },
+ {
+  "ru": "Бостон-терьер",
+  "en": "Boston Terrier",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Группа 9",
+  "year": "1955"
+ },
+ {
+  "ru": "Мопс",
+  "en": "Pug",
+  "origin": "Великобритания",
+  "group": "Группа 9",
+  "year": "1966"
+ },
+ {
+  "ru": "Французский бульдог",
+  "en": "French Bulldog",
+  "origin": "Франция",
+  "group": "Группа 9",
+  "year": "1954"
+ },
+ {
+  "ru": "Афганская борзая",
+  "en": "Afghan Hound",
+  "origin": "Афганистан",
+  "group": "Группа 10",
+  "year": "1961"
+ },
+ {
+  "ru": "Казахский тазы",
+  "en": "Kazaky tazi",
+  "origin": "Казахстан",
+  "group": "Группа 10",
+  "year": "2024"
+ },
+ {
+  "ru": "Русская псовая борзая",
+  "en": "Borzoi — Russian hunting Sighthound",
+  "origin": "Россия",
+  "group": "Группа 10",
+  "year": "1956"
+ },
+ {
+  "ru": "Салюки",
+  "en": "Saluki",
+  "origin": "Международная кинологическая федерация",
+  "group": "Группа 10",
+  "year": "1966"
+ },
+ {
+  "ru": "Дирхаунд",
+  "en": "Deerhound",
+  "origin": "Великобритания",
+  "group": "Группа 10",
+  "year": "1955"
+ },
+ {
+  "ru": "Ирландский волкодав",
+  "en": "Irish Wolfhound",
+  "origin": "Ирландия",
+  "group": "Группа 10",
+  "year": "1955"
+ },
+ {
+  "ru": "Азавак",
+  "en": "Azawakh",
+  "origin": "Мали",
+  "group": "Группа 10",
+  "year": "1980"
+ },
+ {
+  "ru": "Венгерская борзая",
+  "en": "Hungarian Greyhound",
+  "origin": "Венгрия",
+  "group": "Группа 10",
+  "year": "1963"
+ },
+ {
+  "ru": "Грейхаунд",
+  "en": "Greyhound",
+  "origin": "Великобритания",
+  "group": "Группа 10",
+  "year": "1955"
+ },
+ {
+  "ru": "Испанский гальго",
+  "en": "Spanish Greyhound",
+  "origin": "Испания",
+  "group": "Группа 10",
+  "year": "1971"
+ },
+ {
+  "ru": "Левретка",
+  "en": "Italian Greyhound",
+  "origin": "Италия",
+  "group": "Группа 10",
+  "year": "1956"
+ },
+ {
+  "ru": "Польский харт",
+  "en": "Polish Greyhound",
+  "origin": "Польша",
+  "group": "Группа 10",
+  "year": "1989 2001"
+ },
+ {
+  "ru": "Слюги",
+  "en": "Sloughi",
+  "origin": "Марокко",
+  "group": "Группа 10",
+  "year": "1954"
+ },
+ {
+  "ru": "Уиппет",
+  "en": "Whippet",
+  "origin": "Великобритания",
+  "group": "Группа 10",
+  "year": "1955"
+ },
+ {
+  "ru": "Американская леопардовая собака",
+  "en": "American Leopard Hound",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Американская эскимосская собака",
+  "en": "American Eskimo Dog",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Породы вне классификации FCI",
+  "year": "EN"
+ },
+ {
+  "ru": "Американский английский кунхаунд",
+  "en": "American English Coonhound",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Породы вне классификации FCI",
+  "year": "EN"
+ },
+ {
+  "ru": "Американский булли",
+  "en": "American Bully",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Американский бульдог",
+  "en": "American Bulldog",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Американский голый терьер",
+  "en": "American Hairless Terrier",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Породы вне классификации FCI",
+  "year": "EN"
+ },
+ {
+  "ru": "Американский той-фокстерьер",
+  "en": "Toy Fox Terrier",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Породы вне классификации FCI",
+  "year": "EN"
+ },
+ {
+  "ru": "Афганская аборигенная борзая",
+  "en": "Bakhmull",
+  "origin": "Афганистан",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Бивер",
+  "en": "Biewer Terrier",
+  "origin": "Германия",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Бурят-монгольский волкодав",
+  "en": "Buryat-Mongolian Wolfhound",
+  "origin": "Россия",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Бойкин-спаниель",
+  "en": "Boykin Spaniel",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Породы вне классификации FCI",
+  "year": "EN"
+ },
+ {
+  "ru": "Восточноевропейская овчарка",
+  "en": "East-European Shepherd",
+  "origin": "Россия",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Древесная енотовая гончая",
+  "en": "Treeing Walker Coonhound",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Древесная теннессийская тигровая собака",
+  "en": "Treeing Tennessee Brindle",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Породы вне классификации FCI",
+  "year": "EN"
+ },
+ {
+  "ru": "Испанский алано",
+  "en": "Alano español",
+  "origin": "Испания",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Канадская эскимосская собака",
+  "en": "Canadian Eskimo Dog",
+  "origin": "Канада",
+  "group": "Породы вне классификации FCI",
+  "year": "EN"
+ },
+ {
+  "ru": "Карельская лайка",
+  "en": "",
+  "origin": "Россия",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Красный кунхаунд",
+  "en": "Redbone Coonhound",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Породы вне классификации FCI",
+  "year": "EN"
+ },
+ {
+  "ru": "Крапчато-голубой кунхаунд",
+  "en": "Bluetick Coonhound",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Породы вне классификации FCI",
+  "year": "EN"
+ },
+ {
+  "ru": "Леопардовая собака Катахулы",
+  "en": "Catahoula Leopard Dog",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Литовская гончая",
+  "en": "Lithuanian Hound",
+  "origin": "Литва",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Московская сторожевая",
+  "en": "Moscow Watchdog",
+  "origin": "Россия",
+  "group": "Породы вне классификации FCI",
+  "year": "RU"
+ },
+ {
+  "ru": "Ненецкий оленегонный шпиц",
+  "en": "Nenets Reindeer Herding Laika",
+  "origin": "Россия",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Плотт",
+  "en": "Plott",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Породы вне классификации FCI",
+  "year": "EN"
+ },
+ {
+  "ru": "Русская гончая",
+  "en": "Russian Hound",
+  "origin": "Россия",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Русская пегая гончая",
+  "en": "Russian piebald hound",
+  "origin": "Россия",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Русская салонная собака",
+  "en": "",
+  "origin": "Россия",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Русская цветная болонка",
+  "en": "Tsvetnaya Bolonka",
+  "origin": "Россия",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Русский охотничий спаниель",
+  "en": "Russian Spaniel",
+  "origin": "Россия",
+  "group": "Породы вне классификации FCI",
+  "year": "RU"
+ },
+ {
+  "ru": "Рэт-терьер",
+  "en": "Rat Terrier",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Породы вне классификации FCI",
+  "year": "EN"
+ },
+ {
+  "ru": "Тайган",
+  "en": "Taigan",
+  "origin": "Кыргызстан",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Хортая борзая",
+  "en": "Hortaya borzaya",
+  "origin": "Россия",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Чинук",
+  "en": "Chinook",
+  "origin": "Соединённые Штаты Америки",
+  "group": "Породы вне классификации FCI",
+  "year": "EN"
+ },
+ {
+  "ru": "Чукотская ездовая",
+  "en": "Chukchi sled dog",
+  "origin": "Россия",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Чунцин",
+  "en": "",
+  "origin": "Китай",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Шалайка",
+  "en": "Shalaika",
+  "origin": "Россия",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Шведский белый элкхунд",
+  "en": "svensk vit älghund",
+  "origin": "Швеция",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Шьен партиколор а пуаль фризе",
+  "en": "Chien particolore à poil frisé",
+  "origin": "Франция",
+  "group": "Породы вне классификации FCI",
+  "year": "RU"
+ },
+ {
+  "ru": "Южноафриканский бурбуль",
+  "en": "Boerboel",
+  "origin": "Южно-Африканская Республика",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ },
+ {
+  "ru": "Южнорусская степная борзая",
+  "en": "",
+  "origin": "Россия",
+  "group": "Породы вне классификации FCI",
+  "year": ""
+ }
+]
