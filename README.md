@@ -15,11 +15,11 @@
 
 [![Тестов: 5](https://img.shields.io/badge/тестов-5-E58A65?style=flat-square)](https://k-eer.github.io/animal-personality-quiz/)
 [![Пород и видов: 1858](https://img.shields.io/badge/пород_и_видов-1858-5C473D?style=flat-square)](https://k-eer.github.io/animal-personality-quiz/)
-[![Один файл](https://img.shields.io/badge/приложение-один_файл-9cf?style=flat-square)](index.html)
-[![Сборка не нужна](https://img.shields.io/badge/сборка-не_нужна-success?style=flat-square)](index.html)
+[![Один файл](https://img.shields.io/badge/приложение-один_файл-9cf?style=flat-square)](quiz.html)
+[![Сборка не нужна](https://img.shields.io/badge/сборка-не_нужна-success?style=flat-square)](quiz.html)
 [![Лицензия](https://img.shields.io/badge/лицензия-MIT-D9724B?style=for-the-badge)](LICENSE)
 
-**[Открыть живое демо →](https://k-eer.github.io/animal-personality-quiz/)** &nbsp;·&nbsp; **[Скачать одним файлом](https://github.com/k-eer/animal-personality-quiz/raw/main/download/animal-personality-quiz.html)**
+**[Открыть лендинг →](https://k-eer.github.io/animal-personality-quiz/)** &nbsp;·&nbsp; **[Открыть тест →](https://k-eer.github.io/animal-personality-quiz/quiz.html)** &nbsp;·&nbsp; **[Скачать одним файлом](https://github.com/k-eer/animal-personality-quiz/raw/main/download/animal-personality-quiz.html)**
 
 </div>
 
@@ -121,7 +121,7 @@ git clone https://github.com/k-eer/animal-personality-quiz.git
 cd animal-personality-quiz
 ```
 
-Открой `index.html` в браузере — всё. Сборка, зависимости и сервер не нужны: Tailwind и шрифты подтягиваются с CDN, фотографии пород — из открытых источников (нужен интернет).
+Открой `quiz.html` в браузере — всё. Сборка, зависимости и сервер не нужны: Tailwind и шрифты подтягиваются с CDN, фотографии пород — из открытых источников (нужен интернет).
 
 ## Скриншоты
 
@@ -140,7 +140,9 @@ cd animal-personality-quiz
 
 ```
 animal-personality-quiz/
-├── index.html                  # собранное приложение — один файл (его же отдаёт GitHub Pages)
+├── index.html                  # лендинг — его отдаёт GitHub Pages по корню репозитория
+├── quiz.html                   # собранное приложение — один файл (тест)
+├── landing.html                # исходник лендинга (собирается в index.html)
 ├── src/animal-quiz/
 │   ├── template.html           # разметка и стили
 │   ├── engine.js               # движок: вопросы, подбор, каталог, фото, PNG-карточка
@@ -153,10 +155,12 @@ animal-personality-quiz/
 
 ## Сборка
 
-Приложение уже собрано — `index.html` — это и есть итоговый файл. Пересобрать из исходников:
+Приложение уже собрано — `quiz.html` — это и есть итоговый файл (та же сборка лежит в `download/animal-personality-quiz.html`). Пересобрать из исходников:
 
 ```bash
 python3 scripts/build_quiz.py
+python3 scripts/update_docs.py   # числа в README и лендинге
+python3 scripts/sync_site.py     # index.html <- лендинг, quiz.html <- сборка
 ```
 
 Скрипт читает `src/animal-quiz/template.html`, подставляет данные видов и движок, затем пишет `download/animal-personality-quiz.html`. Данные — чистый JSON, добавить вид или поправить вопросы можно без знания JS.
@@ -223,6 +227,6 @@ MIT — см. [LICENSE](LICENSE).
 
 **🐾 Пройди тест и узнай, на кого ты похож:**
 
-[![Открыть тест](https://img.shields.io/badge/Открыть_тест-🐾_D9724B?style=for-the-badge)](https://k-eer.github.io/animal-personality-quiz/)
+[![Открыть тест](https://img.shields.io/badge/Открыть_тест-🐾_D9724B?style=for-the-badge)](https://k-eer.github.io/animal-personality-quiz/quiz.html)
 
 </div>

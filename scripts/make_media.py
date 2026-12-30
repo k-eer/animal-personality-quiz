@@ -15,7 +15,7 @@ from playwright.sync_api import sync_playwright
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS = ROOT / 'docs'
 DOCS.mkdir(parents=True, exist_ok=True)
-SITE = ROOT / 'index.html'
+SITE = ROOT / 'quiz.html'
 
 HERO_HTML = """<!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8">
