@@ -116,3 +116,6 @@ with sync_playwright() as p:
 
 print(json.dumps(report, ensure_ascii=False, indent=1))
 print('ERRORS:', json.dumps(errors, ensure_ascii=False, indent=1))
+
+if errors:
+    raise SystemExit(1)

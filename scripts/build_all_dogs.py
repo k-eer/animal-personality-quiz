@@ -419,8 +419,12 @@ def main() -> int:
         traits = [max(0, min(100, t + hash_variation(name, i))) for i, t in enumerate(traits)]
 
         if fci:
-            year = fci.get('year', '').strip()
-            history = f"Порода признана FCI ({GROUP_LABEL.get(group, group)}{', ' + year if year else ''})."
+            year = fci.get('year', '').strip().replace(' ', '–')
+            if group == 'Породы вне классификации FCI':
+                history = 'Порода не признана FCI.'
+            else:
+                label = GROUP_LABEL.get(group, group)
+                history = f"Порода признана FCI (группа «{label}»{', ' + year if year else ''})."
         else:
             history = 'Порода или тип включена в список пород собак Википедии; в классификации FCI не числится.'
 
