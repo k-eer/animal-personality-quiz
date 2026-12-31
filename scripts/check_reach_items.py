@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Достижимость пород при предметной модели сопоставления."""
-"""
+"""Достижимость пород при предметной модели сопоставления.
+
 Модель повторяет движок: для каждой породы считается ожидаемый ответ на
 каждый вопрос (softmax по соответствию профилю), затем сумма квадратов
 разностей между ответами человека и ожиданиями породы. Дополнительно
@@ -9,9 +9,10 @@
 Порода достижима, если существует набор ответов, при котором она строго
 лучше всех остальных.
 
-Параметры: ITEM_BETA (резкость softmax), ITEM_TRAIT_W (вес шкал).
+Параметры по умолчанию совпадают с движком: ITEM_BETA = 2 (резкость
+softmax) и ITEM_TRAIT_W = 0,002 (вес расстояния по шкалам).
 
-Запуск: python scripts/_reach_items.py [вид...]
+Запуск: python scripts/check_reach_items.py [вид...]
 """
 import json
 import os
@@ -21,7 +22,7 @@ import time
 
 import numpy as np
 
-BETA = float(os.environ.get("ITEM_BETA", "4"))
+BETA = float(os.environ.get("ITEM_BETA", "2"))
 TRAIT_W = float(os.environ.get("ITEM_TRAIT_W", "0.002"))
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "src" / "animal-quiz" / "data"
