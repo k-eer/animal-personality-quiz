@@ -1,0 +1,93 @@
+{
+ "rankings": [
+  {
+   "species": "cats",
+   "trait": "energy",
+   "label": "Fe-BARQ (Duffy et al., 2017), Table 7: playfulness/activity",
+   "mode": "numeric",
+   "pairs": 15,
+   "violations": 0
+  },
+  {
+   "species": "cats",
+   "trait": "vocal",
+   "label": "Fe-BARQ (Duffy et al., 2017), Table 7: directed vocalization",
+   "mode": "numeric",
+   "pairs": 15,
+   "violations": 0
+  },
+  {
+   "species": "cats",
+   "trait": "affection",
+   "label": "Fe-BARQ (Duffy et al., 2017), Table 7: attention-seeking",
+   "mode": "numeric",
+   "pairs": 15,
+   "violations": 0
+  },
+  {
+   "species": "cats",
+   "trait": "social",
+   "label": "Fe-BARQ (Duffy et al., 2017), Table 7: sociability",
+   "mode": "numeric",
+   "pairs": 15,
+   "violations": 0
+  },
+  {
+   "species": "cats",
+   "trait": "independence",
+   "label": "Mikkola et al. (2021): социализация к кошкам — Turkish Van наименее социальная, Oriental наиболее социальная (обратная шкала независимости)",
+   "mode": "groups",
+   "pairs": 1,
+   "violations": 0
+  },
+  {
+   "species": "dogs",
+   "trait": "confidence",
+   "label": "Duffy et al. (2008), Tables 3-4: серьёзная агрессия к незнакомым собакам (обратная шкала)",
+   "mode": "numeric",
+   "pairs": 627,
+   "violations": 0
+  },
+  {
+   "species": "horses",
+   "trait": "excitability",
+   "label": "Kristiansen (2011): средние по Excitability",
+   "mode": "numeric",
+   "pairs": 6,
+   "violations": 0
+  },
+  {
+   "species": "horses",
+   "trait": "anxiousness",
+   "label": "Sackman & Houpt (2019) + Lloyd et al. (2008): тревожность",
+   "mode": "groups",
+   "pairs": 15,
+   "violations": 0
+  },
+  {
+   "species": "rabbits",
+   "trait": "affection",
+   "label": "Dobos, Kulik & Pongrácz (2023): амикабельность",
+   "mode": "groups",
+   "pairs": 12,
+   "violations": 0
+  },
+  {
+   "species": "parrots",
+   "trait": "confidence",
+   "label": "Coutant et al. (2018) + Grant et al. (2024): уверенность",
+   "mode": "groups",
+   "pairs": 4,
+   "violations": 0
+  },
+  {
+   "species": "parrots",
+   "trait": "playfulness",
+   "label": "Grant et al. (2024): конуры и неразлучники самые игривые",
+   "mode": "groups",
+   "pairs": 9,
+   "violations": 0
+  }
+ ],
+ "issues": []
+}

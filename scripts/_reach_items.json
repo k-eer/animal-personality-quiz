@@ -1,0 +1,27 @@
+{
+ "cats": {
+  "breeds": 217,
+  "reachable": 217,
+  "fail": []
+ },
+ "dogs": {
+  "breeds": 563,
+  "reachable": 563,
+  "fail": []
+ },
+ "horses": {
+  "breeds": 481,
+  "reachable": 481,
+  "fail": []
+ },
+ "rabbits": {
+  "breeds": 193,
+  "reachable": 193,
+  "fail": []
+ },
+ "parrots": {
+  "breeds": 404,
+  "reachable": 404,
+  "fail": []
+ }
+}
