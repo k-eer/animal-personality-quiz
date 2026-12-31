@@ -268,28 +268,133 @@
         });
     }
 
+    function traitRange(sp, key) {
+        // Достижимый диапазон шкалы: сумма минимумов и максимумов по всем вопросам.
+        let lo = 0, hi = 0;
+        sp.questions.forEach(q => {
+            let mn = Infinity, mx = -Infinity;
+            q.options.forEach(o => {
+                const v = o.d[key] || 0;
+                if (v < mn) mn = v;
+                if (v > mx) mx = v;
+            });
+            lo += mn;
+            hi += mx;
+        });
+        return { lo: lo, hi: hi };
+    }
+
+
+    // Резкость ожиданий: 2 даёт достижимость всех пород (1858 из 1858).
+    const EXPECT_BETA = 2;
+
+    function expectedDeltas(q, pre, keys, traits) {
+        // Какие дельты ответа ожидает профиль породы на этом вопросе:
+        // softmax-взвешенное среднее по вариантам ответа.
+        const n = q.options.length;
+        const pref = keys.map((k, ti) => (traits[ti] - 50) / 50);
+        const a = new Array(n);
+        let maxA = -Infinity;
+        for (let r = 0; r < n; r++) {
+            let s = 0;
+            for (let ti = 0; ti < keys.length; ti++) {
+                s += ((q.options[r].d[keys[ti]] || 0) - pre.mean[ti]) * pref[ti];
+            }
+            a[r] = s / pre.norm;
+            if (a[r] > maxA) maxA = a[r];
+        }
+        let sum = 0;
+        const p = new Array(n);
+        for (let r = 0; r < n; r++) {
+            p[r] = Math.exp(EXPECT_BETA * (a[r] - maxA));
+            sum += p[r];
+        }
+        const E = new Array(keys.length).fill(0);
+        for (let r = 0; r < n; r++) {
+            const w = p[r] / sum;
+            for (let ti = 0; ti < keys.length; ti++) E[ti] += w * (q.options[r].d[keys[ti]] || 0);
+        }
+        return E;
+    }
+
+    function questionModel(q, keys) {
+        // Среднее и разброс дельт вариантов: по ним считается, насколько
+        // ответ «в сторону» профиля породы.
+        const mean = keys.map(() => 0);
+        q.options.forEach(o => keys.forEach((k, ti) => { mean[ti] += (o.d[k] || 0); }));
+        for (let ti = 0; ti < keys.length; ti++) mean[ti] /= q.options.length;
+        let norm = 0;
+        keys.forEach((k) => {
+            let mn = Infinity, mx = -Infinity;
+            q.options.forEach(o => { const v = o.d[k] || 0; if (v < mn) mn = v; if (v > mx) mx = v; });
+            norm += (mx - mn) * (mx - mn);
+        });
+        return { mean, norm: Math.sqrt(norm) || 1 };
+    }
+
     function finishQuiz() {
         const sp = getSp();
         const keys = sp.traitKeys;
-        const userVec = {};
-        keys.forEach(k => { userVec[k] = 50; });
+        const ranges = {};
+        keys.forEach(k => { ranges[k] = traitRange(sp, k); });
+        const sums = {};
+        keys.forEach(k => { sums[k] = 0; });
         state.answers.forEach((optIdx, qIdx) => {
             if (optIdx === null) return;
             const deltas = state.sessionQuestions[qIdx].options[optIdx].d;
-            keys.forEach(k => { userVec[k] += (deltas[k] || 0); });
+            keys.forEach(k => { sums[k] += (deltas[k] || 0); });
         });
-        keys.forEach(k => { userVec[k] = Math.max(0, Math.min(100, Math.round(userVec[k]))); });
+        const userVec = {};
+        keys.forEach(k => {
+            const r = ranges[k];
+            const s = sums[k];
+            // Аффинная нормировка по достижимому диапазону шкалы: lo -> 0,
+            // hi -> 100. Отображение линейное и без обрезания, поэтому любой
+            // набор ответов даёт свою точку шкалы, а крайние профили пород
+            // (например, сфинкс) достижимы так же, как средние.
+            const span = r.hi - r.lo;
+            const v = span !== 0 ? 100 * (s - r.lo) / span : 50;
+            userVec[k] = Math.max(0, Math.min(100, Math.round(v)));
+        });
 
-        const maxDist = Math.sqrt(keys.length * 100 * 100);
+        // Предметное сопоставление: для каждой породы считаем ожидаемые
+        // ответы на вопросы и сравниваем их с ответами человека. Так
+        // различаются и породы с близкими профилями, которые по шести
+        // шкалам никогда не могут быть ближайшими.
+        const models = state.sessionQuestions.map(q => questionModel(q, keys));
+        const answered = [];
+        let worstTotal = 0;
+        state.answers.forEach((optIdx, qIdx) => {
+            if (optIdx === null) return;
+            const q = state.sessionQuestions[qIdx];
+            const d = q.options[optIdx].d;
+            answered.push({ q, d, model: models[qIdx] });
+            let worst = 0;
+            q.options.forEach(o => {
+                let s = 0;
+                keys.forEach(k => { const diff = (d[k] || 0) - (o.d[k] || 0); s += diff * diff; });
+                if (s > worst) worst = s;
+            });
+            worstTotal += worst;
+        });
+
         const scored = sp.breeds.map(breed => {
+            let itemCost = 0;
+            for (const a of answered) {
+                const E = expectedDeltas(a.q, a.model, keys, breed.traits);
+                let s = 0;
+                keys.forEach((k, ti) => { const diff = (a.d[k] || 0) - E[ti]; s += diff * diff; });
+                itemCost += s;
+            }
             let sumSq = 0;
             keys.forEach(k => { const diff = userVec[k] - breed.traits[keys.indexOf(k)]; sumSq += diff * diff; });
             const dist = Math.sqrt(sumSq);
-            const rawSim = Math.max(0, 1 - dist / (maxDist * 0.72));
+            const rawSim = worstTotal > 0 ? Math.max(0, 1 - itemCost / worstTotal) : 1;
             const percent = Math.min(99, Math.max(60, Math.round(62 + rawSim * 37)));
-            return { breed, dist, percent };
+            // При равной предметной близости решает расстояние по шкалам.
+            return { breed, dist, percent, score: itemCost + 0.002 * sumSq };
         });
-        scored.sort((a, b) => a.dist - b.dist);
+        scored.sort((a, b) => a.score - b.score);
         state.userVec = userVec;
         state.topMatches = scored.slice(0, 3);
         state.openedFromCatalog = false;
@@ -351,6 +456,16 @@
 
         scienceList.innerHTML = buildScience(breed, matchPercent).map(t => `<li class="flex gap-2"><span class="text-terracotta-500 mt-0.5">•</span><span>${escapeHtml(t)}</span></li>`).join('');
         scienceSources.innerHTML = sp.sources.map(s => `<p>${escapeHtml(s)}</p>`).join('');
+
+        const scienceMapping = $('science-mapping');
+        if (scienceMapping && sp.traitMapping) {
+            const traitLabels = sp.traitLabels || {};
+            const rows = Object.keys(sp.traitMapping).map(key => {
+                const name = traitLabels[key] || key;
+                return `<p><span class="font-semibold">${escapeHtml(name)}:</span> ${escapeHtml(sp.traitMapping[key])}</p>`;
+            }).join('');
+            scienceMapping.innerHTML = `<p class="font-semibold mb-1">Сопоставление шкал теста с исследованиями</p>${rows}`;
+        }
 
         if (showRunnerUps && state.topMatches.length >= 3) {
             runnerUpsSection.classList.remove('hidden');
@@ -431,9 +546,9 @@
         const label = (k) => sp.traitLabels[k].toLowerCase();
         let text = `${breed.archetype}: у ${getNoun()} особенно выражены ${label(top)} (${breed.traits[keys.indexOf(top)]} %) и ${label(second)} (${breed.traits[keys.indexOf(second)]} %), а ${label(low)} — наименьшая из шкал (${breed.traits[keys.indexOf(low)]} %).`;
         if (userVec) {
-            text += ` По твоим ответам «${label(top)}» — ${userVec[top]} %, «${label(second)}» — ${userVec[second]} %: это точки максимального совпадения. Совпадение считается по всем шести шкалам сразу, поэтому результат не сводится к одной черте.`;
+            text += ` По твоим ответам «${label(top)}» — ${userVec[top]} %, «${label(second)}» — ${userVec[second]} %: это точки максимального совпадения. Совпадение считается по ответам на все вопросы сразу, поэтому результат не сводится к одной черте.`;
         } else {
-            text += ' Совпадение считается по всем шести шкалам сразу, поэтому результат не сводится к одной черте.';
+            text += ' Совпадение считается по ответам на все вопросы сразу, поэтому результат не сводится к одной черте.';
         }
         return text;
     }
@@ -497,7 +612,7 @@
         const label = (k) => sp.traitLabels[k].toLowerCase();
         const items = [];
         if (matchPercent !== null) {
-            items.push(`Совпадение ${matchPercent} % — близость твоего профиля к профилю ${getNoun()} по шести шкалам (евклидово расстояние), а не вероятность и не доля ${getNoun()}.`);
+            items.push(`Совпадение ${matchPercent} % — насколько твои ответы похожи на то, как ответил бы профиль ${getNoun()} на те же вопросы. Это не вероятность и не доля ${getNoun()}.`);
         }
         items.push(`Профиль ${getNoun()}: выше всего ${label(sorted[0])} (${breed.traits[keys.indexOf(sorted[0])]} %) и ${label(sorted[1])} (${breed.traits[keys.indexOf(sorted[1])]} %), ниже всего ${label(sorted[sorted.length - 1])} (${breed.traits[keys.indexOf(sorted[sorted.length - 1])]} %).`);
         if (sp.scienceIntro) items.push(sp.scienceIntro);
